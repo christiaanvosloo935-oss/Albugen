@@ -1,1970 +1,2010 @@
 {
- "generated": "2026-11-16T01:49:38.394Z",
+ "generated": "2026-11-23T02:30:10.414Z",
  "storefront": "za",
  "albums": [
   {
-   "id": 1443189101,
-   "title": "Boy",
-   "artist": "U2",
-   "year": "1980",
-   "genre": "Rock",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/14/8b/a7148bb0-e047-c071-86e1-c0ef502b28a2/17UMGIM90292.rgb.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/boy/1443189101?uo=4",
-   "tracks": [
-    {
-     "name": "I Will Follow",
-     "ms": 217267
-    },
-    {
-     "name": "Twilight",
-     "ms": 262445
-    },
-    {
-     "name": "An Cat Dubh",
-     "ms": 286447
-    },
-    {
-     "name": "Into the Heart",
-     "ms": 207608
-    },
-    {
-     "name": "Out of Control",
-     "ms": 254048
-    },
-    {
-     "name": "Stories for Boys",
-     "ms": 182420
-    },
-    {
-     "name": "The Ocean",
-     "ms": 95097
-    },
-    {
-     "name": "A Day Without Me",
-     "ms": 193174
-    },
-    {
-     "name": "Another Time, Another Place",
-     "ms": 272940
-    },
-    {
-     "name": "The Electric Co.",
-     "ms": 286688
-    },
-    {
-     "name": "Shadows and Tall Trees / Saturday Matinee",
-     "ms": 314864
-    }
-   ]
-  },
-  {
-   "id": 6794700378,
-   "title": "Freak Folk Vol. 3",
-   "artist": "Shmee & The Followers",
-   "year": "2013",
-   "genre": "Singer/Songwriter",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/ed/d6/c1edd69a-47d7-3390-8fe8-aeb4f3d4f5e3/991048550865.png/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/freak-folk-vol-3/6794700378?uo=4",
-   "tracks": [
-    {
-     "name": "Up with the Cross",
-     "ms": 111594
-    },
-    {
-     "name": "In Between Takes",
-     "ms": 131717
-    },
-    {
-     "name": "Reunited",
-     "ms": 184905
-    },
-    {
-     "name": "Jamestown",
-     "ms": 187244
-    },
-    {
-     "name": "Holding Out",
-     "ms": 180420
-    },
-    {
-     "name": "I Died Today",
-     "ms": 140764
-    },
-    {
-     "name": "Memorial Day",
-     "ms": 132161
-    },
-    {
-     "name": "Yoga Pants",
-     "ms": 169907
-    },
-    {
-     "name": "In the Middle of a Day Dream",
-     "ms": 170629
-    },
-    {
-     "name": "Just Go Dream",
-     "ms": 164816
-    },
-    {
-     "name": "Hurts but I Like It",
-     "ms": 137963
-    },
-    {
-     "name": "Real Down",
-     "ms": 135543
-    },
-    {
-     "name": "Buried Her Ashes",
-     "ms": 145194
-    },
-    {
-     "name": "Zero to One",
-     "ms": 137614
-    },
-    {
-     "name": "Drako",
-     "ms": 140178
-    },
-    {
-     "name": "Come On",
-     "ms": 93470
-    },
-    {
-     "name": "Committed",
-     "ms": 143276
-    },
-    {
-     "name": "Shadow Dancer",
-     "ms": 119369
-    },
-    {
-     "name": "Primitive",
-     "ms": 187252
-    },
-    {
-     "name": "Freely",
-     "ms": 141589
-    },
-    {
-     "name": "Chad",
-     "ms": 149844
-    },
-    {
-     "name": "Short Term Life Cycle",
-     "ms": 134780
-    },
-    {
-     "name": "Shine",
-     "ms": 163139
-    }
-   ]
-  },
-  {
-   "id": 6798936131,
-   "title": "Jekyll & Hyde",
-   "artist": "Petra",
-   "year": "2003",
-   "genre": "CCM",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/97/72/4a977209-1dec-7f06-689e-c023eb5099da/804147126759.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/jekyll-hyde/6798936131?uo=4",
-   "tracks": [
-    {
-     "name": "Jekyll & Hyde",
-     "ms": 184467
-    },
-    {
-     "name": "All About Who You Know",
-     "ms": 155400
-    },
-    {
-     "name": "Stand",
-     "ms": 199373
-    },
-    {
-     "name": "Woulda, Shoulda, Coulda",
-     "ms": 178560
-    },
-    {
-     "name": "Perfect World",
-     "ms": 193187
-    },
-    {
-     "name": "Test of Time",
-     "ms": 180987
-    },
-    {
-     "name": "I Will Seek You",
-     "ms": 154013
-    },
-    {
-     "name": "Life as We Know It",
-     "ms": 207747
-    },
-    {
-     "name": "Till Everything I Do",
-     "ms": 183813
-    },
-    {
-     "name": "Sacred Trust",
-     "ms": 232360
-    }
-   ]
-  },
-  {
-   "id": 936185474,
-   "title": "Stay Hard",
-   "artist": "Raven",
-   "year": "1985",
-   "genre": "Metal",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/f0/27/48/f0274838-7319-e207-119d-5313207621d9/603497895151.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/stay-hard/936185474?uo=4",
-   "tracks": [
-    {
-     "name": "Stay Hard",
-     "ms": 179280
-    },
-    {
-     "name": "When the Going Gets Tough",
-     "ms": 214280
-    },
-    {
-     "name": "On and On",
-     "ms": 233000
-    },
-    {
-     "name": "Get it Right",
-     "ms": 288840
-    },
-    {
-     "name": "Restless Child",
-     "ms": 164893
-    },
-    {
-     "name": "Power and the Glory",
-     "ms": 216840
-    },
-    {
-     "name": "Pray for the Sun",
-     "ms": 260760
-    },
-    {
-     "name": "Hard Ride",
-     "ms": 194507
-    },
-    {
-     "name": "Extract the Action",
-     "ms": 184227
-    },
-    {
-     "name": "The Bottom Line",
-     "ms": 216973
-    }
-   ]
-  },
-  {
-   "id": 1213797952,
-   "title": "Surf (2016 Remaster)",
-   "artist": "Pogo Pops",
-   "year": "1996",
-   "genre": "Indie Pop",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/01/77/73/01777367-3a1b-0521-8aa0-13aa7e985928/cover.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/surf-2016-remaster/1213797952?uo=4",
-   "tracks": [
-    {
-     "name": "My Mind Explodes",
-     "ms": 207133
-    },
-    {
-     "name": "Alligators",
-     "ms": 211093
-    },
-    {
-     "name": "I Took My Breath Away",
-     "ms": 163933
-    },
-    {
-     "name": "Magic Box",
-     "ms": 198040
-    },
-    {
-     "name": "Bottle of Rain",
-     "ms": 227133
-    },
-    {
-     "name": "The Famous Pretender",
-     "ms": 183200
-    },
-    {
-     "name": "Bleeding",
-     "ms": 258067
-    },
-    {
-     "name": "On Top of the World",
-     "ms": 192267
-    },
-    {
-     "name": "Closer to You",
-     "ms": 194893
-    },
-    {
-     "name": "I Can't Sleep",
-     "ms": 134107
-    },
-    {
-     "name": "Sister Moon",
-     "ms": 246533
-    },
-    {
-     "name": "Colourblind",
-     "ms": 261227
-    },
-    {
-     "name": "When Love Breaks Down",
-     "ms": 172707
-    }
-   ]
-  },
-  {
-   "id": 138624994,
-   "title": "Left for Dead",
-   "artist": "Lustra",
-   "year": "2006",
-   "genre": "Rock",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/ae/25/1aae251d-5269-b140-ad83-4285753c3654/mzi.pgjqczau.tif/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/left-for-dead/138624994?uo=4",
-   "tracks": [
-    {
-     "name": "Porno Getaway",
-     "ms": 121267
-    },
-    {
-     "name": "Scotty Doesn't Know",
-     "ms": 175200
-    },
-    {
-     "name": "Standing at Your Grave",
-     "ms": 271600
-    },
-    {
-     "name": "Stay Awake",
-     "ms": 169893
-    },
-    {
-     "name": "Sometimes",
-     "ms": 241573
-    },
-    {
-     "name": "Sniffing Cigarettes",
-     "ms": 182427
-    },
-    {
-     "name": "Scrambled",
-     "ms": 357667
-    },
-    {
-     "name": "Coming in Stereo",
-     "ms": 197707
-    },
-    {
-     "name": "Mark Foo",
-     "ms": 188560
-    },
-    {
-     "name": "Roll",
-     "ms": 185667
-    },
-    {
-     "name": "Papillion",
-     "ms": 223467
-    }
-   ]
-  },
-  {
-   "id": 352283056,
-   "title": "For Those Who Wait",
-   "artist": "Fireflight",
-   "year": "2010",
+   "id": 1724056016,
+   "title": "Counting My Blessings",
+   "artist": "Seph Schlueter",
+   "year": "2024",
    "genre": "Christian",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/2a/bd/b5/mzi.ltoptfyr.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/for-those-who-wait/352283056?uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/98/1d/40/981d4071-80f1-885a-574a-ffa88f6f319a/196589726179.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/counting-my-blessings/1724056016?uo=4",
    "tracks": [
     {
-     "name": "For Those Who Wait",
-     "ms": 246671
+     "name": "Running Back To You",
+     "ms": 200227
     },
     {
-     "name": "Desperate",
-     "ms": 174465
+     "name": "Counting My Blessings",
+     "ms": 209595
     },
     {
-     "name": "Fire In My Eyes",
-     "ms": 178378
+     "name": "Stay",
+     "ms": 227198
     },
     {
-     "name": "Core of My Addiction",
-     "ms": 193813
+     "name": "Never Known",
+     "ms": 238464
     },
     {
-     "name": "What I've Overcome",
-     "ms": 186109
+     "name": "Love Me Still",
+     "ms": 235175
     },
     {
-     "name": "Name",
-     "ms": 228945
+     "name": "Counting My Blessings (Acoustic)",
+     "ms": 208900
     },
     {
-     "name": "New Perspective",
-     "ms": 198824
+     "name": "Counting My Blessings (Collab Version)",
+     "ms": 210419
     },
     {
-     "name": "You Give Me That Feeling",
-     "ms": 202683
-    },
-    {
-     "name": "All I Need to Be",
-     "ms": 215050
-    },
-    {
-     "name": "Recovery Begins",
-     "ms": 292254
+     "name": "Counting My Blessings (Song Session)",
+     "ms": 214256
     }
    ]
   },
   {
-   "id": 1733284027,
-   "title": "Slow Jazz",
-   "artist": "Calming Slow Jazz Lounge",
+   "id": 1781804223,
+   "title": "Mufasa: The Lion King (Original Motion Picture Soundtrack)",
+   "artist": "Lin-Manuel Miranda & Lebo M",
    "year": "2024",
-   "genre": "Easy Listening",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/88/98/42/8898425a-e15c-32db-cb11-7eeaca168a06/cover.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/slow-jazz/1733284027?uo=4",
+   "genre": "Soundtrack",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/55/3d/b5553dd2-69f0-08a3-ceaf-15da134a3c18/24UM1IM28911.rgb.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/mufasa-the-lion-king-original-motion-picture-soundtrack/1781804223?uo=4",
    "tracks": [
     {
-     "name": "Harvest Roam",
-     "ms": 132414
+     "name": "Ngomso",
+     "ms": 76320
     },
     {
-     "name": "Reserved Complex",
-     "ms": 132414
+     "name": "Milele",
+     "ms": 147053
     },
     {
-     "name": "Cigar Touch",
-     "ms": 140690
+     "name": "I Always Wanted A Brother",
+     "ms": 214507
     },
     {
-     "name": "Promised Heat",
-     "ms": 140690
+     "name": "Bye Bye",
+     "ms": 135440
     },
     {
-     "name": "Complex Nap",
-     "ms": 140690
+     "name": "We Go Together",
+     "ms": 164107
     },
     {
-     "name": "Mature Expensive",
-     "ms": 140690
+     "name": "Tell Me It's You",
+     "ms": 147080
     },
     {
-     "name": "Champagne Designer",
-     "ms": 148966
-    },
-    {
-     "name": "Blues Mellowed",
-     "ms": 140690
-    },
-    {
-     "name": "Sensation Tavern",
-     "ms": 140690
-    },
-    {
-     "name": "Aurora Scene",
-     "ms": 132414
-    },
-    {
-     "name": "Book Bistro",
-     "ms": 148966
-    },
-    {
-     "name": "Taxi Rag",
-     "ms": 140690
-    },
-    {
-     "name": "Mail Intention",
-     "ms": 140690
-    },
-    {
-     "name": "Brush Component",
-     "ms": 140690
-    },
-    {
-     "name": "Precious Opera",
-     "ms": 140690
-    },
-    {
-     "name": "Swing Record",
-     "ms": 132414
-    },
-    {
-     "name": "Merry Lucky",
-     "ms": 140690
-    },
-    {
-     "name": "Dusky Ensemble",
-     "ms": 132414
-    },
-    {
-     "name": "Popular Hideaway",
-     "ms": 148966
-    },
-    {
-     "name": "Waitress Joyous",
-     "ms": 140690
-    },
-    {
-     "name": "Royal Priceless",
-     "ms": 132414
-    },
-    {
-     "name": "Translucent Workplace",
-     "ms": 140690
-    },
-    {
-     "name": "Express Serenade",
-     "ms": 140690
-    },
-    {
-     "name": "Downpour Discover",
-     "ms": 132414
-    },
-    {
-     "name": "Ride Colour",
-     "ms": 148966
-    },
-    {
-     "name": "Tint Wire",
-     "ms": 140690
-    },
-    {
-     "name": "Workplace Routine",
-     "ms": 148966
-    },
-    {
-     "name": "Sexy Grateful",
-     "ms": 132414
-    },
-    {
-     "name": "Opulent Melodious",
-     "ms": 140690
-    },
-    {
-     "name": "Lecture Coach",
-     "ms": 148966
+     "name": "Brother Betrayed",
+     "ms": 97253
     }
    ]
   },
   {
-   "id": 1452682272,
-   "title": "Schubert: Piano Sonatas Nos. 9 & 16",
-   "artist": "Mitsuko Uchida",
-   "year": "1998",
-   "genre": "Classical",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/73/e1/d7/73e1d7e4-2a26-4632-a971-36216c23ffc7/00028946259627.rgb.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/schubert-piano-sonatas-nos-9-16/1452682272?uo=4",
-   "tracks": [
-    {
-     "name": "Piano Sonata No. 16 in A Minor, D. 845: I. Moderato",
-     "ms": 809000
-    },
-    {
-     "name": "Piano Sonata No. 16 in A Minor, D. 845: II. Andante, poco mosso",
-     "ms": 701000
-    },
-    {
-     "name": "Piano Sonata No. 16 in A Minor, D. 845: III. Scherzo (Allegro Vivace) - Trio (Un poco più Lento)",
-     "ms": 452000
-    },
-    {
-     "name": "Piano Sonata No. 16 in A Minor, D. 845: IV. Rondo (Allegro Vivace)",
-     "ms": 298000
-    },
-    {
-     "name": "Piano Sonata No. 9 in B, D. 575: I. Allegro ma non troppo",
-     "ms": 481000
-    },
-    {
-     "name": "Piano Sonata No. 9 in B, D. 575: II. Andante",
-     "ms": 360000
-    },
-    {
-     "name": "Piano Sonata No. 9 in B, D. 575: III. Scherzo (Allegretto)",
-     "ms": 383000
-    },
-    {
-     "name": "Piano Sonata No. 9 in B, D. 575: IV. Allegro giusto",
-     "ms": 339000
-    }
-   ]
-  },
-  {
-   "id": 1650470755,
-   "title": "Come On In This House",
-   "artist": "Junior Wells",
-   "year": "1996",
-   "genre": "Blues",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4c/88/5a/4c885adc-d601-7c96-cba9-a9817cacbdef/22CRGIM34737.rgb.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/come-on-in-this-house/1650470755?uo=4",
-   "tracks": [
-    {
-     "name": "What My Momma Told Me / That's All Right (feat. Derek Trucks)",
-     "ms": 271400
-    },
-    {
-     "name": "Why Are People Like That? (feat. Sonny Landreth & Derek Trucks)",
-     "ms": 231893
-    },
-    {
-     "name": "Trust My Baby (feat. Corey Harris)",
-     "ms": 301293
-    },
-    {
-     "name": "Million Years Blues (feat. Alvin Youngblood Hart)",
-     "ms": 311827
-    },
-    {
-     "name": "Give Me One Reason (feat. Sonny Landreth)",
-     "ms": 302533
-    },
-    {
-     "name": "Ships On The Ocean (feat. Corey Harris)",
-     "ms": 327093
-    },
-    {
-     "name": "She Wants To Sell My Monkey (feat. Alvin Youngblood Hart)",
-     "ms": 272427
-    },
-    {
-     "name": "So Glad You're Mine (feat. John Mooney)",
-     "ms": 348333
-    },
-    {
-     "name": "Mystery Train (feat. Corey Harris & Bob Margolin)",
-     "ms": 420400
-    },
-    {
-     "name": "I'm Gonna Move To Kansas City (feat. Derek Trucks)",
-     "ms": 219693
-    },
-    {
-     "name": "King Fish Blues (feat. John Mooney)",
-     "ms": 318867
-    },
-    {
-     "name": "You Better Watch Yourself (feat. Derek Trucks)",
-     "ms": 226907
-    },
-    {
-     "name": "Come On In This House (feat. Bob Margolin)",
-     "ms": 353867
-    },
-    {
-     "name": "The Goat (feat. Corey Harris)",
-     "ms": 226827
-    }
-   ]
-  },
-  {
-   "id": 1452657727,
-   "title": "Mozart: Piano Sonatas Nos. 15 & 16 & Rondo in A Minor",
-   "artist": "Mitsuko Uchida",
-   "year": "1984",
-   "genre": "Classical",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e5/b6/5c/e5b65c3f-a605-3b57-c942-df45cb528157/06UMGIM05933.rgb.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/mozart-piano-sonatas-nos-15-16-rondo-in-a-minor/1452657727?uo=4",
-   "tracks": [
-    {
-     "name": "Piano Sonata No. 16 in C, K. 545 \"Sonata facile\": I. Allegro",
-     "ms": 273400
-    },
-    {
-     "name": "Piano Sonata No. 16 in C, K. 545 \"Sonata facile\": II. Andante",
-     "ms": 420413
-    },
-    {
-     "name": "Piano Sonata No. 16 in C, K. 545 \"Sonata facile\": III. Rondo. Allegro",
-     "ms": 120440
-    },
-    {
-     "name": "Rondo in A Minor, K. 511",
-     "ms": 648200
-    },
-    {
-     "name": "Piano Sonata No. 15 in F, K. 533/494: I. Allegro, K. 533",
-     "ms": 452493
-    },
-    {
-     "name": "Piano Sonata No. 15 in F, K. 533/494: II. Andante, K. 533",
-     "ms": 568200
-    },
-    {
-     "name": "Piano Sonata No. 15 in F, K. 533/494: III. Rondo. Allegretto, K. 494",
-     "ms": 366293
-    }
-   ]
-  },
-  {
-   "id": 356759704,
-   "title": "Chamber Music - Klughardt, A. - Loeffler, C. M. - White, F. - Hindemith, P. (Alex Klein, Richard Young, Ricardo Castro) (Poetic Inspirations)",
-   "artist": "Alex Klein, Richard Young & Richardo Castro",
-   "year": "2000",
-   "genre": "Classical",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/64/24/51/mzi.pbfygitc.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/chamber-music-klughardt-a-loeffler-c-m-white-f/356759704?uo=4",
-   "tracks": [
-    {
-     "name": "Schilflieder, Op. 28: No. 1. Langsam, traumerisch",
-     "ms": 223841
-    },
-    {
-     "name": "Schilflieder, Op. 28: No. 2. Leidenschaftlich erregt",
-     "ms": 161898
-    },
-    {
-     "name": "Schilflieder, Op. 28: No. 3. Zart, in ruhiger Bewegung",
-     "ms": 342432
-    },
-    {
-     "name": "Schilflieder, Op. 28: No. 4. Feurig",
-     "ms": 168249
-    },
-    {
-     "name": "Schilflieder, Op. 28: No. 5. Sehr ruhig",
-     "ms": 285219
-    },
-    {
-     "name": "2 Rapsodies : No. 1. L'Etang",
-     "ms": 573494
-    },
-    {
-     "name": "2 Rapsodies : No. 2. La Cornemuse",
-     "ms": 716499
-    },
-    {
-     "name": "The Nymph's Complaint for the Death of her Fawn",
-     "ms": 494977
-    },
-    {
-     "name": "Modinha",
-     "ms": 171625
-    },
-    {
-     "name": "Trio, Op. 47: Part I: Solo: Sehr lebhaft, sturmisch -",
-     "ms": 60228
-    },
-    {
-     "name": "Trio, Op. 47: Part I: Arioso: Sehr langsam -",
-     "ms": 272303
-    },
-    {
-     "name": "Trio, Op. 47: Part I: Duett: Lebhaft",
-     "ms": 94046
-    },
-    {
-     "name": "Trio, Op. 47: Part II, \"Potpourri\": I. Schnelle Halbe -",
-     "ms": 159405
-    },
-    {
-     "name": "Trio, Op. 47: Part II, \"Potpourri\": II. Lebhaft: Ganze Takte -",
-     "ms": 106280
-    },
-    {
-     "name": "Trio, Op. 47: Part II, \"Potpourri\": III. Schnelle Halbe -",
-     "ms": 96525
-    },
-    {
-     "name": "Trio, Op. 47: Part II, \"Potpourri\": IV. Prestissimo",
-     "ms": 100504
-    }
-   ]
-  },
-  {
-   "id": 1440863936,
-   "title": "Blue & Lonesome",
-   "artist": "The Rolling Stones",
-   "year": "2016",
-   "genre": "Blues",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6f/52/86/6f5286df-ba60-07f9-4ade-0707b9e12b2e/16UMGIM67928.rgb.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/blue-lonesome/1440863936?uo=4",
-   "tracks": [
-    {
-     "name": "Just Your Fool",
-     "ms": 136427
-    },
-    {
-     "name": "Commit a Crime",
-     "ms": 218307
-    },
-    {
-     "name": "Blue and Lonesome",
-     "ms": 187307
-    },
-    {
-     "name": "All of Your Love",
-     "ms": 286680
-    },
-    {
-     "name": "I Gotta Go",
-     "ms": 206173
-    },
-    {
-     "name": "Everybody Knows About My Good Thing",
-     "ms": 270827
-    },
-    {
-     "name": "Ride 'Em On Down",
-     "ms": 168987
-    },
-    {
-     "name": "Hate to See You Go",
-     "ms": 200787
-    },
-    {
-     "name": "Hoo Doo Blues",
-     "ms": 156840
-    },
-    {
-     "name": "Little Rain",
-     "ms": 212213
-    },
-    {
-     "name": "Just Like I Treat You",
-     "ms": 204653
-    },
-    {
-     "name": "I Can't Quit You Baby",
-     "ms": 313040
-    }
-   ]
-  },
-  {
-   "id": 1850493986,
-   "title": "Point Of View",
-   "artist": "Mudanisi",
-   "year": "2025",
-   "genre": "Lounge",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/86/78/52867879-62cd-077c-2bf7-c3b5f199b01a/cover.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/point-of-view/1850493986?uo=4",
-   "tracks": [
-    {
-     "name": "Emoyeni (feat. Khanya Khanyile)",
-     "ms": 326858
-    },
-    {
-     "name": "Ixesha (feat. Arasoulsax)",
-     "ms": 378308
-    },
-    {
-     "name": "I See You (feat. Niki Gud) [Bossaafro Remix]",
-     "ms": 456576
-    },
-    {
-     "name": "Life Is For The Living (feat. Luyandusapho)",
-     "ms": 427200
-    },
-    {
-     "name": "Say You Wanna Stay (feat. Fakazile)",
-     "ms": 357895
-    },
-    {
-     "name": "Ofanelwe (feat. Fakazile)",
-     "ms": 322222
-    },
-    {
-     "name": "Uthingo (feat. Luyandusapho)",
-     "ms": 378947
-    },
-    {
-     "name": "Amen (feat. Ndumiso Beloved)",
-     "ms": 390330
-    }
-   ]
-  },
-  {
-   "id": 1564171065,
-   "title": "Heart To Heart",
-   "artist": "Norman Brown",
-   "year": "2020",
+   "id": 1308538125,
+   "title": "Time Out",
+   "artist": "Dave Brubeck",
+   "year": "1959",
    "genre": "Jazz",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/72/04/99/7204992f-267c-3a49-c511-322e7977f985/00016351548122_Cover.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/heart-to-heart/1564171065?uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a4/1d/0c/a41d0c97-00ed-b02a-b488-9b6cff226084/5099748041227.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/time-out/1308538125?uo=4",
    "tracks": [
     {
-     "name": "Heading Wes",
-     "ms": 201867
+     "name": "Blue Rondo à la Turk",
+     "ms": 403640
     },
     {
-     "name": "Heart To Heart",
-     "ms": 251467
+     "name": "Strange Meadow Lark",
+     "ms": 442227
     },
     {
-     "name": "Unconditional",
-     "ms": 223880
+     "name": "Take Five",
+     "ms": 324133
     },
     {
-     "name": "Amen",
-     "ms": 215187
+     "name": "Three to Get Ready",
+     "ms": 323867
     },
     {
-     "name": "Just Groovin'",
-     "ms": 265587
+     "name": "Kathy's Waltz",
+     "ms": 287840
     },
     {
-     "name": "Brighter My Light Shines",
-     "ms": 263280
+     "name": "Everybody's Jumpin'",
+     "ms": 262733
     },
     {
-     "name": "She's Mine",
-     "ms": 316747
-    },
-    {
-     "name": "I Miss Your Groove",
-     "ms": 217400
-    },
-    {
-     "name": "Ocean Breeze",
-     "ms": 253253
-    },
-    {
-     "name": "Keep the Faith",
-     "ms": 225133
-    },
-    {
-     "name": "Outside the Norm",
-     "ms": 507587
+     "name": "Pick up Sticks",
+     "ms": 256467
     }
    ]
   },
   {
-   "id": 1776791450,
-   "title": "Space (feat. Tranquil Reflections)",
-   "artist": "Frederic Cilia",
+   "id": 1741945258,
+   "title": "Monster Truck",
+   "artist": "Heaven Skate",
    "year": "2024",
-   "genre": "Pop",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/f2/b9/a1f2b9f6-7963-938f-1201-3e8282553ffb/artwork.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/space-feat-tranquil-reflections/1776791450?uo=4",
+   "genre": "Punk",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/6f/c1/656fc146-045d-e279-283f-c294b593a147/artwork.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/monster-truck/1741945258?uo=4",
    "tracks": [
     {
-     "name": "Space (feat. Tranquil Reflections) [Pt. 1]",
-     "ms": 131156
+     "name": "Sidewalk Surfin'",
+     "ms": 200833
     },
     {
-     "name": "Space (feat. Tranquil Reflections) [Pt. 2]",
-     "ms": 131156
+     "name": "Deceptacon",
+     "ms": 149175
     },
     {
-     "name": "Space (feat. Tranquil Reflections) [Pt. 3]",
-     "ms": 131156
+     "name": "SK8 or DIE",
+     "ms": 93000
     },
     {
-     "name": "Space (feat. Tranquil Reflections) [Pt. 4]",
-     "ms": 131156
+     "name": "Surfin' Bird",
+     "ms": 117125
     },
     {
-     "name": "Space (feat. Tranquil Reflections) [Pt. 5]",
-     "ms": 131156
+     "name": "Can't Go Sleep",
+     "ms": 187786
     },
     {
-     "name": "Space (feat. Tranquil Reflections) [Pt. 6]",
-     "ms": 131156
+     "name": "Pig Farm",
+     "ms": 80588
     },
     {
-     "name": "Space (feat. Tranquil Reflections) [Pt. 7]",
-     "ms": 131156
+     "name": "Drinkin' and Smokin'",
+     "ms": 259665
     },
     {
-     "name": "Space (feat. Tranquil Reflections) [Pt. 8]",
-     "ms": 131156
+     "name": "County Line",
+     "ms": 158076
     },
     {
-     "name": "Space (feat. Tranquil Reflections) [Pt. 9]",
-     "ms": 131156
+     "name": "Honky Tonkin'",
+     "ms": 215307
+    },
+    {
+     "name": "Ain't Goin' Down ('Til the Sun Comes Up)",
+     "ms": 191209
     }
    ]
   },
   {
-   "id": 699511308,
-   "title": "Virgins",
-   "artist": "Tim Hecker",
-   "year": "2013",
-   "genre": "Electronic",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/52/31/c3/5231c34d-8566-0e12-73fa-6be28ff4ed7e/dj.qeqrsvxx.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/virgins/699511308?uo=4",
+   "id": 1422655717,
+   "title": "Getz/Gilberto",
+   "artist": "Stan Getz & João Gilberto",
+   "year": "1964",
+   "genre": "Jazz",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/04/b8/5404b8fd-3dbf-9fe1-0513-4611c4dec84e/06UMGIM14182.rgb.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/getz-gilberto/1422655717?uo=4",
    "tracks": [
     {
-     "name": "Prism",
-     "ms": 173504
+     "name": "The Girl from Ipanema",
+     "ms": 317947
     },
     {
-     "name": "Virginal I",
-     "ms": 376796
+     "name": "Doralice",
+     "ms": 168253
     },
     {
-     "name": "Radiance",
-     "ms": 202982
+     "name": "Para Machuchar Meu Coração",
+     "ms": 308199
     },
     {
-     "name": "Live Room",
-     "ms": 421968
+     "name": "Desafinado",
+     "ms": 248040
     },
     {
-     "name": "Live Room Out",
-     "ms": 157369
+     "name": "Corcovado (Quiet Nights of Quiet Stars)",
+     "ms": 259813
     },
     {
-     "name": "Virginal II",
-     "ms": 323677
+     "name": "Só Danço Samba (feat. Antônio Carlos Jobim)",
+     "ms": 215013
     },
     {
-     "name": "Black Refraction",
-     "ms": 213769
+     "name": "O Grande Amor (feat. Antônio Carlos Jobim)",
+     "ms": 330448
     },
     {
-     "name": "Incense at Abu Ghraib",
-     "ms": 113587
-    },
-    {
-     "name": "Amps, Drugs, Harmonium",
-     "ms": 183219
-    },
-    {
-     "name": "Stigmata I",
-     "ms": 138296
-    },
-    {
-     "name": "Stigmata II",
-     "ms": 236133
-    },
-    {
-     "name": "Stab Variation",
-     "ms": 390837
+     "name": "Vivo Sónhando",
+     "ms": 174749
     }
    ]
   },
   {
-   "id": 267023637,
-   "title": "A Guide to Love, Loss & Desperation",
-   "artist": "The Wombats",
-   "year": "2007",
-   "genre": "Alternative",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/fe/39/98/mzi.qprcdfud.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/a-guide-to-love-loss-desperation/267023637?uo=4",
+   "id": 1440844661,
+   "title": "The Godfather (Soundtrack from the Motion Picture)",
+   "artist": "Nino Rota",
+   "year": "1972",
+   "genre": "Soundtrack",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2f/60/1d/2f601d13-4531-dbdc-bb25-334be4a1018f/00602547196729.rgb.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/the-godfather-soundtrack-from-the-motion-picture/1440844661?uo=4",
    "tracks": [
     {
-     "name": "Tales of Girls, Boys and Marsupials",
-     "ms": 69960
+     "name": "Main Title (The Godfather Waltz)",
+     "ms": 184898
     },
     {
-     "name": "Kill the Director",
-     "ms": 161560
+     "name": "I Have But One Heart (feat. Al Martino)",
+     "ms": 176607
     },
     {
-     "name": "Moving to New York",
-     "ms": 210560
+     "name": "The Pickup",
+     "ms": 176165
     },
     {
-     "name": "Lost In the Post",
-     "ms": 186333
+     "name": "Connie's Wedding",
+     "ms": 93462
     },
     {
-     "name": "Party In a Forest (Where's Laura?)",
-     "ms": 206613
+     "name": "The Halls of Fear",
+     "ms": 131788
     },
     {
-     "name": "School Uniforms",
-     "ms": 194000
+     "name": "Sicilian Pastorale",
+     "ms": 181930
     },
     {
-     "name": "Here Comes the Anxiety",
-     "ms": 151293
+     "name": "Love Theme from \"The Godfather\"",
+     "ms": 158999
     },
     {
-     "name": "Let's Dance to Joy Division",
-     "ms": 191293
+     "name": "The Godfather Waltz",
+     "ms": 215236
     },
     {
-     "name": "Backfire At the Disco",
-     "ms": 192933
+     "name": "Apollonia",
+     "ms": 81806
     },
     {
-     "name": "Little Miss Pipedream",
-     "ms": 252360
+     "name": "The New Godfather",
+     "ms": 119497
     },
     {
-     "name": "Dr. Suzanne Mattox PhD",
-     "ms": 212467
+     "name": "The Baptism",
+     "ms": 110146
     },
     {
-     "name": "Patricia the Stripper",
-     "ms": 241387
-    },
-    {
-     "name": "My First Wedding (Hidden Track)",
-     "ms": 274805
+     "name": "The Godfather Finale",
+     "ms": 230839
     }
    ]
   },
   {
-   "id": 1646504803,
-   "title": "Hymns (Live)",
-   "artist": "Tasha Cobbs Leonard",
-   "year": "2022",
-   "genre": "Gospel",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9d/79/ed/9d79edd2-c528-1580-7f33-98ded72c3d52/22UMGIM82635.rgb.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/hymns-live/1646504803?uo=4",
-   "tracks": [
-    {
-     "name": "Reach Out And Touch The Lord (Live)",
-     "ms": 150312
-    },
-    {
-     "name": "The Moment (Live)",
-     "ms": 441386
-    },
-    {
-     "name": "Burdens Down (Live)",
-     "ms": 262125
-    },
-    {
-     "name": "Glory Glory Hallelujah (Live)",
-     "ms": 27940
-    },
-    {
-     "name": "Warrior Of Heaven (Live)",
-     "ms": 415020
-    },
-    {
-     "name": "Jesus Is Mine (Live)",
-     "ms": 377641
-    },
-    {
-     "name": "Jesus Lover Of My Soul (Live)",
-     "ms": 539137
-    },
-    {
-     "name": "Jesus Lover Of My Soul (Reprise / Live)",
-     "ms": 260909
-    },
-    {
-     "name": "Power (Live)",
-     "ms": 465579
-    },
-    {
-     "name": "Power (Reprise / Live)",
-     "ms": 130742
-    },
-    {
-     "name": "At The Cross (Live)",
-     "ms": 309776
-    },
-    {
-     "name": "Let The People Rejoice (Live)",
-     "ms": 252206
-    },
-    {
-     "name": "Counting My Blessings (Live)",
-     "ms": 451100
-    },
-    {
-     "name": "The Church I Grew Up In (Intro / Live)",
-     "ms": 188109
-    },
-    {
-     "name": "The Church I Grew Up In (Live)",
-     "ms": 296715
-    },
-    {
-     "name": "The Church I Grew Up In (Reprise / Live)",
-     "ms": 112440
-    },
-    {
-     "name": "Jesus What A Friend (Live)",
-     "ms": 398737
-    },
-    {
-     "name": "Jesus What A Friend (Reprise / Live)",
-     "ms": 272394
-    },
-    {
-     "name": "What A Friend We Have In Jesus (Live)",
-     "ms": 133669
-    },
-    {
-     "name": "Holy (Live)",
-     "ms": 358287
-    },
-    {
-     "name": "Agnus Dei (Live)",
-     "ms": 85568
-    },
-    {
-     "name": "Under My Feet (Praise Break) [Live]",
-     "ms": 460195
-    },
-    {
-     "name": "I Surrender (Live)",
-     "ms": 316963
-    },
-    {
-     "name": "It Is Well (Live)",
-     "ms": 426734
-    },
-    {
-     "name": "The Moment",
-     "ms": 440878
-    },
-    {
-     "name": "Jesus Lover Of My Soul",
-     "ms": 545515
-    },
-    {
-     "name": "The Church I Grew Up In",
-     "ms": 300070
-    }
-   ]
-  },
-  {
-   "id": 911486606,
-   "title": "Exotica",
-   "artist": "Philip Green and His Orchestra",
-   "year": "2014",
-   "genre": "Pop",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/cf/a2/f2/cfa2f2a3-889d-a633-edc4-da07d7df5c5f/8718858857135.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/exotica/911486606?uo=4",
-   "tracks": [
-    {
-     "name": "Exotica (From \"Maku and the Monkey Ballet\")",
-     "ms": 196680
-    },
-    {
-     "name": "Caravan",
-     "ms": 155387
-    },
-    {
-     "name": "Poor Butterfly",
-     "ms": 196200
-    },
-    {
-     "name": "Ha'penny Breeze",
-     "ms": 250160
-    },
-    {
-     "name": "These Foolish Things",
-     "ms": 266853
-    },
-    {
-     "name": "Barcarolle",
-     "ms": 182000
-    },
-    {
-     "name": "In a Sentimental Mood",
-     "ms": 181453
-    },
-    {
-     "name": "La Violetera (From \"City Lights\")",
-     "ms": 268640
-    },
-    {
-     "name": "Frenesi (Cancion Tropical)",
-     "ms": 202867
-    },
-    {
-     "name": "Rhapsody in Blue",
-     "ms": 395093
-    },
-    {
-     "name": "Cry of the Wild Goose",
-     "ms": 152800
-    },
-    {
-     "name": "Tiara Tahiti",
-     "ms": 137347
-    },
-    {
-     "name": "I'll Follow My Secret Heart",
-     "ms": 203773
-    },
-    {
-     "name": "Running of the Rails",
-     "ms": 183133
-    }
-   ]
-  },
-  {
-   "id": 192751993,
-   "title": "1916",
-   "artist": "Motörhead",
-   "year": "1991",
-   "genre": "Metal",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/50/7f/d6/mzi.pqwtzcth.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/1916/192751993?uo=4",
-   "tracks": [
-    {
-     "name": "The One to Sing the Blues",
-     "ms": 187213
-    },
-    {
-     "name": "I'm So Bad (Baby I Don't Care)",
-     "ms": 193667
-    },
-    {
-     "name": "No Voices In The Sky",
-     "ms": 252387
-    },
-    {
-     "name": "Going to Brazil",
-     "ms": 149027
-    },
-    {
-     "name": "Nightmare / The Dreamtime",
-     "ms": 280093
-    },
-    {
-     "name": "Love Me Forever",
-     "ms": 327547
-    },
-    {
-     "name": "Angel City",
-     "ms": 237120
-    },
-    {
-     "name": "Make My Day",
-     "ms": 264560
-    },
-    {
-     "name": "Ramones",
-     "ms": 85867
-    },
-    {
-     "name": "Shut You Down",
-     "ms": 160507
-    },
-    {
-     "name": "1916",
-     "ms": 224640
-    }
-   ]
-  },
-  {
-   "id": 378846102,
-   "title": "Bach: Violin Concertos, BWV 1041 & 1042 & Concerto for Two Violins, BWV 1043",
-   "artist": "Ton Koopman, Alison Bury & Monica Huggett",
-   "year": "1987",
+   "id": 1794898888,
+   "title": "J. S. Bach: Mass in B Minor, BWV 232",
+   "artist": "Raphaël Pichon, Pygmalion, Julie Roset, Beth Taylor, Lucile Richardot, Emiliano Gonzalez Toro & Christian Immler",
+   "year": "2025",
    "genre": "Classical",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/11/b5/60/11b560e0-f522-f678-bcfe-ad1543428e7c/mzi.ymjhqqbp.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/bach-violin-concertos-bwv-1041-1042-concerto-for-two/378846102?uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/a1/27/25a12755-8f6b-b3eb-85d0-79099ca4f460/3149020952306_cover.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/j-s-bach-mass-in-b-minor-bwv-232/1794898888?uo=4",
    "tracks": [
     {
-     "name": "Violin Concerto No. 2 in E Major, BWV 1042: I. Allegro",
-     "ms": 462893
+     "name": "Mass in B Minor, BWV 232: I. Missa. Kyrie, Gloria: No. 1, Kyrie eleison I",
+     "ms": 600067
     },
     {
-     "name": "Violin Concerto No. 2 in E Major, BWV 1042: II. Adagio",
-     "ms": 385333
+     "name": "Mass in B Minor, BWV 232: I. Missa. Kyrie, Gloria: No. 2, Christe eleison",
+     "ms": 272133
     },
     {
-     "name": "Violin Concerto No. 2 in E Major, BWV 1042: III. Allegro assai",
-     "ms": 166000
+     "name": "Mass in B Minor, BWV 232: I. Missa. Kyrie, Gloria: No. 3, Kyrie eleison II",
+     "ms": 264827
     },
     {
-     "name": "Violin Concerto No. 1 in A Minor, BWV 1041: I. —",
-     "ms": 223960
+     "name": "Mass in B Minor, BWV 232: I. Missa. Kyrie, Gloria: No. 4, Gloria in excelsis",
+     "ms": 93813
     },
     {
-     "name": "Violin Concerto No. 1 in A Minor, BWV 1041: II. Andante",
-     "ms": 348467
+     "name": "Mass in B Minor, BWV 232: I. Missa. Kyrie, Gloria: No. 5, Et in terra pax",
+     "ms": 315920
     },
     {
-     "name": "Violin Concerto No. 1 in A Minor, BWV 1041: III. Allegro assai",
-     "ms": 219307
+     "name": "Mass in B Minor, BWV 232: I. Missa. Kyrie, Gloria: No. 6, Laudamus te",
+     "ms": 251533
     },
     {
-     "name": "Concerto for Two Violins in D Minor, BWV 1043: I. Vivace",
-     "ms": 224467
+     "name": "Mass in B Minor, BWV 232: I. Missa. Kyrie, Gloria: No. 7, Gratias agimus tibi",
+     "ms": 200827
     },
     {
-     "name": "Concerto for Two Violins in D Minor, BWV 1043: II. Largo ma non tanto",
-     "ms": 378200
+     "name": "Mass in B Minor, BWV 232: I. Missa. Kyrie, Gloria: No. 8, Domine Deus",
+     "ms": 309640
     },
     {
-     "name": "Concerto for Two Violins in D Minor, BWV 1043: III. Allegro",
-     "ms": 280333
+     "name": "Mass in B Minor, BWV 232: I. Missa. Kyrie, Gloria: No. 9, Qui tollis peccata mundi",
+     "ms": 226200
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: I. Missa. Kyrie, Gloria: No. 10, Qui sedes ad dextram Patris",
+     "ms": 237240
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: I. Missa. Kyrie, Gloria: No. 11, Quoniam tu solus sanctus",
+     "ms": 244973
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: I. Missa. Kyrie, Gloria: No. 12, Cum Sancto Spiritu",
+     "ms": 216933
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: II. Symbolum Nicenum. Credo: No. 13, Credo in unum Deum",
+     "ms": 99707
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: II. Symbolum Nicenum. Credo: No. 14, Patrem omnipotentem",
+     "ms": 111587
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: II. Symbolum Nicenum. Credo: No. 15, Et in unum Dominum",
+     "ms": 254000
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: II. Symbolum Nicenum. Credo: No. 16, Et incarnatus est",
+     "ms": 223627
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: II. Symbolum Nicenum. Credo: No. 17, Crucifixus",
+     "ms": 151440
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: II. Symbolum Nicenum. Credo: No. 18, Et resurrexit",
+     "ms": 222147
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: II. Symbolum Nicenum. Credo: No. 19, Et in Spiritum Sanctum Dominum",
+     "ms": 287253
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: II. Symbolum Nicenum. Credo: No. 20, Confiteor",
+     "ms": 276800
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: II. Symbolum Nicenum. Credo: No. 21, Et expecto",
+     "ms": 117880
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: III. Sanctus: No. 22, Sanctus. Pleni sunt cœli",
+     "ms": 310680
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: IV. Osanna, Benedictus, Agnus Dei, Dona nobis pacem: No. 23, Osanna in excelsis",
+     "ms": 154787
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: IV. Osanna, Benedictus, Agnus Dei, Dona nobis pacem: No. 24, Benedictus",
+     "ms": 278080
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: IV. Osanna, Benedictus, Agnus Dei, Dona nobis pacem: No. 25, Osanna in excelsis",
+     "ms": 156413
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: IV. Osanna, Benedictus, Agnus Dei, Dona nobis pacem: No. 26, Agnus Dei",
+     "ms": 331373
+    },
+    {
+     "name": "Mass in B Minor, BWV 232: IV. Osanna, Benedictus, Agnus Dei, Dona nobis pacem: No. 27, Dona nobis pacem",
+     "ms": 227720
     }
    ]
   },
   {
-   "id": 1434512718,
-   "title": "The Hip Jazz Harp of Dorothy Ashby, Vol. 2",
-   "artist": "Dorothy Ashby",
-   "year": "1965",
-   "genre": "Hard Bop",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/cc/05/04cc0574-008e-ba78-7692-57e5c10d342d/5055869531443.png/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/the-hip-jazz-harp-of-dorothy-ashby-vol-2/1434512718?uo=4",
+   "id": 1485044641,
+   "title": "Not Without a Fight",
+   "artist": "New Found Glory",
+   "year": "2009",
+   "genre": "Alternative",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/62/90/eb/6290eb2a-ebe0-8d88-a55f-75d6bf30c3b7/0045778700837.png/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/not-without-a-fight/1485044641?uo=4",
    "tracks": [
     {
-     "name": "Lonely Melody",
-     "ms": 229480
+     "name": "Right Where We Left Off",
+     "ms": 185040
     },
     {
-     "name": "Secret Love",
-     "ms": 215973
+     "name": "Don't Let Her Pull You Down",
+     "ms": 208267
     },
     {
-     "name": "Gloomy Sunday",
-     "ms": 159093
+     "name": "Listen to Your Friends",
+     "ms": 199707
     },
     {
-     "name": "Satin Doll",
-     "ms": 284440
+     "name": "47",
+     "ms": 171533
     },
     {
-     "name": "John R.",
-     "ms": 197653
+     "name": "Truck Stop Blues",
+     "ms": 134933
     },
     {
-     "name": "LI'l Darlin'",
-     "ms": 273093
+     "name": "Tangled Up",
+     "ms": 192920
     },
     {
-     "name": "Booze",
-     "ms": 133840
+     "name": "I'll Never Love Again",
+     "ms": 158293
     },
     {
-     "name": "Django",
-     "ms": 276507
+     "name": "Reasons",
+     "ms": 178933
     },
     {
-     "name": "You Stepped out of a Dream",
-     "ms": 179520
+     "name": "Such a Mess",
+     "ms": 162440
     },
     {
-     "name": "Stranger in Paradise",
-     "ms": 201280
+     "name": "Heartless at Best",
+     "ms": 223920
     },
     {
-     "name": "The Man I Love",
+     "name": "This Isn't You",
+     "ms": 168560
+    },
+    {
+     "name": "Don't Let This Be the End",
      "ms": 182040
     },
     {
-     "name": "My Ship",
-     "ms": 228120
-    },
-    {
-     "name": "Love Is Here to Stay",
-     "ms": 167707
-    },
-    {
-     "name": "I've Never Been in Love Before",
-     "ms": 148720
-    },
-    {
-     "name": "Laura",
-     "ms": 185440
+     "name": "I'm the Fool",
+     "ms": 218267
     }
    ]
   },
   {
-   "id": 250998382,
-   "title": "Milestones",
-   "artist": "Miles Davis",
-   "year": "1958",
-   "genre": "Jazz",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/60/b1/a6/60b1a664-92ad-d0b1-bbe3-d3fb5356ead7/dj.uciwfhtq.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/milestones/250998382?uo=4",
-   "tracks": [
-    {
-     "name": "Dr. Jekyll",
-     "ms": 345933
-    },
-    {
-     "name": "Sid's Ahead",
-     "ms": 779160
-    },
-    {
-     "name": "Two Bass Hit",
-     "ms": 310733
-    },
-    {
-     "name": "Milestones",
-     "ms": 342067
-    },
-    {
-     "name": "Billy Boy",
-     "ms": 430400
-    },
-    {
-     "name": "Straight, No Chaser",
-     "ms": 635067
-    },
-    {
-     "name": "Two Bass Hit (Alternate Take)",
-     "ms": 269893
-    },
-    {
-     "name": "Milestones (Alternate Take)",
-     "ms": 358907
-    },
-    {
-     "name": "Straight, No Chaser (Alternate Take)",
-     "ms": 628600
-    }
-   ]
-  },
-  {
-   "id": 1490169628,
-   "title": "Phantom Anthem (Instrumental Edition)",
-   "artist": "August Burns Red",
+   "id": 1193693970,
+   "title": "Country Blues Selections",
+   "artist": "Piedmont Bluz",
    "year": "2017",
-   "genre": "Metal",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e2/ef/ef/e2efef84-b2e5-5efc-af91-0dbe5b961ad0/19CRGIM18716.rgb.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/phantom-anthem-instrumental-edition/1490169628?uo=4",
-   "tracks": [
-    {
-     "name": "King Of Sorrow (Instrumental)",
-     "ms": 247158
-    },
-    {
-     "name": "Hero Of The Half Truth (Instrumental)",
-     "ms": 306000
-    },
-    {
-     "name": "The Frost (Instrumental)",
-     "ms": 288666
-    },
-    {
-     "name": "Lifeline (Instrumental)",
-     "ms": 335936
-    },
-    {
-     "name": "Invisible Enemy (Instrumental)",
-     "ms": 278322
-    },
-    {
-     "name": "Quake (Instrumental)",
-     "ms": 249600
-    },
-    {
-     "name": "Coordinates (Instrumental)",
-     "ms": 312253
-    },
-    {
-     "name": "Generations (Instrumental)",
-     "ms": 360507
-    },
-    {
-     "name": "Float (Instrumental)",
-     "ms": 255253
-    },
-    {
-     "name": "Dangerous (Instrumental)",
-     "ms": 262099
-    },
-    {
-     "name": "Carbon Copy (Instrumental)",
-     "ms": 343045
-    }
-   ]
-  },
-  {
-   "id": 1440857161,
-   "title": "Born This Way (Special Edition)",
-   "artist": "Lady Gaga",
-   "year": "2011",
-   "genre": "Pop",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/9f/0f/429f0fd2-30bd-b64e-27fc-76d8fbbd0988/11UMGIM12476.rgb.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/born-this-way-special-edition/1440857161?uo=4",
-   "tracks": [
-    {
-     "name": "Marry the Night",
-     "ms": 264523
-    },
-    {
-     "name": "Born This Way",
-     "ms": 260258
-    },
-    {
-     "name": "Government Hooker",
-     "ms": 254270
-    },
-    {
-     "name": "Judas",
-     "ms": 249071
-    },
-    {
-     "name": "Americano",
-     "ms": 246488
-    },
-    {
-     "name": "Hair",
-     "ms": 308047
-    },
-    {
-     "name": "Scheiße",
-     "ms": 225469
-    },
-    {
-     "name": "Bloody Mary",
-     "ms": 244765
-    },
-    {
-     "name": "Black Jesus + Amen Fashion",
-     "ms": 216281
-    },
-    {
-     "name": "Bad Kids",
-     "ms": 230977
-    },
-    {
-     "name": "Fashion of His Love",
-     "ms": 219114
-    },
-    {
-     "name": "Highway Unicorn (Road To Love)",
-     "ms": 255740
-    },
-    {
-     "name": "Heavy Metal Lover",
-     "ms": 252555
-    },
-    {
-     "name": "Electric Chapel",
-     "ms": 252238
-    },
-    {
-     "name": "The Queen",
-     "ms": 316517
-    },
-    {
-     "name": "Yoü and I",
-     "ms": 307364
-    },
-    {
-     "name": "The Edge of Glory",
-     "ms": 321545
-    },
-    {
-     "name": "Born This Way (The Country Road Version)",
-     "ms": 261276
-    },
-    {
-     "name": "Judas (DJ White Shadow Remix)",
-     "ms": 247483
-    },
-    {
-     "name": "Marry the Night (Zedd Remix)",
-     "ms": 260583
-    },
-    {
-     "name": "Scheiße (DJ White Shadow Mugler)",
-     "ms": 575229
-    },
-    {
-     "name": "Fashion of His Love (Fernando Garibay Remix)",
-     "ms": 225073
-    }
-   ]
-  },
-  {
-   "id": 1398892453,
-   "title": "Soul Blues",
-   "artist": "Various Artists",
-   "year": "2018",
    "genre": "Blues",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/89/3f/83/893f8353-912f-f504-e425-fa18472ef74a/842474182680.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/soul-blues/1398892453?uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/3a/86/75/3a867513-579a-b56d-a947-817309703db4/artwork.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/country-blues-selections/1193693970?uo=4",
    "tracks": [
     {
-     "name": "Satisfaction (I Can't Get No)",
-     "ms": 165067
+     "name": "That's No Way to Get Along",
+     "ms": 296653
     },
     {
-     "name": "Why I Sing the Blues",
-     "ms": 185307
+     "name": "C C Rider",
+     "ms": 313520
     },
     {
-     "name": "Hard Times (No One Knows Better Than I)",
-     "ms": 175773
+     "name": "Future Blues",
+     "ms": 247001
     },
     {
-     "name": "Mustang Sally",
-     "ms": 187267
+     "name": "Louis Collins",
+     "ms": 262000
     },
     {
-     "name": "I Got a Feeling",
-     "ms": 144667
+     "name": "Big Road Blues",
+     "ms": 285000
     },
     {
-     "name": "Stormy Monday",
-     "ms": 298053
+     "name": "Fishin' Blues",
+     "ms": 202000
     },
     {
-     "name": "I've Just Been Feeling Bad",
-     "ms": 161973
+     "name": "Turn Your Money Green",
+     "ms": 208000
     },
     {
-     "name": "You Don't Miss Your Water",
-     "ms": 165253
+     "name": "Trouble I've Had It All My Days",
+     "ms": 271200
     },
     {
-     "name": "Boom Boom",
-     "ms": 167769
+     "name": "Drunken Barrelhouse",
+     "ms": 215001
     },
     {
-     "name": "Goodbye Baby (Baby Goodbye)",
-     "ms": 196029
-    },
-    {
-     "name": "Young Boy Blues",
-     "ms": 140667
-    },
-    {
-     "name": "Your Good Thing (Is About to End)",
-     "ms": 178493
-    },
-    {
-     "name": "Just One Look",
-     "ms": 147960
-    },
-    {
-     "name": "Red Rooster",
-     "ms": 240476
-    },
-    {
-     "name": "Don't Make It So Hard On Me",
-     "ms": 171200
-    },
-    {
-     "name": "A Fool for a Fool",
-     "ms": 156893
-    },
-    {
-     "name": "My Special Prayer",
-     "ms": 182867
-    },
-    {
-     "name": "Young Woman's Blues",
-     "ms": 170773
-    },
-    {
-     "name": "Expressway (To Your Heart)",
-     "ms": 185200
-    },
-    {
-     "name": "Born Under a Bad Sign",
-     "ms": 187600
-    },
-    {
-     "name": "Blues In the Night",
-     "ms": 201000
-    },
-    {
-     "name": "Night Time Is the Right Time",
-     "ms": 160400
-    },
-    {
-     "name": "I Got My Mojo Working",
-     "ms": 153027
-    },
-    {
-     "name": "That Will Never Do",
-     "ms": 145409
-    },
-    {
-     "name": "Goin' Down Slow",
-     "ms": 362427
-    },
-    {
-     "name": "On Your Way Down",
-     "ms": 238093
+     "name": "Guitar Rag",
+     "ms": 275000
     }
    ]
   },
   {
-   "id": 1703573441,
-   "title": "Taylor Swift - 1989 - Piano Covers (feat. Relaxing Piano & Classic Songs On Piano)",
-   "artist": "Piano Covers",
-   "year": "2023",
+   "id": 1122775993,
+   "title": "A Rush of Blood to the Head",
+   "artist": "Coldplay",
+   "year": "2002",
+   "genre": "Alternative",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/b4/2a/b9b42ad1-1e25-5096-da43-497a247e69a3/190295978051.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/a-rush-of-blood-to-the-head/1122775993?uo=4",
+   "tracks": [
+    {
+     "name": "Politik",
+     "ms": 318181
+    },
+    {
+     "name": "In My Place",
+     "ms": 228523
+    },
+    {
+     "name": "God Put a Smile Upon Your Face",
+     "ms": 296493
+    },
+    {
+     "name": "The Scientist",
+     "ms": 308930
+    },
+    {
+     "name": "Clocks",
+     "ms": 306906
+    },
+    {
+     "name": "Daylight",
+     "ms": 327382
+    },
+    {
+     "name": "Green Eyes",
+     "ms": 222729
+    },
+    {
+     "name": "Warning Sign",
+     "ms": 330570
+    },
+    {
+     "name": "A Whisper",
+     "ms": 237926
+    },
+    {
+     "name": "A Rush of Blood to the Head",
+     "ms": 350710
+    },
+    {
+     "name": "Amsterdam",
+     "ms": 319604
+    }
+   ]
+  },
+  {
+   "id": 1437343028,
+   "title": "Power & the Glory (Remastered)",
+   "artist": "Saxon",
+   "year": "1983",
+   "genre": "Hard Rock",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/55/ce/cc/55cecc39-2308-bb0d-be29-78a595f91396/0724352130351.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/power-the-glory-remastered/1437343028?uo=4",
+   "tracks": [
+    {
+     "name": "Power and the Glory",
+     "ms": 355400
+    },
+    {
+     "name": "Redline (Remastered)",
+     "ms": 218467
+    },
+    {
+     "name": "Warrior (Remastered)",
+     "ms": 227333
+    },
+    {
+     "name": "Nightmare (Remastered)",
+     "ms": 265107
+    },
+    {
+     "name": "This Town Rocks (Remastered)",
+     "ms": 238960
+    },
+    {
+     "name": "Watching the Sky (Remastered)",
+     "ms": 223040
+    },
+    {
+     "name": "Midas Touch (Remastered)",
+     "ms": 253227
+    },
+    {
+     "name": "The Eagle Has Landed (Remastered)",
+     "ms": 416840
+    }
+   ]
+  },
+  {
+   "id": 1023678446,
+   "title": "Beat Tape 2",
+   "artist": "Tom Misch",
+   "year": "2015",
+   "genre": "Alternative",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/38/6f/6c386f2e-539a-d97c-98ee-d322c002c2ed/5060186929309.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/beat-tape-2/1023678446?uo=4",
+   "tracks": [
+    {
+     "name": "The Journey",
+     "ms": 266820
+    },
+    {
+     "name": "Wander With Me (feat. Carmody)",
+     "ms": 287228
+    },
+    {
+     "name": "Nightgowns (feat. Loyle Carner)",
+     "ms": 166164
+    },
+    {
+     "name": "Falafel",
+     "ms": 222289
+    },
+    {
+     "name": "Wake Up This Day (feat. Jordan Rakei)",
+     "ms": 229238
+    },
+    {
+     "name": "In the Midst of It All (feat. Sam Wills)",
+     "ms": 342604
+    },
+    {
+     "name": "Come Back",
+     "ms": 257329
+    },
+    {
+     "name": "Your Love (feat. Alexa Harley)",
+     "ms": 254735
+    },
+    {
+     "name": "Hark (feat. Alfa Mist)",
+     "ms": 163630
+    },
+    {
+     "name": "Colours of Freedom",
+     "ms": 224000
+    },
+    {
+     "name": "Beautiful Escape",
+     "ms": 276785
+    },
+    {
+     "name": "Home",
+     "ms": 268438
+    }
+   ]
+  },
+  {
+   "id": 1538231128,
+   "title": "Brooklyn Sessions 10",
+   "artist": "Brooklyn Duo",
+   "year": "2020",
    "genre": "Pop",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/13/a0/6c13a004-e477-daa2-2bb1-edba4317e6b3/8720996584927.png/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/taylor-swift-1989-piano-covers-feat-relaxing-piano/1703573441?uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f2/99/1c/f2991caf-6dd4-7aac-9712-c7ad007c4383/artwork.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/brooklyn-sessions-10/1538231128?uo=4",
    "tracks": [
     {
-     "name": "Welcome to New York - Piano Cover (feat. Relaxing Piano & Classic Songs On Piano)",
-     "ms": 242814
+     "name": "Halo (feat. Cicely Parnas)",
+     "ms": 271490
     },
     {
-     "name": "Blank Space - Piano Cover (feat. Relaxing Piano & Classic Songs On Piano)",
-     "ms": 140354
+     "name": "Bad Guy",
+     "ms": 173234
     },
     {
-     "name": "Style - Piano Cover (feat. Relaxing Piano & Classic Songs On Piano)",
-     "ms": 266470
+     "name": "Canon in D",
+     "ms": 295875
     },
     {
-     "name": "Out of the Woods - Piano Cover (feat. Relaxing Piano & Classic Songs On Piano)",
-     "ms": 253557
+     "name": "Lose You to Love Me",
+     "ms": 232179
     },
     {
-     "name": "All You Had to Do Was Stay - Piano Cover (feat. Relaxing Piano & Classic Songs On Piano)",
-     "ms": 213198
+     "name": "Always Be My Baby",
+     "ms": 215075
     },
     {
-     "name": "Shake It off - Piano Cover (feat. Relaxing Piano & Classic Songs On Piano)",
-     "ms": 232015
+     "name": "Señorita",
+     "ms": 210990
     },
     {
-     "name": "I Wish You Would - Piano Cover (feat. Relaxing Piano & Classic Songs On Piano)",
-     "ms": 218343
+     "name": "Ave Maria",
+     "ms": 296725
     },
     {
-     "name": "Bad Blood - Piano Cover (feat. Relaxing Piano & Classic Songs On Piano)",
-     "ms": 239152
+     "name": "Yellow",
+     "ms": 243708
     },
     {
-     "name": "Wildest Dreams - Piano Cover (feat. Relaxing Piano & Classic Songs On Piano)",
-     "ms": 231336
+     "name": "Vivaldi Four Seasons: Summer",
+     "ms": 176266
     },
     {
-     "name": "How You Get the Girl - Piano Cover (feat. Relaxing Piano & Classic Songs On Piano)",
-     "ms": 246295
-    },
-    {
-     "name": "This Love - Piano Cover (feat. Relaxing Piano & Classic Songs On Piano)",
-     "ms": 240353
-    },
-    {
-     "name": "I Know Places - Piano Cover (feat. Relaxing Piano & Classic Songs On Piano)",
-     "ms": 200765
-    },
-    {
-     "name": "Clean - Piano Cover (feat. Relaxing Piano & Classic Songs On Piano)",
-     "ms": 298956
-    },
-    {
-     "name": "Wonderland - Piano Cover (feat. Relaxing Piano & Classic Songs On Piano)",
-     "ms": 280452
-    },
-    {
-     "name": "You Are in Love - Piano Cover (feat. Relaxing Piano & Classic Songs On Piano)",
-     "ms": 250755
+     "name": "Someone You Loved",
+     "ms": 196008
     }
    ]
   },
   {
-   "id": 1643495481,
-   "title": "Róisín ReImagined",
-   "artist": "Muireann Nic Amhlaoibh & Irish Chamber Orchestra",
-   "year": "2022",
+   "id": 1057030867,
+   "title": "Commune",
+   "artist": "Goat",
+   "year": "2014",
+   "genre": "Rock",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/cb/c5/eb/cbc5eb15-21bf-dcda-7f5e-5e934e935f22/888831328476.png/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/commune/1057030867?uo=4",
+   "tracks": [
+    {
+     "name": "Talk To God",
+     "ms": 399340
+    },
+    {
+     "name": "Words",
+     "ms": 186404
+    },
+    {
+     "name": "The Light Within",
+     "ms": 177069
+    },
+    {
+     "name": "To Travel the Path Unknown",
+     "ms": 149254
+    },
+    {
+     "name": "Goatchild",
+     "ms": 241194
+    },
+    {
+     "name": "Goatslaves",
+     "ms": 285515
+    },
+    {
+     "name": "Hide from the Sun",
+     "ms": 216159
+    },
+    {
+     "name": "Bondye",
+     "ms": 301286
+    },
+    {
+     "name": "Gathering of Ancient Tribes",
+     "ms": 378375
+    }
+   ]
+  },
+  {
+   "id": 1280788664,
+   "title": "Splendor in the Grass",
+   "artist": "Pink Martini",
+   "year": "2009",
+   "genre": "Pop",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/67/46/a6/6746a676-f0ad-a95d-ce1a-c1f5904bde7e/191773675011.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/splendor-in-the-grass/1280788664?uo=4",
+   "tracks": [
+    {
+     "name": "Ninna Nanna",
+     "ms": 282547
+    },
+    {
+     "name": "Ohayoo Ohio",
+     "ms": 287267
+    },
+    {
+     "name": "Splendor in the Grass",
+     "ms": 220907
+    },
+    {
+     "name": "Ou Est Ma Tete?",
+     "ms": 252653
+    },
+    {
+     "name": "And Then You're Gone",
+     "ms": 163933
+    },
+    {
+     "name": "But Now I'm Back",
+     "ms": 181000
+    },
+    {
+     "name": "Sunday Table",
+     "ms": 271453
+    },
+    {
+     "name": "Over the Valley",
+     "ms": 280400
+    },
+    {
+     "name": "Tuca Tuca",
+     "ms": 170880
+    },
+    {
+     "name": "Bitty Boppy Betty",
+     "ms": 163827
+    },
+    {
+     "name": "Sing",
+     "ms": 250267
+    },
+    {
+     "name": "Piensa en Mí",
+     "ms": 240333
+    },
+    {
+     "name": "New Amsterdam",
+     "ms": 291573
+    },
+    {
+     "name": "Ninna Nanna Reprise",
+     "ms": 198373
+    }
+   ]
+  },
+  {
+   "id": 1504886662,
+   "title": "Freak Show",
+   "artist": "Pulsion",
+   "year": "2019",
    "genre": "Folk",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/cb/12/30cb1216-9d44-b4b9-78c4-7682fb7a425f/8720766688541.png/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/r%C3%B3is%C3%ADn-reimagined/1643495481?uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/0f/fa/8f/0ffa8f36-db12-d3a4-a338-932fb6ad95a6/cover.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/freak-show/1504886662?uo=4",
    "tracks": [
     {
-     "name": "Róisín Dubh",
-     "ms": 269000
+     "name": "Marie",
+     "ms": 189399
     },
     {
-     "name": "An Rabhais ar an gCarraig?",
-     "ms": 315000
+     "name": "Pagoda",
+     "ms": 196421
     },
     {
-     "name": "Molly St. George",
-     "ms": 222000
+     "name": "Blue Sky",
+     "ms": 223553
     },
     {
-     "name": "Bruach na Carraige Báine",
-     "ms": 434000
+     "name": "Inconstance",
+     "ms": 213098
     },
     {
-     "name": "Cailín na nÚrla Donn",
-     "ms": 242000
+     "name": "Lullaby",
+     "ms": 274291
     },
     {
-     "name": "‘S ar Maidin Moch is mé ar mo Leapain Bhoig",
-     "ms": 375120
+     "name": "China White",
+     "ms": 256019
     },
     {
-     "name": "Tá mo mhadra, Muirisín Deas, Haigh Didil Dum, An Bairille, Cuirimid Deaindí",
-     "ms": 316000
+     "name": "Quatre Vents",
+     "ms": 163139
     },
     {
-     "name": "Táim Sínte ar do Thuama",
-     "ms": 382880
+     "name": "Saltimbanque",
+     "ms": 170066
     },
     {
-     "name": "Sliabh Geal gCua",
-     "ms": 456000
+     "name": "Sad Eyes",
+     "ms": 165714
     },
     {
-     "name": "An tSeanbhean Bhocht",
-     "ms": 159000
+     "name": "Wind Rider",
+     "ms": 165626
     },
     {
-     "name": "Slán le Máigh",
-     "ms": 338000
-    },
-    {
-     "name": "An Chúilfhionn",
-     "ms": 422000
+     "name": "Red and Yellow",
+     "ms": 230400
     }
    ]
   },
   {
-   "id": 727497027,
-   "title": "Age to Age",
-   "artist": "Amy Grant",
-   "year": "1982",
-   "genre": "Christian",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/14/16/11/14161117-8d37-5719-ccbe-6bd77da2875d/00094639679058.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/age-to-age/727497027?uo=4",
+   "id": 1440716097,
+   "title": "Fallen Empires",
+   "artist": "Snow Patrol",
+   "year": "2011",
+   "genre": "Alternative",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f0/7f/61/f07f610b-cc53-4f94-3e1b-05451e423f3a/00602527859187.rgb.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/fallen-empires/1440716097?uo=4",
    "tracks": [
     {
-     "name": "In a Little While",
-     "ms": 262880
+     "name": "I'll Never Let Go",
+     "ms": 283800
     },
     {
-     "name": "I Have Decided",
-     "ms": 196333
+     "name": "Called Out In the Dark",
+     "ms": 240865
     },
     {
-     "name": "I Love a Lonely Day",
-     "ms": 244440
+     "name": "The Weight of Love",
+     "ms": 256702
     },
     {
-     "name": "Don't Run Away",
-     "ms": 213133
+     "name": "This Isn't Everything You Are",
+     "ms": 297682
     },
     {
-     "name": "Fat Baby",
-     "ms": 132293
+     "name": "The Garden Rules",
+     "ms": 268894
     },
     {
-     "name": "Sing Your Praise to the Lord",
-     "ms": 197107
+     "name": "Fallen Empires",
+     "ms": 319536
     },
     {
-     "name": "El-Shaddai",
-     "ms": 248347
+     "name": "Berlin",
+     "ms": 124786
     },
     {
-     "name": "Raining On the Inside",
-     "ms": 252333
+     "name": "Lifening",
+     "ms": 232559
     },
     {
-     "name": "Got to Let It Go",
-     "ms": 240427
+     "name": "New York",
+     "ms": 240511
     },
     {
-     "name": "Arms of Love",
-     "ms": 203507
+     "name": "In the End",
+     "ms": 239610
+    },
+    {
+     "name": "Those Distant Bells",
+     "ms": 197220
+    },
+    {
+     "name": "The Symphony",
+     "ms": 367369
+    },
+    {
+     "name": "The President",
+     "ms": 274812
+    },
+    {
+     "name": "Broken Bottles Form a Star (Prelude)",
+     "ms": 90157
+    }
+   ]
+  },
+  {
+   "id": 810278885,
+   "title": "La vierge et le lion",
+   "artist": "EXOTICA",
+   "year": "2014",
+   "genre": "Pop",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/98/b8/a2/98b8a2e8-4d1d-0b3a-a5ed-6918fdc4105e/886444457361.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/la-vierge-et-le-lion/810278885?uo=4",
+   "tracks": [
+    {
+     "name": "Les arias tropicales",
+     "ms": 300747
+    },
+    {
+     "name": "Petite fusée",
+     "ms": 258107
+    },
+    {
+     "name": "Control Freak",
+     "ms": 234333
+    },
+    {
+     "name": "All Mine",
+     "ms": 291253
+    },
+    {
+     "name": "The Reason Why",
+     "ms": 217467
+    },
+    {
+     "name": "Carlotta",
+     "ms": 253040
+    },
+    {
+     "name": "Le pilote",
+     "ms": 219480
+    },
+    {
+     "name": "Les belles images (feat. Bertrand Burgalat)",
+     "ms": 209080
+    },
+    {
+     "name": "Des larmes sur ses disques",
+     "ms": 265240
+    },
+    {
+     "name": "Le soleil",
+     "ms": 230373
+    }
+   ]
+  },
+  {
+   "id": 765568650,
+   "title": "Lost In the Dream",
+   "artist": "The War on Drugs",
+   "year": "2014",
+   "genre": "Alternative",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3b/e7/98/3be79889-aea5-5139-5330-3cbe1b364ef3/656605031064.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/lost-in-the-dream/765568650?uo=4",
+   "tracks": [
+    {
+     "name": "Under the Pressure",
+     "ms": 532307
+    },
+    {
+     "name": "Red Eyes",
+     "ms": 298920
+    },
+    {
+     "name": "Suffering",
+     "ms": 362613
+    },
+    {
+     "name": "An Ocean In Between the Waves",
+     "ms": 431747
+    },
+    {
+     "name": "Disappearing",
+     "ms": 411627
+    },
+    {
+     "name": "Eyes to the Wind",
+     "ms": 355960
+    },
+    {
+     "name": "The Haunting Idle",
+     "ms": 187933
+    },
+    {
+     "name": "Burning",
+     "ms": 348227
+    },
+    {
+     "name": "Lost In the Dream",
+     "ms": 249467
+    },
+    {
+     "name": "In Reverse",
+     "ms": 461120
+    }
+   ]
+  },
+  {
+   "id": 74727463,
+   "title": "Hoodoo Man Blues (Bonus Tracks)",
+   "artist": "Junior Wells' Chicago Blues Band",
+   "year": "1965",
+   "genre": "Chicago Blues",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/39/11/9f/39119f11-4142-781c-5b8a-653fd21cbcbf/s07.njmzcbac.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/hoodoo-man-blues-bonus-tracks/74727463?uo=4",
+   "tracks": [
+    {
+     "name": "Snatch It Back and Hold It",
+     "ms": 174467
+    },
+    {
+     "name": "Ships On the Ocean",
+     "ms": 249627
+    },
+    {
+     "name": "Good Morning Schoolgirl",
+     "ms": 236467
+    },
+    {
+     "name": "Hound Dog",
+     "ms": 130867
+    },
+    {
+     "name": "In the Wee Hours",
+     "ms": 225400
+    },
+    {
+     "name": "Hey Lawdy Mama",
+     "ms": 193440
+    },
+    {
+     "name": "Hoodoo Man Blues",
+     "ms": 126933
+    },
+    {
+     "name": "Early In the Morning",
+     "ms": 288293
+    },
+    {
+     "name": "We're Ready",
+     "ms": 222107
+    },
+    {
+     "name": "You Don't Love Me Baby",
+     "ms": 145493
+    },
+    {
+     "name": "Chitlin Con Carne",
+     "ms": 134107
+    },
+    {
+     "name": "Yonder Wall",
+     "ms": 249667
+    },
+    {
+     "name": "Hoodoo Man Blues (Alternate Take)",
+     "ms": 173533
+    },
+    {
+     "name": "Chitlin Con Carne (Alternate Take)",
+     "ms": 190467
+    }
+   ]
+  },
+  {
+   "id": 1712542156,
+   "title": "Cloudward",
+   "artist": "Mary Halvorson",
+   "year": "2024",
+   "genre": "Jazz",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2f/c5/c6/2fc5c64b-3dfe-b848-b3b7-c74781d73db7/075597902365.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/cloudward/1712542156?uo=4",
+   "tracks": [
+    {
+     "name": "The Gate",
+     "ms": 272796
+    },
+    {
+     "name": "The Tower",
+     "ms": 488467
+    },
+    {
+     "name": "Collapsing Mouth",
+     "ms": 355565
+    },
+    {
+     "name": "Unscrolling",
+     "ms": 319251
+    },
+    {
+     "name": "Desiderata",
+     "ms": 396552
+    },
+    {
+     "name": "Incarnadine",
+     "ms": 252343
+    },
+    {
+     "name": "Tailhead",
+     "ms": 275068
+    },
+    {
+     "name": "Ultramarine",
+     "ms": 496495
+    }
+   ]
+  },
+  {
+   "id": 957554737,
+   "title": "Lead Us Back: Songs of Worship",
+   "artist": "Third Day",
+   "year": "2015",
+   "genre": "Christian",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/6f/19/13/6f191398-64ee-8ef1-2f51-2cc8d56e27da/886444996945.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/lead-us-back-songs-of-worship/957554737?uo=4",
+   "tracks": [
+    {
+     "name": "Spirit",
+     "ms": 195253
+    },
+    {
+     "name": "Soul On Fire (feat. All Sons & Daughters)",
+     "ms": 197707
+    },
+    {
+     "name": "Your Words (feat. Harvest)",
+     "ms": 238600
+    },
+    {
+     "name": "Our Deliverer",
+     "ms": 187707
+    },
+    {
+     "name": "He Is Alive",
+     "ms": 212280
+    },
+    {
+     "name": "In Jesus' Name (feat. Michael W. Smith, Natalie Grant & Michael Tait)",
+     "ms": 265253
+    },
+    {
+     "name": "Lead Us Back",
+     "ms": 80773
+    },
+    {
+     "name": "Maker",
+     "ms": 203640
+    },
+    {
+     "name": "Victorious",
+     "ms": 219653
+    },
+    {
+     "name": "I Know You Can",
+     "ms": 185080
+    },
+    {
+     "name": "Father of Lights",
+     "ms": 202840
+    },
+    {
+     "name": "The One I Love",
+     "ms": 140493
+    }
+   ]
+  },
+  {
+   "id": 1501761657,
+   "title": "Kahil El'Zabar's Spirit Groove (feat. David Murray)",
+   "artist": "Kahil El'Zabar",
+   "year": "2020",
+   "genre": "Jazz",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/97/24/c6/9724c670-c8d9-4d21-e62b-fbd15a7eb8b2/25260.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/kahil-elzabars-spirit-groove-feat-david-murray/1501761657?uo=4",
+   "tracks": [
+    {
+     "name": "In My House (feat. David Murray)",
+     "ms": 1227787
+    },
+    {
+     "name": "Necktar (feat. David Murray)",
+     "ms": 547960
+    },
+    {
+     "name": "Songs of Myself (feat. David Murray)",
+     "ms": 683027
+    },
+    {
+     "name": "Katon (feat. David Murray)",
+     "ms": 911387
+    },
+    {
+     "name": "In the Spirit (feat. David Murray)",
+     "ms": 300507
+    },
+    {
+     "name": "Trane in Mind (feat. David Murray)",
+     "ms": 342440
+    },
+    {
+     "name": "One World Family (feat. David Murray)",
+     "ms": 927040
+    }
+   ]
+  },
+  {
+   "id": 1271214537,
+   "title": "The Animal Spirits",
+   "artist": "James Holden & The Animal Spirits",
+   "year": "2017",
+   "genre": "Electronic",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/7e/33/84/7e33848f-0014-69b9-f932-eef1e0c5c79e/cover.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/the-animal-spirits/1271214537?uo=4",
+   "tracks": [
+    {
+     "name": "Incantation for Inanimate Object",
+     "ms": 101600
+    },
+    {
+     "name": "Spinning Dance",
+     "ms": 329920
+    },
+    {
+     "name": "Pass Through the Fire",
+     "ms": 386253
+    },
+    {
+     "name": "Each Moment Like the First",
+     "ms": 297040
+    },
+    {
+     "name": "The Beginning & End of the World",
+     "ms": 399533
+    },
+    {
+     "name": "Thunder Moon Gathering",
+     "ms": 448253
+    },
+    {
+     "name": "The Animal Spirits",
+     "ms": 337787
+    },
+    {
+     "name": "The Neverending",
+     "ms": 269573
+    },
+    {
+     "name": "Go Gladly into the Earth",
+     "ms": 352000
+    }
+   ]
+  },
+  {
+   "id": 280987126,
+   "title": "Piano Trio: Love Is Blue",
+   "artist": "Bobby Durham, Massimo Faraò & Lorenzo Conte",
+   "year": "2008",
+   "genre": "Jazz",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/ab/f7/97/abf7974f-94dc-4c47-953d-3c11c6927a0f/dj.qyfnstuh.tif/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/piano-trio-love-is-blue/280987126?uo=4",
+   "tracks": [
+    {
+     "name": "Love Is Blue",
+     "ms": 223773
+    },
+    {
+     "name": "La reine de saba",
+     "ms": 231733
+    },
+    {
+     "name": "Adoro",
+     "ms": 325947
+    },
+    {
+     "name": "More",
+     "ms": 292800
+    },
+    {
+     "name": "Three Coins in the Fountain",
+     "ms": 288920
+    },
+    {
+     "name": "A Summer Place",
+     "ms": 299253
+    },
+    {
+     "name": "When You Wish Upon a Star",
+     "ms": 280933
+    },
+    {
+     "name": "Fascination",
+     "ms": 190867
+    },
+    {
+     "name": "Moon River",
+     "ms": 243227
+    },
+    {
+     "name": "Some Enchanted Evening",
+     "ms": 283720
+    },
+    {
+     "name": "Till",
+     "ms": 282227
+    },
+    {
+     "name": "Stardust",
+     "ms": 299400
+    }
+   ]
+  },
+  {
+   "id": 1509327154,
+   "title": "Lofi To Study & Sleep",
+   "artist": "Lofi Hip-Hop Beats, Beats De Rap & Lo-Fi Beats",
+   "year": "2020",
+   "genre": "Electronic",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ba/08/ab/ba08ab44-cc5b-3d67-c40a-e2741fd6a4d5/10792.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/lofi-to-study-sleep/1509327154?uo=4",
+   "tracks": [
+    {
+     "name": "Zelda Lullaby (Lofi Hip Hop Remix)",
+     "ms": 51220
+    },
+    {
+     "name": "Brazil Song (Lo-fi Beat Instrumental)",
+     "ms": 38400
+    },
+    {
+     "name": "Estudiar Lofi (Beats Instrumental)",
+     "ms": 46829
+    },
+    {
+     "name": "Relajarse Piano Lofi (Beats De Rap Lo-fi Instrumental)",
+     "ms": 67152
+    },
+    {
+     "name": "Morning Chill Out (Lofi Jazz Beat)",
+     "ms": 63985
+    },
+    {
+     "name": "Hip Hop Lo-fi (Beat Instrumental)",
+     "ms": 69377
+    },
+    {
+     "name": "Friday the 13th (Lofi Hip Hop Remix)",
+     "ms": 69985
+    },
+    {
+     "name": "Piano Study Jazz (Hip Hop Lofi Beat)",
+     "ms": 70649
+    },
+    {
+     "name": "Boom Bap Lofi Piano (Beat Instrumental)",
+     "ms": 78963
+    },
+    {
+     "name": "Relax & Study Chill (Beat Instrumental)",
+     "ms": 79495
+    },
+    {
+     "name": "Chill Beat Lofi (Hip Hop Lo-Fi)",
+     "ms": 82731
+    },
+    {
+     "name": "Summertime (Lofi Hip Hop Beat)",
+     "ms": 86272
+    },
+    {
+     "name": "Lofi Rap Beat (Instrumental Beat Hip Hop)",
+     "ms": 86743
+    },
+    {
+     "name": "Sad Lofi Rain (Lo-fi Hip Hop)",
+     "ms": 88514
+    },
+    {
+     "name": "Sleep Hollow (Lofi Beat Instrumental)",
+     "ms": 89987
+    },
+    {
+     "name": "Lofi Church Organ (Instrumental Beat Hip Hop)",
+     "ms": 90756
+    },
+    {
+     "name": "Chill Piano Rap (Instrumental Beat)",
+     "ms": 91429
+    },
+    {
+     "name": "Lofi Chile Bass (Instrumental Hip Hop)",
+     "ms": 91579
+    },
+    {
+     "name": "Rain Sad Beat Lofi (Chill Beat Instrumental)",
+     "ms": 99000
+    },
+    {
+     "name": "Dormir Estudiar (Chill Out Instrumental)",
+     "ms": 102086
+    }
+   ]
+  },
+  {
+   "id": 1420810,
+   "title": "Anthem",
+   "artist": "Less Than Jake",
+   "year": "2003",
+   "genre": "Alternative",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/38/71/38/387138a9-c6e2-b2c9-720a-28c8027b612b/dj.vhpvwjye.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/anthem/1420810?uo=4",
+   "tracks": [
+    {
+     "name": "Welcome to the New South",
+     "ms": 166720
+    },
+    {
+     "name": "The Ghosts of Me and You",
+     "ms": 201360
+    },
+    {
+     "name": "Look What Happened",
+     "ms": 186360
+    },
+    {
+     "name": "The Science of Selling Yourself Short",
+     "ms": 186267
+    },
+    {
+     "name": "Short Fuse Burning",
+     "ms": 139800
+    },
+    {
+     "name": "Motown Never Sounded so Good",
+     "ms": 156907
+    },
+    {
+     "name": "The Upwards War and the Down Turned Cycle",
+     "ms": 178893
+    },
+    {
+     "name": "Escape from the A-Bomb House",
+     "ms": 211120
+    },
+    {
+     "name": "Best Wishes to Your Black Lungs",
+     "ms": 174787
+    },
+    {
+     "name": "She's Gonna Break Soon",
+     "ms": 194227
+    },
+    {
+     "name": "That's Why They Call It a Union",
+     "ms": 183907
+    },
+    {
+     "name": "Plastic Cup Politics",
+     "ms": 137120
+    },
+    {
+     "name": "The Brightest Bulb Has Burned Out / Screws Fall Out",
+     "ms": 284067
+    },
+    {
+     "name": "Surrender",
+     "ms": 221547
+    }
+   ]
+  },
+  {
+   "id": 1439721989,
+   "title": "Pentangling",
+   "artist": "John Renbourn, Bert Jansch & Pentangle",
+   "year": "1973",
+   "genre": "Traditional Folk",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/9d/56/a2/9d56a25a-115b-c81a-c390-27e3769ac139/5414939545672.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/pentangling/1439721989?uo=4",
+   "tracks": [
+    {
+     "name": "Travelling Song",
+     "ms": 179067
+    },
+    {
+     "name": "Waltz",
+     "ms": 302933
+    },
+    {
+     "name": "Pentangling",
+     "ms": 428173
+    },
+    {
+     "name": "Hear My Call",
+     "ms": 182773
+    },
+    {
+     "name": "Sweet Child",
+     "ms": 311413
+    },
+    {
+     "name": "I Loved a Lass",
+     "ms": 158427
+    },
+    {
+     "name": "In Your Mind",
+     "ms": 133533
+    },
+    {
+     "name": "Moondog",
+     "ms": 160427
+    },
+    {
+     "name": "Light Flight",
+     "ms": 194547
+    },
+    {
+     "name": "Once I Had a Sweetheart",
+     "ms": 274467
+    },
+    {
+     "name": "Sally Go Round the Roses",
+     "ms": 215093
+    },
+    {
+     "name": "Cold Mountain (Single B-Side)",
+     "ms": 118987
+    },
+    {
+     "name": "Lord Franklin",
+     "ms": 202200
+    },
+    {
+     "name": "Cruel Sister",
+     "ms": 421427
+    },
+    {
+     "name": "Reflection",
+     "ms": 671640
+    },
+    {
+     "name": "So Clear",
+     "ms": 290507
+    },
+    {
+     "name": "People on the Highway",
+     "ms": 282107
+    },
+    {
+     "name": "Judy",
+     "ms": 114987
+    },
+    {
+     "name": "Song",
+     "ms": 115240
+    },
+    {
+     "name": "Down On the Barge",
+     "ms": 114147
+    },
+    {
+     "name": "I Know My Babe",
+     "ms": 206320
+    },
+    {
+     "name": "Another Monday",
+     "ms": 109240
+    },
+    {
+     "name": "Ladye Nothinge's Toye Puffe",
+     "ms": 88640
+    },
+    {
+     "name": "Can't Keep from Crying",
+     "ms": 120840
+    },
+    {
+     "name": "One for William",
+     "ms": 168973
+    },
+    {
+     "name": "Goodbye Pork Pie Hat",
+     "ms": 228133
+    },
+    {
+     "name": "No Exit",
+     "ms": 81253
+    },
+    {
+     "name": "The Earle of Salisbury",
+     "ms": 80267
+    },
+    {
+     "name": "Transfusion",
+     "ms": 118653
+    },
+    {
+     "name": "Forty-Eight",
+     "ms": 172373
+    },
+    {
+     "name": "Sweet Potato",
+     "ms": 198520
+    },
+    {
+     "name": "Sarabande",
+     "ms": 161440
+    },
+    {
+     "name": "The Lady and the Unicorn",
+     "ms": 202453
+    },
+    {
+     "name": "My Johnny Was a Shoemaker / Westron Wynde / Scarborough Fair (Medley)",
+     "ms": 783173
+    },
+    {
+     "name": "White House Blues",
+     "ms": 213093
+    },
+    {
+     "name": "Shake Shake Mama",
+     "ms": 201960
+    },
+    {
+     "name": "Faro Annie",
+     "ms": 204147
+    },
+    {
+     "name": "Back On the Road Again",
+     "ms": 191107
+    },
+    {
+     "name": "The Hermit",
+     "ms": 196227
+    },
+    {
+     "name": "Strolling Down the Highway",
+     "ms": 182573
+    },
+    {
+     "name": "Angie",
+     "ms": 190360
+    },
+    {
+     "name": "Running from Home",
+     "ms": 140147
+    },
+    {
+     "name": "Needle of Death",
+     "ms": 198333
+    },
+    {
+     "name": "It Don't Bother Me",
+     "ms": 264272
+    },
+    {
+     "name": "Lucky Thirteen",
+     "ms": 213667
+    },
+    {
+     "name": "Black Water Side",
+     "ms": 224653
+    },
+    {
+     "name": "The First Time Ever I Saw Your Face",
+     "ms": 99387
+    },
+    {
+     "name": "Tic-Tocative",
+     "ms": 113160
+    },
+    {
+     "name": "Orlando",
+     "ms": 97080
+    },
+    {
+     "name": "Go Your Way My Love",
+     "ms": 258040
+    }
+   ]
+  },
+  {
+   "id": 1453050366,
+   "title": "Vivaldi: 14 Concertos (For Mandolin, Flute, Trumpet, Violin, Etc.)",
+   "artist": "Academy of Ancient Music, Christopher Hogwood, Joshua Rifkin, New London Consort, Philip Pickett & The Bach Ensemble",
+   "year": "1997",
+   "genre": "Classical",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/51/82/e8/5182e847-48e5-9de1-48a6-9efcd9dc483f/00028945570327.rgb.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/vivaldi-14-concertos-for-mandolin-flute-trumpet-violin-etc/1453050366?uo=4",
+   "tracks": [
+    {
+     "name": "Concerto for 2 Mandolins, Strings and Continuo in G, R. 532: I. Allegro",
+     "ms": 271667
+    },
+    {
+     "name": "Concerto for 2 Mandolins, Strings and Continuo in G, R. 532: II. Andante",
+     "ms": 281800
+    },
+    {
+     "name": "Concerto for 2 Mandolins, Strings and Continuo in G, R. 532: III. Allegro",
+     "ms": 264667
+    },
+    {
+     "name": "Concerto for Lute, 2 Violins and Continuo in D, RV. 93: I. (Allegro Giusto)",
+     "ms": 229227
+    },
+    {
+     "name": "Concerto for Lute, 2 Violins and Continuo in D, RV. 93: II. Largo",
+     "ms": 299227
+    },
+    {
+     "name": "Concerto for Lute, 2 Violins and Continuo in D, RV. 93: III. Allegro",
+     "ms": 147600
+    },
+    {
+     "name": "Flute Concerto in A Minor, R. 108: I. Allegro",
+     "ms": 173493
+    },
+    {
+     "name": "Flute Concerto in A Minor, R. 108: II. Largo",
+     "ms": 138800
+    },
+    {
+     "name": "Flute Concerto in A Minor, R. 108: III, Allegro",
+     "ms": 160067
+    },
+    {
+     "name": "Concerto for Flute and Strings in G Minor, Op. 10, No. 2, R. 439 - \"La Notte\": I. Largo",
+     "ms": 105827
+    },
+    {
+     "name": "Concerto for Flute and Strings in G Minor, Op. 10, No. 2, R.4 39 - \"La Notte\": II. Fantasmi (Presto)",
+     "ms": 53667
+    },
+    {
+     "name": "Concerto for Flute and Strings in G Minor, Op. 10, No. 2, R. 439 - \"La Notte\": III. Largo",
+     "ms": 69573
+    },
+    {
+     "name": "Concerto for Flute and Strings in G Minor, Op. 10, No. 2, R. 439 - \"La Notte\": IV. Presto",
+     "ms": 61693
+    },
+    {
+     "name": "Concerto for Flute and Strings in G Minor, Op. 10, No. 2, R. 439 - \"La Notte\": V. Il Sonno (Largo)",
+     "ms": 89827
+    },
+    {
+     "name": "Concerto for Flute and Strings in G Minor, Op. 10, No. 2, R. 439 - \"La Notte\": VI. Allegro",
+     "ms": 126160
+    },
+    {
+     "name": "Concerto for Violin and Strings in D, Op. 7, No. 11, RV 208a: I. Allegro",
+     "ms": 332293
+    },
+    {
+     "name": "Concerto for Violin and Strings in D, Op. 7, No. 11, RV 208a: II. Grave",
+     "ms": 135667
+    },
+    {
+     "name": "Concerto for Violin and Strings in D, Op. 7, No. 11, RV 208a: III. Allegro",
+     "ms": 429373
+    },
+    {
+     "name": "Concerto for 2 Trumpets, Strings and Continuo in C, R .537: I. Allegro",
+     "ms": 228627
+    },
+    {
+     "name": "Concerto for 2 Trumpets, Strings and Continuo in C, R. 537: II. Largo",
+     "ms": 43867
+    },
+    {
+     "name": "Concerto for 2 Trumpets, Strings and Continuo in C, R. 537: III. Allegro",
+     "ms": 252507
+    },
+    {
+     "name": "Concerto for Strings and Continuo in D Minor, R. 129: I. Adagio",
+     "ms": 46933
+    },
+    {
+     "name": "Concerto for Strings and Continuo in D Minor, R. 129: II. Allegro",
+     "ms": 98560
+    },
+    {
+     "name": "Concerto for Strings and Continuo in D Minor, R. 129: III. Adagio",
+     "ms": 44400
+    },
+    {
+     "name": "Concerto for Strings and Continuo in D Minor, R. 129: IV. Allegro",
+     "ms": 50107
+    },
+    {
+     "name": "Concerto for 2 Cellos, Strings and Continuo in G Minor, R. 531: I. Allegro",
+     "ms": 202133
+    },
+    {
+     "name": "Concerto for 2 Cellos, Strings and Continuo in G Minor, R. 531: II. Largo",
+     "ms": 177067
+    },
+    {
+     "name": "Concerto for 2 Cellos, Strings and Continuo in G Minor, R. 531: III. Allegro",
+     "ms": 182800
+    },
+    {
+     "name": "Concerto for 2 Flutes, Strings and Continuo in C, R. 533: I. Allegro",
+     "ms": 143360
+    },
+    {
+     "name": "Concerto for 2 Flutes, Strings and Continuo in C, R. 533: II. Largo",
+     "ms": 165133
+    },
+    {
+     "name": "Concerto for 2 Flutes, Strings and Continuo in C, R. 533: III. Allegro",
+     "ms": 127507
+    },
+    {
+     "name": "Concerto for Strings and Continuo in G, R. 151 - Concerto Alla Rustica: I. Presto",
+     "ms": 78893
+    },
+    {
+     "name": "Concerto for Strings and Continuo in G, R. 151 - Concerto Alla Rustica: II. Adagio",
+     "ms": 51000
+    },
+    {
+     "name": "Concerto for Strings and Continuo in G, R. 151 - Concerto Alla Rustica: III. Allegro",
+     "ms": 94107
+    },
+    {
+     "name": "Concerto for 2 Violins, 2 Cellos, Strings and Continuo in D, R. 564: I. Allegro",
+     "ms": 251000
+    },
+    {
+     "name": "Concerto for 2 Violins, 2 Cellos, Strings and Continuo in D, R. 564: II. Largo",
+     "ms": 125827
+    },
+    {
+     "name": "Concerto for 2 Violins, 2 Cellos, Strings and Continuo in D, R. 564: III. Allegro",
+     "ms": 205173
+    },
+    {
+     "name": "Concerto in G Minor for Strings and Continuo, R. 153",
+     "ms": 375000
+    },
+    {
+     "name": "Flautino Concerto in C, R. 443: I. Allegro",
+     "ms": 228000
+    },
+    {
+     "name": "Flautino Concerto in C, R. 443: II. Largo",
+     "ms": 234000
+    },
+    {
+     "name": "Flautino Concerto in C, R. 443: III. Allegro Molto",
+     "ms": 154000
+    },
+    {
+     "name": "Concerto in B for Strings, RV 580, Op. 3, No. 10 - \"L'estro Armonico\": I. Allegro",
+     "ms": 218867
+    },
+    {
+     "name": "Concerto in B for Strings, RV 580, Op. 3, No. 10 - \"L'estro Armonico\": II. Largo-Larghetto",
+     "ms": 120333
+    },
+    {
+     "name": "Concerto in B for Strings, RV 580, Op. 3, No. 10 - \"L'estro Armonico\": III. Allegro",
+     "ms": 215800
+    }
+   ]
+  },
+  {
+   "id": 6835844620,
+   "title": "Baroque Guitar Jewels",
+   "artist": "Petr Fiala & Pavel Steffal",
+   "year": "2025",
+   "genre": "Pop",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/8a/09/918a0939-7d1d-6e1f-ad4e-b162e98912f0/8590233106744.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/baroque-guitar-jewels/6835844620?uo=4",
+   "tracks": [
+    {
+     "name": "Anonyme - Musique Elisabethaine - Le Rossignol",
+     "ms": 82880
+    },
+    {
+     "name": "Anonyme - Musique Elisabethaine - Drewries accordes",
+     "ms": 157880
+    },
+    {
+     "name": "William Lawes - Suite for two guitars - Corant 1",
+     "ms": 80560
+    },
+    {
+     "name": "William Lawes - Suite for two guitars - Alman",
+     "ms": 127987
+    },
+    {
+     "name": "William Lawes - Suite for two guitars - Corant 2",
+     "ms": 83067
+    },
+    {
+     "name": "Johann Sebastian Bach - Jesu, Joy of Man's Desiring (Cantata 147)",
+     "ms": 211507
+    },
+    {
+     "name": "Johann Sebastian Bach - Prelude - from the English Suite No. 3 in G minor, BWV 808",
+     "ms": 205333
+    },
+    {
+     "name": "Johann Sebastian Bach - Allemande - from the English Suite No. 3 in G minor, BWV 808",
+     "ms": 180320
+    },
+    {
+     "name": "Johann Sebastian Bach - Courante - from the English Suite No. 3 in G minor, BWV 808",
+     "ms": 142053
+    },
+    {
+     "name": "Johann Sebastian Bach - Sleepers Awake (Cantata 140)",
+     "ms": 280880
+    },
+    {
+     "name": "Domenico Scarlatti - Sonata in E (K 380)",
+     "ms": 297107
+    },
+    {
+     "name": "Georg Philipp Telemann - Partie Polonaise - Ouverture",
+     "ms": 255387
+    },
+    {
+     "name": "Georg Philipp Telemann - Partie Polonaise - Harlequinade",
+     "ms": 107493
+    },
+    {
+     "name": "Georg Philipp Telemann - Partie Polonaise - Le Ris",
+     "ms": 102133
+    },
+    {
+     "name": "Georg Philipp Telemann - Partie Polonaise - Rigidon",
+     "ms": 68747
+    },
+    {
+     "name": "Georg Philipp Telemann - Partie Polonaise - Combattans",
+     "ms": 97133
+    },
+    {
+     "name": "Georg Philipp Telemann - Partie Polonaise - Cigue",
+     "ms": 131440
+    },
+    {
+     "name": "Johann Sebastian Bach - Choral No. 21",
+     "ms": 123453
     }
    ]
   }
