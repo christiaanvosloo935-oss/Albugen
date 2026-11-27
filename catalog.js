@@ -77,7 +77,8 @@ const ANGLO_GENRES = ["Classical","Classical Crossover","Opera","Jazz","Blues","
 function fitsLanguage(r, spec) {
   if (!spec || spec.lang === "English") return true;
   const text = `${r.artistName} ${r.collectionName} ${r.primaryGenreName}`.toLowerCase();
-  return text.includes(spec.term.toLowerCase()) || !ANGLO_GENRES.includes(r.primaryGenreName);
+  return text.includes(spec.term.toLowerCase()) ||
+    !(ANGLO_GENRES.includes(r.primaryGenreName) || /christian|gospel|worship|praise|musicals|video game/i.test(r.primaryGenreName || ""));
 }
 
 // Search results that are full albums by one artist, minus blocked genres/titles/artists,
