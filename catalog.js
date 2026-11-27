@@ -63,13 +63,14 @@ function drawSpec() {
 }
 
 // Still never drawn: children's, holiday and spoken word, plus country & Americana (removed on request).
-const BLOCK_GENRES = ["Children's Music","Kids","Holiday","Christmas","Spoken Word","Comedy","Fitness & Workout","Karaoke","Audiobooks",
-  "Country","Contemporary Country","Traditional Country","Honky Tonk","Outlaw Country","Americana","Alternative Country","Bluegrass","Contemporary Bluegrass","Urban Cowboy"];
-const BLOCK_TITLES = /christmas|holiday|children|kids|lullab|karaoke|greatest hits|best of|\bbest\b|megahits|\bhits\b|essential|spoken word|workout|sleep|relaxing|tribute|anthology|complete .*singles|motion picture soundtrack|- single|- ep\b/i;
-const BLOCK_ARTISTS = /^various artists$|partytime|karaoke|tribute/i;
+const BLOCK_GENRE_WORDS = /child|kids|lullab|holiday|christmas|spoken word|comedy|fitness|workout|karaoke|audiobook|meditation|sleep|nature sounds/i;
+const BLOCK_GENRES = ["Country","Contemporary Country","Traditional Country","Honky Tonk","Outlaw Country","Americana","Alternative Country","Bluegrass","Contemporary Bluegrass","Urban Cowboy"];
+const blockedGenre = g => BLOCK_GENRES.includes(g) || BLOCK_GENRE_WORDS.test(g || "");
+const BLOCK_TITLES = /christmas|holiday|children|kids|lullab|karaoke|greatest hits|best of|\bbest\b|megahits|\bhits\b|\bsingles\b|collection|ultimate|essential|spoken word|workout|sleep|relaxing|tribute|anthology|complete .*singles|motion picture soundtrack|- single|- ep\b/i;
+const BLOCK_ARTISTS = /^various artists$|partytime|karaoke|tribute|lofi|lo-fi beats|chill|sleep|relax|study|countdown kids|the little series/i;
 
 // Mainstream genres where a non-English search word often turns up an English album by accident.
-const ANGLO_GENRES = ["Rock","Alternative","Pop","Hip-Hop/Rap","R&B/Soul","Electronic","Dance","Metal","Hard Rock","Punk","Indie Rock","Indie Pop","Singer/Songwriter","Soundtrack"];
+const ANGLO_GENRES = ["Classical","Classical Crossover","Opera","Jazz","Blues","Rock","Alternative","Pop","Hip-Hop/Rap","R&B/Soul","Electronic","Dance","Metal","Hard Rock","Punk","Indie Rock","Indie Pop","Singer/Songwriter","Soundtrack"];
 
 // For a non-English draw, keep a result only if it plausibly is in that language: the search
 // word is in its artist or title, or its genre isn't one of the mainstream English-market ones.
@@ -83,7 +84,7 @@ function fitsLanguage(r, spec) {
 // albums in `exclude`, and (for non-English draws) albums that don't fit the language.
 function candidates(results, exclude, spec) {
   return (results || []).filter(r =>
-    r.collectionType === "Album" && r.trackCount >= 5 && !BLOCK_GENRES.includes(r.primaryGenreName) &&
+    r.collectionType === "Album" && r.trackCount >= 5 && !blockedGenre(r.primaryGenreName) &&
     !BLOCK_ARTISTS.test(r.artistName || "") && fitsLanguage(r, spec) &&
     !BLOCK_TITLES.test(r.collectionName) && !exclude.has(r.collectionId));
 }
@@ -107,4 +108,4 @@ function toAlbum(r, lookupResults, lang) {
   };
 }
 
-if (typeof module !== "undefined") module.exports = { GENRES, LANGUAGES, ENGLISH_SHARE, drawSpec, BLOCK_GENRES, BLOCK_TITLES, candidates, pickDeep, toAlbum };
+if (typeof module !== "undefined") module.exports = { GENRES, LANGUAGES, ENGLISH_SHARE, drawSpec, BLOCK_GENRES, BLOCK_TITLES, blockedGenre, candidates, pickDeep, toAlbum };
