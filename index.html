@@ -394,14 +394,13 @@ async function drawFromPool() {
 // Fallback: search Apple Music directly from the browser.
 async function drawLive() {
   for (let attempt = 0; attempt < 6; attempt++) {
-    const g = pick(GENRES);              // every genre equally likely
-    const term = pick(g.seeds);
+    const { term, lang, from } = drawSpec();   // language first (mostly English), then genre or scene
     const res = await getJSON(`https://itunes.apple.com/search?media=music&entity=album&limit=200&country=${COUNTRY}&term=${encodeURIComponent(term)}`);
-    const ok = candidates(res.results, g, seen());
+    const ok = candidates(res.results, seen());
     if (!ok.length) continue;
     const r = pickDeep(ok);
     const look = await getJSON(`https://itunes.apple.com/lookup?id=${r.collectionId}&entity=song&country=${COUNTRY}`);
-    return toAlbum(r, look.results);
+    return toAlbum(r, look.results, lang);
   }
   throw new Error("no-match");
 }
@@ -474,7 +473,7 @@ function render() {
   $("sleeve").href = a.url;
   $("title").textContent = a.title;
   $("artist").innerHTML = `by <b>${esc(a.artist)}</b>`;
-  $("meta").innerHTML = [a.year, a.genre, a.tracks.length + " tracks"]
+  $("meta").innerHTML = [a.year, a.genre, a.lang && a.lang !== "English" ? a.lang : "", a.tracks.length + " tracks"]
     .filter(Boolean).map(t => `<span class="tag">${esc(t)}</span>`).join("");
   $("redraw").disabled = false;
   $("redraw").textContent = wk.rating != null || wk.favs.length ? "Save & draw another" : "Draw another";

@@ -5,13 +5,12 @@ import { createRequire } from "node:module";
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 
 const require = createRequire(import.meta.url);
-const { GENRES, candidates, pickDeep, toAlbum } = require("../catalog.js");
+const { drawSpec, candidates, pickDeep, toAlbum } = require("../catalog.js");
 
 const STOREFRONT = process.env.STOREFRONT || "za";
 const SIZE = Number(process.env.POOL_SIZE || 16);
 const OUT = new URL("../albums.json", import.meta.url);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-const pick = a => a[Math.floor(Math.random() * a.length)];
 
 // The iTunes API allows roughly 20 calls a minute, so space calls out and back off on 403/429.
 async function getJSON(url) {
@@ -31,21 +30,20 @@ const exclude = new Set(existsSync(OUT) ? (JSON.parse(readFileSync(OUT, "utf8"))
 const albums = [];
 
 for (let tries = 0; albums.length < SIZE && tries < SIZE * 4; tries++) {
-  const g = pick(GENRES);              // every genre equally likely
-  const term = pick(g.seeds);
+  const { term, lang, from } = drawSpec();   // language first (mostly English), then genre or scene
   try {
     const res = await getJSON(`https://itunes.apple.com/search?media=music&entity=album&limit=200&country=${STOREFRONT}&term=${encodeURIComponent(term)}`);
-    const ok = candidates(res.results, g, exclude);
-    if (!ok.length) { console.log(`- ${g.name} / "${term}": no albums`); continue; }
+    const ok = candidates(res.results, exclude);
+    if (!ok.length) { console.log(`- ${from} / "${term}": no albums`); continue; }
     const r = pickDeep(ok);
     const look = await getJSON(`https://itunes.apple.com/lookup?id=${r.collectionId}&entity=song&country=${STOREFRONT}`);
-    const album = toAlbum(r, look.results);
+    const album = toAlbum(r, look.results, lang);
     if (album.tracks.length < 5) continue;
     exclude.add(album.id);
     albums.push(album);
-    console.log(`+ ${g.name} / "${term}": ${album.artist} – ${album.title} (${album.year})`);
+    console.log(`+ ${from} / "${term}": ${album.artist} – ${album.title} (${album.year})`);
   } catch (e) {
-    console.log(`! ${g.name} / "${term}": ${e.message}`);
+    console.log(`! ${from} / "${term}": ${e.message}`);
   }
 }
 

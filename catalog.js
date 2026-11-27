@@ -1,44 +1,76 @@
 // Shared by the app (index.html) and the weekly pool job (scripts/draw-pool.mjs).
 // Which genres Alburad draws from, and how a search result becomes an album.
+// How a draw works: first pick a language (English about 65% of the time, otherwise any
+// language below, equally likely), then a search word. English draws pick a genre first,
+// every genre equally likely. Searches always use the South African store, so albums play.
+const ENGLISH_SHARE = 0.65;
+
 const GENRES = [
-  { id: "rock", name: "Rock & Alternative", c: "var(--rust)",
-    seeds: ["indie rock","shoegaze","post-punk","slowcore","garage rock","psychedelic rock","krautrock","math rock","post-rock","noise rock","jangle pop","college rock","grunge","prog rock","southern rock","blues rock","art rock","new wave","goth rock","britpop","emo","surf rock","space rock"],
-    accept: ["Rock","Alternative","Indie Rock","Hard Rock","Prog-Rock/Art Rock","Psychedelic","Rock & Roll","American Trad Rock","Arena Rock","Blues-Rock","Jam Bands","Southern Rock","Surf","Britpop","College Rock","Goth Rock","Grunge","New Wave","Indie Pop","Punk"] },
-  { id: "poppunk", name: "Pop Punk", c: "var(--orange)", seeds: ["pop punk","skate punk","melodic punk"], accept: ["Punk","Alternative","Rock"] },
-  { id: "metal", name: "Heavy Metal", c: "var(--brown)", seeds: ["heavy metal","NWOBHM","traditional heavy metal"], accept: ["Metal","Heavy Metal","Hard Rock"] },
-  { id: "pop", name: "Pop & Adult Contemporary", c: "var(--mustard)",
-    seeds: ["chamber pop","sophisti-pop","soft rock","art pop","baroque pop","sunshine pop","yacht rock","adult contemporary"],
-    accept: ["Pop","Adult Contemporary","Soft Rock","Pop/Rock","Indie Pop"] },
-  { id: "jazz", name: "Jazz", c: "var(--avocado)",
-    seeds: ["bebop","spiritual jazz","hard bop","cool jazz","modal jazz","jazz fusion","vocal jazz","piano trio","avant-garde jazz","latin jazz","ethio jazz","free jazz"],
-    accept: ["Jazz","Bebop","Hard Bop","Cool Jazz","Fusion","Vocal Jazz","Avant-Garde Jazz","Contemporary Jazz","Big Band","Latin Jazz","Mainstream Jazz","Crossover Jazz","Trad Jazz","Smooth Jazz"] },
-  { id: "blues", name: "Blues", c: "var(--rust)",
-    seeds: ["delta blues","chicago blues","piedmont blues","electric blues","soul blues","country blues","texas blues"],
-    accept: ["Blues","Acoustic Blues","Chicago Blues","Classic Blues","Contemporary Blues","Country Blues","Delta Blues","Electric Blues"] },
-  { id: "folk", name: "Folk & Singer/Songwriter", c: "var(--avocado)",
-    seeds: ["chamber folk","british folk","psych folk","freak folk","singer songwriter","appalachian folk","folk revival"],
-    accept: ["Folk","Singer/Songwriter","Contemporary Folk","Traditional Folk","Alternative Folk","Contemporary Singer/Songwriter"] },
-  { id: "classical", name: "Classical", c: "var(--brown)",
-    seeds: ["baroque","string quartet","minimalism","piano sonatas","chamber music","choral","cello suites","harpsichord"],
-    accept: ["Classical","Baroque Era","Chamber Music","Minimalism","Modern Era","Romantic Era","Classical Era","Choral","Opera","Orchestral","Solo Instrumental","Contemporary Era","Impressionist","Medieval Era","Renaissance"] },
-  { id: "score", name: "Film Score", c: "var(--orange)", seeds: ["original score","film score","motion picture score"], accept: ["Soundtrack","Original Score"] },
-  { id: "experimental", name: "Experimental & Avant-Garde", c: "var(--rust)",
-    seeds: ["experimental","avant-garde","drone","musique concrete","tape music","sound collage"],
-    accept: ["Experimental","Avant-Garde","Electronic","Alternative","Ambient","Electronica"] },
-  { id: "easy", name: "Easy Listening", c: "var(--mustard)", seeds: ["easy listening","exotica","lounge","space age pop"], accept: ["Easy Listening","Lounge","Vocal","Pop"] },
-  { id: "lofi", name: "Lo-Fi", c: "var(--avocado)", seeds: ["lo-fi","bedroom pop","lofi beats","home recording"], accept: ["Alternative","Electronic","Hip-Hop/Rap","Indie Pop","Lo-Fi"] },
-  { id: "christian", name: "Christian", c: "var(--brown)",
-    seeds: ["christian rock","christian folk","worship","christian indie","jesus music"],
-    accept: ["Christian","Christian & Gospel","Christian Rock","CCM","Gospel","Praise & Worship","Christian Pop"] },
+  { name: "Rock & Alternative", seeds: ["indie rock","shoegaze","post-punk","slowcore","garage rock","psychedelic rock","math rock","post-rock","noise rock","jangle pop","college rock","grunge","prog rock","southern rock","art rock","new wave","goth rock","britpop","emo","surf rock","space rock"] },
+  { name: "Punk", seeds: ["pop punk","skate punk","melodic punk","hardcore punk","punk rock"] },
+  { name: "Metal", seeds: ["heavy metal","NWOBHM","doom metal","stoner rock","thrash metal","sludge"] },
+  { name: "Pop", seeds: ["chamber pop","sophisti-pop","soft rock","art pop","baroque pop","sunshine pop","yacht rock","synth-pop","dream pop","power pop","indie pop"] },
+  { name: "Hip-Hop", seeds: ["boom bap","jazz rap","conscious hip hop","underground hip hop","abstract hip hop","trip hop","mixtape"] },
+  { name: "R&B & Soul", seeds: ["neo soul","northern soul","deep soul","quiet storm","motown","southern soul","psychedelic soul"] },
+  { name: "Funk & Disco", seeds: ["funk","p-funk","disco","boogie","jazz funk","rare groove"] },
+  { name: "Electronic", seeds: ["ambient","idm","downtempo","deep house","techno","synthwave","electronica","drum and bass","dub techno","kosmische"] },
+  { name: "Reggae & Dub", seeds: ["roots reggae","dub","lovers rock","rocksteady","ska"] },
+  { name: "Jazz", seeds: ["bebop","spiritual jazz","hard bop","cool jazz","modal jazz","jazz fusion","vocal jazz","piano trio","free jazz","soul jazz","big band"] },
+  { name: "Blues", seeds: ["delta blues","chicago blues","piedmont blues","electric blues","soul blues","texas blues"] },
+  { name: "Folk & Singer/Songwriter", seeds: ["chamber folk","british folk","psych folk","freak folk","singer songwriter","folk revival","acoustic"] },
+  { name: "Classical", seeds: ["baroque","string quartet","minimalism","piano sonatas","chamber music","choral","cello suites","harpsichord","symphony","art song"] },
+  { name: "Film Score", seeds: ["original score","film score","motion picture score","library music"] },
+  { name: "Experimental", seeds: ["experimental","avant-garde","drone","musique concrete","tape music","sound collage","field recordings"] },
+  { name: "Easy Listening", seeds: ["easy listening","exotica","lounge","space age pop","bachelor pad"] },
+  { name: "Lo-Fi", seeds: ["lo-fi","bedroom pop","lofi beats","home recording","cassette"] },
+  { name: "Christian & Gospel", seeds: ["christian rock","christian folk","worship","gospel","jesus music","spirituals"] },
 ];
-const BLOCK_GENRES = ["Children's Music","Holiday","Christmas","Spoken Word","Comedy","Fitness & Workout","Karaoke"];
+
+const LANGUAGES = [
+  { name: "Afrikaans", seeds: ["afrikaans","liefde","afrikaanse liedjies","voëlvry","boeremusiek","my hart"] },
+  { name: "South African", seeds: ["maskandi","mbaqanga","kwaito","amapiano","isicathamiya","marabi","township jazz","bubblegum"] },
+  { name: "Spanish", seeds: ["rock en español","canciones","corazón","bolero","cumbia","nueva canción","flamenco","trova"] },
+  { name: "Portuguese", seeds: ["mpb","bossa nova","tropicália","samba","saudade","fado","forró","canções"] },
+  { name: "French", seeds: ["chanson","chansons","yé-yé","amour","variété française","nouvelle vague","musique"] },
+  { name: "Italian", seeds: ["cantautori","canzoni","amore","italo disco","canzone napoletana"] },
+  { name: "German", seeds: ["lieder","liebe","neue deutsche welle","liedermacher","deutschpunk"] },
+  { name: "Dutch & Flemish", seeds: ["nederpop","kleinkunst","levenslied","nederlandstalig"] },
+  { name: "Nordic", seeds: ["kärlek","visor","svensk","norsk","suomi"] },
+  { name: "Japanese", seeds: ["シティポップ","夜","東京","恋","city pop","shibuya-kei","enka","japanese folk"] },
+  { name: "Korean", seeds: ["사랑","밤","k-indie","korean folk","korean rock"] },
+  { name: "Chinese", seeds: ["愛","mandopop","cantopop","台灣"] },
+  { name: "Hindi & Indian", seeds: ["ghazal","bollywood","hindustani","carnatic","qawwali","pyaar"] },
+  { name: "Arabic", seeds: ["حب","tarab","raï","arabic","chaabi"] },
+  { name: "Turkish & Persian", seeds: ["aşk","anadolu rock","türkü","persian","iranian"] },
+  { name: "West African", seeds: ["highlife","afrobeat","desert blues","mali","juju","wassoulou","griot"] },
+  { name: "East & Central African", seeds: ["ethiopiques","benga","rumba congolaise","soukous","taarab"] },
+  { name: "Greek & Balkan", seeds: ["rebetiko","laiko","balkan brass","sevdah"] },
+  { name: "Slavic", seeds: ["любовь","russian rock","polish jazz","czech"] },
+  { name: "Celtic & Irish", seeds: ["sean-nós","irish traditional","gaelic","celtic harp"] },
+  { name: "Hawaiian & Pacific", seeds: ["slack key","hawaiian","aloha","polynesian"] },
+];
+
+const pickOne = a => a[Math.floor(Math.random() * a.length)];
+
+// What to search for this draw: a search word plus the language or genre it came from.
+function drawSpec() {
+  if (Math.random() < ENGLISH_SHARE) {
+    const g = pickOne(GENRES);
+    return { term: pickOne(g.seeds), lang: "English", from: g.name };
+  }
+  const l = pickOne(LANGUAGES);
+  return { term: pickOne(l.seeds), lang: l.name, from: l.name };
+}
+
+// Still never drawn: children's, holiday and spoken word, plus country & Americana (removed on request).
+const BLOCK_GENRES = ["Children's Music","Kids","Holiday","Christmas","Spoken Word","Comedy","Fitness & Workout","Karaoke","Audiobooks",
+  "Country","Contemporary Country","Traditional Country","Honky Tonk","Outlaw Country","Americana","Alternative Country","Bluegrass","Contemporary Bluegrass","Urban Cowboy"];
 const BLOCK_TITLES = /christmas|holiday|children|kids|lullab|karaoke|greatest hits|best of|essential|spoken word|workout|- single|- ep\b/i;
 
-// Search results that are full albums in the genre, minus blocked genres/titles and albums in `exclude`.
-function candidates(results, g, exclude) {
+// Search results that are full albums, minus blocked genres/titles and albums in `exclude`.
+function candidates(results, exclude) {
   return (results || []).filter(r =>
-    r.collectionType === "Album" && r.trackCount >= 5 &&
-    g.accept.includes(r.primaryGenreName) && !BLOCK_GENRES.includes(r.primaryGenreName) &&
+    r.collectionType === "Album" && r.trackCount >= 5 && !BLOCK_GENRES.includes(r.primaryGenreName) &&
     !BLOCK_TITLES.test(r.collectionName) && !exclude.has(r.collectionId));
 }
 
@@ -49,7 +81,7 @@ function pickDeep(ok) {
     : ok[Math.floor(Math.random() * ok.length)];
 }
 
-function toAlbum(r, lookupResults) {
+function toAlbum(r, lookupResults, lang) {
   const tracks = (lookupResults || []).filter(t => t.wrapperType === "track")
     .sort((a, b) => (a.discNumber - b.discNumber) || (a.trackNumber - b.trackNumber))
     .map(t => ({ name: t.trackName, ms: t.trackTimeMillis }));
@@ -57,8 +89,8 @@ function toAlbum(r, lookupResults) {
     id: r.collectionId, title: r.collectionName, artist: r.artistName,
     year: (r.releaseDate || "").slice(0, 4), genre: r.primaryGenreName,
     art: (r.artworkUrl100 || "").replace("100x100bb", "1200x1200bb"),
-    url: r.collectionViewUrl, tracks
+    url: r.collectionViewUrl, lang, tracks
   };
 }
 
-if (typeof module !== "undefined") module.exports = { GENRES, BLOCK_GENRES, BLOCK_TITLES, candidates, pickDeep, toAlbum };
+if (typeof module !== "undefined") module.exports = { GENRES, LANGUAGES, ENGLISH_SHARE, drawSpec, BLOCK_GENRES, BLOCK_TITLES, candidates, pickDeep, toAlbum };
