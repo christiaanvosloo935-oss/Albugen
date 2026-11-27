@@ -1,2200 +1,2124 @@
 {
- "generated": "2026-11-27T12:03:16.235Z",
+ "generated": "2026-11-27T12:12:10.873Z",
  "storefront": "za",
  "albums": [
   {
-   "id": 1444168498,
-   "title": "Fuyumi Sakamoto Sakura -Request Best-",
-   "artist": "Fuyumi Sakamoto",
-   "year": "2012",
-   "genre": "Kayokyoku",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bd/8b/2f/bd8b2f98-585a-fd01-4f84-0fa9c42278f2/16UMGIM65078.rgb.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/fuyumi-sakamoto-sakura-request-best/1444168498?uo=4",
-   "lang": "Japanese",
-   "tracks": [
-    {
-     "name": "Mata Kimi Ni Koi Shiteru",
-     "ms": 262240
-    },
-    {
-     "name": "Yozakura Oshichi",
-     "ms": 325107
-    },
-    {
-     "name": "Abare Daiko",
-     "ms": 258360
-    },
-    {
-     "name": "Iwai Zake",
-     "ms": 248053
-    },
-    {
-     "name": "Zutto Anata Ga Suki Deshita",
-     "ms": 284920
-    },
-    {
-     "name": "Rin To Shite",
-     "ms": 287360
-    },
-    {
-     "name": "Hi No Kuni No Onna",
-     "ms": 273293
-    },
-    {
-     "name": "Kaze Ni Tatsu",
-     "ms": 298987
-    },
-    {
-     "name": "Sakura No Gotoku",
-     "ms": 247480
-    },
-    {
-     "name": "Noto Wa Irankai Ne",
-     "ms": 278893
-    },
-    {
-     "name": "Asia No Kaizoku",
-     "ms": 287387
-    },
-    {
-     "name": "Rashoumon",
-     "ms": 267133
-    },
-    {
-     "name": "Hitotoki",
-     "ms": 324867
-    },
-    {
-     "name": "Futarizaki",
-     "ms": 280507
-    },
-    {
-     "name": "Ganpeki No Haha Kayouroukyoku (Prequel)",
-     "ms": 253840
-    },
-    {
-     "name": "Ganpeki No Haha Kayouroukyoku (Sequel)",
-     "ms": 420826
-    }
-   ]
-  },
-  {
-   "id": 1435661433,
-   "title": "In the Arms of God",
-   "artist": "Corrosion of Conformity",
-   "year": "2005",
-   "genre": "Rock",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/76/8f/d2/768fd2bf-a876-912c-4ae4-03d991f12314/5414939485275.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/in-the-arms-of-god/1435661433?uo=4",
-   "lang": "English",
-   "tracks": [
-    {
-     "name": "Stonebreaker",
-     "ms": 316893
-    },
-    {
-     "name": "Paranoid Opioid",
-     "ms": 390760
-    },
-    {
-     "name": "It Is That Way",
-     "ms": 317280
-    },
-    {
-     "name": "Dirty Hands Empty Pockets / Already Gone",
-     "ms": 291253
-    },
-    {
-     "name": "Rise River Rise",
-     "ms": 306013
-    },
-    {
-     "name": "Never Turn to More",
-     "ms": 495627
-    },
-    {
-     "name": "Infinite War",
-     "ms": 225640
-    },
-    {
-     "name": "So Much Left Behind",
-     "ms": 318640
-    },
-    {
-     "name": "Backslider",
-     "ms": 388413
-    },
-    {
-     "name": "World on Fire",
-     "ms": 241760
-    },
-    {
-     "name": "Crown of Thorns",
-     "ms": 153373
-    },
-    {
-     "name": "In the Arms of God",
-     "ms": 421373
-    }
-   ]
-  },
-  {
-   "id": 1188884397,
-   "title": "Retro Party: Swinging Space Age Bachelor Pad Music",
-   "artist": "Figure and Groove",
-   "year": "2016",
-   "genre": "Pop",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/71/84/fc/7184fc1c-c94f-c91a-61a3-47d4617c4228/018736090875_cover.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/retro-party-swinging-space-age-bachelor-pad-music/1188884397?uo=4",
-   "lang": "English",
-   "tracks": [
-    {
-     "name": "Wacky Doodle",
-     "ms": 102336
-    },
-    {
-     "name": "Bushwood",
-     "ms": 99600
-    },
-    {
-     "name": "My Senora",
-     "ms": 107904
-    },
-    {
-     "name": "White Vinyl Boots",
-     "ms": 112344
-    },
-    {
-     "name": "Shiny Shoes Samba",
-     "ms": 99720
-    },
-    {
-     "name": "Modern as Tomorrow",
-     "ms": 101304
-    },
-    {
-     "name": "Big Adventure",
-     "ms": 94032
-    },
-    {
-     "name": "Shopaholic",
-     "ms": 117120
-    },
-    {
-     "name": "Palm Fronds",
-     "ms": 105600
-    },
-    {
-     "name": "Party with Aliens",
-     "ms": 125616
-    },
-    {
-     "name": "Skinny Tie",
-     "ms": 106728
-    },
-    {
-     "name": "Ribbons of Cheese",
-     "ms": 87984
-    },
-    {
-     "name": "Bubble Factory",
-     "ms": 130272
-    },
-    {
-     "name": "Swingin Time",
-     "ms": 91680
-    },
-    {
-     "name": "Sparkly Calm",
-     "ms": 112920
-    },
-    {
-     "name": "Tangoliscious",
-     "ms": 36093
-    }
-   ]
-  },
-  {
-   "id": 1452683406,
-   "title": "Dvořák: Slavonic Dances, Opp. 46 & 72",
-   "artist": "Jiří Bělohlávek & Czech Philharmonic",
-   "year": "2016",
-   "genre": "Classical",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/ed/74/07ed743a-fc75-c8fd-fd90-6b0ea282e7a4/00028947894629.rgb.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/dvo%C5%99%C3%A1k-slavonic-dances-opp-46-72/1452683406?uo=4",
-   "lang": "Slavic",
-   "tracks": [
-    {
-     "name": "8 Slavonic Dances, Op. 46, B.83: No. 1 in C (Presto)",
-     "ms": 265707
-    },
-    {
-     "name": "8 Slavonic Dances, Op. 46, B.83: No. 2 in E Minor (Allegretto scherzando)",
-     "ms": 295333
-    },
-    {
-     "name": "8 Slavonic Dances, Op. 46, B.83: No. 3 in A-Flat Major (Poco allegro)",
-     "ms": 279773
-    },
-    {
-     "name": "8 Slavonic Dances, Op. 46, B.83: No. 4 in F Major (Tempo di minuetto)",
-     "ms": 435507
-    },
-    {
-     "name": "8 Slavonic Dances, Op. 46, B.83: No. 5 in A Major (Allegro vivace)",
-     "ms": 217853
-    },
-    {
-     "name": "8 Slavonic Dances, Op. 46, B.83: No. 6 in D Major (Allegretto scherzando)",
-     "ms": 363640
-    },
-    {
-     "name": "8 Slavonic Dances, Op. 46, B.83: No. 7 in C Minor (Allegro assai)",
-     "ms": 218400
-    },
-    {
-     "name": "8 Slavonic Dances, Op. 46, B.83: No. 8 in G Minor (Presto)",
-     "ms": 282440
-    },
-    {
-     "name": "8 Slavonic Dances, Op. 72, B.147: No. 1 in B Major (Molto vivace)",
-     "ms": 253653
-    },
-    {
-     "name": "8 Slavonic Dances, Op. 72, B.147: No. 2 in E Minor (Allegretto grazioso)",
-     "ms": 341293
-    },
-    {
-     "name": "8 Slavonic Dances, Op. 72, B.147: No. 3 in F Major (Allegro)",
-     "ms": 220093
-    },
-    {
-     "name": "8 Slavonic Dances, Op. 72, B.147: No. 4 in D-Flat Major (Allegretto grazioso)",
-     "ms": 333080
-    },
-    {
-     "name": "8 Slavonic Dances, Op. 72, B.147: No. 5 in B-Flat Minor (Poco adagio)",
-     "ms": 166520
-    },
-    {
-     "name": "8 Slavonic Dances, Op. 72, B.147: No. 6 in B-Flat Major (Moderato, quasi minuetto)",
-     "ms": 224733
-    },
-    {
-     "name": "8 Slavonic Dances, Op. 72, B.147: No. 7 in C Major (Allegro vivace)",
-     "ms": 207880
-    },
-    {
-     "name": "8 Slavonic Dances, Op. 72, B.147: No. 8 in A-Flat Major (Lento grazioso, ma non troppo, quasi tempo di valse)",
-     "ms": 427369
-    }
-   ]
-  },
-  {
-   "id": 913148320,
-   "title": "Tenore",
-   "artist": "Jonathan Antoine",
-   "year": "2014",
-   "genre": "Classical",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/aa/21/b9/aa21b9a2-a61d-837a-37a2-8467d2f965a6/886444623438.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/tenore/913148320?uo=4",
-   "lang": "Italian",
-   "tracks": [
-    {
-     "name": "Rigoletto, Act III: \"La donna è mobile\"",
-     "ms": 124293
-    },
-    {
-     "name": "Torna a Surriento",
-     "ms": 220427
-    },
-    {
-     "name": "Nel blu, dipinto di blu (Volare)",
-     "ms": 287173
-    },
-    {
-     "name": "Be My Love",
-     "ms": 163987
-    },
-    {
-     "name": "Parla Più Piano (From \"The Godfather\")",
-     "ms": 257747
-    },
-    {
-     "name": "Messe à trois voix, Op. 12: Panis Angelicus",
-     "ms": 237987
-    },
-    {
-     "name": "L'elisir d'amore, Act II: \"Una furtiva lagrima\"",
-     "ms": 227187
-    },
-    {
-     "name": "So Deep is the Night (Arranged from Chopin's Tristesse, Etude Op. 10/3)",
-     "ms": 224973
-    },
-    {
-     "name": "Arrivederci, Roma",
-     "ms": 212107
-    },
-    {
-     "name": "Core 'ngrato",
-     "ms": 322867
-    },
-    {
-     "name": "Granada",
-     "ms": 224413
-    },
-    {
-     "name": "Love Changes Everything (from \"Aspects Of Love\")",
-     "ms": 224347
-    }
-   ]
-  },
-  {
-   "id": 1437600315,
-   "title": "Embrya",
-   "artist": "Maxwell",
-   "year": "1998",
-   "genre": "R&B/Soul",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dd/35/3e/dd353e5b-5a91-6833-dbab-cad8211728ff/886447184615.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/embrya/1437600315?uo=4",
-   "lang": "English",
-   "tracks": [
-    {
-     "name": "Everwanting: To Want You to Want (Remastered 2018)",
-     "ms": 450445
-    },
-    {
-     "name": "I'm You: You Are Me and We Are You (Pt Me & You) [Remastered 2018]",
-     "ms": 395127
-    },
-    {
-     "name": "Luxury: Cococure (Remastered 2018)",
-     "ms": 332074
-    },
-    {
-     "name": "Drowndeep: Hula (Remastered 2018)",
-     "ms": 341306
-    },
-    {
-     "name": "Matrimony: Maybe You (Remastered 2018)",
-     "ms": 278067
-    },
-    {
-     "name": "Arroz Con Pollo (Remastered 2018)",
-     "ms": 175988
-    },
-    {
-     "name": "Know These Things: Shouldn't You (Remastered 2018)",
-     "ms": 315708
-    },
-    {
-     "name": "Submerge: Til We Become the Sun (Remastered 2018)",
-     "ms": 385909
-    },
-    {
-     "name": "Gravity: Pushing to Pull (Remastered 2018)",
-     "ms": 372588
-    },
-    {
-     "name": "Eachhoureachsecondeachminuteeachday: Of My Life (Remastered 2018)",
-     "ms": 350901
-    },
-    {
-     "name": "Embrya (Remastered 2018)",
-     "ms": 176510
-    },
-    {
-     "name": "Gestation: Mythos (Remastered 2018)",
-     "ms": 189404
-    }
-   ]
-  },
-  {
-   "id": 1440881722,
-   "title": "DAMN.",
-   "artist": "Kendrick Lamar",
-   "year": "2017",
-   "genre": "Hip-Hop/Rap",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ab/16/ef/ab16efe9-e7f1-66ec-021c-5592a23f0f9e/17UMGIM88793.rgb.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/damn/1440881722?uo=4",
-   "lang": "English",
-   "tracks": [
-    {
-     "name": "BLOOD.",
-     "ms": 118067
-    },
-    {
-     "name": "DNA.",
-     "ms": 185947
-    },
-    {
-     "name": "YAH.",
-     "ms": 160293
-    },
-    {
-     "name": "ELEMENT.",
-     "ms": 208733
-    },
-    {
-     "name": "FEEL.",
-     "ms": 214827
-    },
-    {
-     "name": "LOYALTY. (FEAT. RIHANNA.)",
-     "ms": 227360
-    },
-    {
-     "name": "PRIDE.",
-     "ms": 275253
-    },
-    {
-     "name": "HUMBLE.",
-     "ms": 177000
-    },
-    {
-     "name": "LUST.",
-     "ms": 307880
-    },
-    {
-     "name": "LOVE. (FEAT. ZACARI.)",
-     "ms": 213400
-    },
-    {
-     "name": "XXX. (FEAT. U2.)",
-     "ms": 254200
-    },
-    {
-     "name": "FEAR.",
-     "ms": 460573
-    },
-    {
-     "name": "GOD.",
-     "ms": 248827
-    },
-    {
-     "name": "DUCKWORTH.",
-     "ms": 248613
-    }
-   ]
-  },
-  {
-   "id": 1107075189,
-   "title": "O My Heart",
-   "artist": "Mother Mother",
-   "year": "2008",
-   "genre": "Alternative",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/17/0e/f9/170ef9de-00ac-21c6-d8de-d4ecb7755f21/060270082120.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/o-my-heart/1107075189?uo=4",
-   "lang": "Afrikaans",
-   "tracks": [
-    {
-     "name": "O My Heart",
-     "ms": 211453
-    },
-    {
-     "name": "Burning Pile",
-     "ms": 262173
-    },
-    {
-     "name": "Body of Years",
-     "ms": 278400
-    },
-    {
-     "name": "Try To Change",
-     "ms": 241667
-    },
-    {
-     "name": "Wisdom",
-     "ms": 207960
-    },
-    {
-     "name": "Body",
-     "ms": 213573
-    },
-    {
-     "name": "Ghosting",
-     "ms": 285987
-    },
-    {
-     "name": "Hayloft",
-     "ms": 181680
-    },
-    {
-     "name": "Wrecking Ball",
-     "ms": 194320
-    },
-    {
-     "name": "Arms Tonite",
-     "ms": 216667
-    },
-    {
-     "name": "Miles",
-     "ms": 195973
-    },
-    {
-     "name": "Sleep Awake",
-     "ms": 347307
-    }
-   ]
-  },
-  {
-   "id": 308428027,
-   "title": "Soul Vibrations (Dub Remixes)",
-   "artist": "J Boogie's Dubtronic Science",
-   "year": "2009",
-   "genre": "Electronic",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/c4/a8/02/mzi.vcfwpdue.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/soul-vibrations-dub-remixes/308428027?uo=4",
-   "lang": "English",
-   "tracks": [
-    {
-     "name": "Sweet Dub (feat. Tony Moses)",
-     "ms": 212267
-    },
-    {
-     "name": "Revolution WWIII Dub (feat. Lyrics Born & the Mamaz)",
-     "ms": 302533
-    },
-    {
-     "name": "Que Pasa Dub (feat. Deuce Eclipse)",
-     "ms": 377027
-    },
-    {
-     "name": "For Your Dub (feat. Zumbi of Zion I & Rithma)",
-     "ms": 243413
-    },
-    {
-     "name": "Dirty Dub (feat. Tim'm West)",
-     "ms": 369653
-    },
-    {
-     "name": "Together Dub (feat. Jennifer Johns)",
-     "ms": 227560
-    },
-    {
-     "name": "Leave It All Dub (feat. the Rebirth & Aima the Dreamer)",
-     "ms": 353973
-    },
-    {
-     "name": "Dub the Queue",
-     "ms": 16547
-    },
-    {
-     "name": "Inferno Dub (feat. Iggy Mon)",
-     "ms": 349787
-    },
-    {
-     "name": "Alive Dub (feat. Crown City Rockers & Jrod Indigo)",
-     "ms": 284453
-    },
-    {
-     "name": "Alegria Dub (feat. Ted De Oliveira)",
-     "ms": 352507
-    },
-    {
-     "name": "1.4. Dub (feat. Ohmega Watts & Ragen Fykes)",
-     "ms": 289600
-    },
-    {
-     "name": "Same Ol Dub (feat. Rich Medina)",
-     "ms": 332227
-    },
-    {
-     "name": "Chopsticks Dub",
-     "ms": 327973
-    },
-    {
-     "name": "Out to the Dub (feat. Capitol a & Aima the Dreamer)",
-     "ms": 372120
-    }
-   ]
-  },
-  {
-   "id": 1160394721,
-   "title": "Classical Sleep",
-   "artist": "Various Artists",
-   "year": "2016",
-   "genre": "Classical",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/4f/a0/3c/4fa03c10-52cf-d7d5-126d-4c15f63b3785/7332849291756.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/classical-sleep/1160394721?uo=4",
-   "lang": "English",
-   "tracks": [
-    {
-     "name": "Adagio for Strings, Op. 11",
-     "ms": 384960
-    },
-    {
-     "name": "The Birds, P. 154: IV. The Nightingale",
-     "ms": 283840
-    },
-    {
-     "name": "Concerto in D Minor for Trumpet and Organ, HWV 367a: IV. Adagio",
-     "ms": 74000
-    },
-    {
-     "name": "Adagio in G Minor, T. Mi 26",
-     "ms": 466200
-    },
-    {
-     "name": "Violin Sonata No.1 in G Minor, BWV 1001: I. Adagio",
-     "ms": 296560
-    },
-    {
-     "name": "Clarinet Concerto in A Major, K. 622: II. Adagio",
-     "ms": 532040
-    },
-    {
-     "name": "Concerto grosso a quattro chori in D Major: II. Adagio",
-     "ms": 137200
-    },
-    {
-     "name": "Divertimento in B-Flat Major, K. 254: II. Adagio",
-     "ms": 414267
-    },
-    {
-     "name": "Songs without Words, Op. 53: No. 4, Adagio in F Major",
-     "ms": 221267
-    },
-    {
-     "name": "Cello Sonata No. 2 in F Major, Op. 99: II. Adagio affettuoso",
-     "ms": 405000
-    },
-    {
-     "name": "Viola da Gamba Sonata in G Minor, BWV 1029: II. Adagio",
-     "ms": 152453
-    },
-    {
-     "name": "Oboe Concerto in D Major, Op. 7 No. 6: II. Adagio",
-     "ms": 145933
-    },
-    {
-     "name": "Concierto de Aranjuez: II. Adagio",
-     "ms": 648640
-    },
-    {
-     "name": "String Quintet, D. 956: II. Adagio",
-     "ms": 816960
-    },
-    {
-     "name": "Cello Concerto in E Minor, Op. 85: III. Adagio",
-     "ms": 306400
-    },
-    {
-     "name": "Clarinet Quintet in B Minor, Op. 115: II. Adagio",
-     "ms": 691160
-    },
-    {
-     "name": "Symphony in C Major, GB. 115: II. Adagio",
-     "ms": 544293
-    },
-    {
-     "name": "Brandenburg Concerto No. 6 in B-Flat Major, BWV 1051: II. Adagio ma non tanto",
-     "ms": 290760
-    },
-    {
-     "name": "Symphony No. 3 in C Minor, Op. 78: I. Poco adagio",
-     "ms": 600200
-    },
-    {
-     "name": "Violin Concerto in D Minor, Op. 47: II. Adagio di molto",
-     "ms": 533667
-    },
-    {
-     "name": "Horn Concerto No. 5 in F Major: II. Adagio",
-     "ms": 320973
-    },
-    {
-     "name": "Piano Concerto No. 1 in D Minor, Op. 15: II. Adagio",
-     "ms": 808827
-    },
-    {
-     "name": "Piano Concerto in A Minor, Op. 16: II. Adagio",
-     "ms": 388667
-    },
-    {
-     "name": "The Four Seasons, Violin Concerto No. 2 in G Minor, Op. 8 No. 2, RV 315 \"L'estate/ Summer\": II. Adagio",
-     "ms": 136533
-    },
-    {
-     "name": "Brandenburg Concerto No. 6 in B-Flat Major, BWV 1051: II. Adagio ma non tanto",
-     "ms": 363093
-    }
-   ]
-  },
-  {
-   "id": 1834041996,
-   "title": "CASSETTE",
-   "artist": "COMPAKT",
-   "year": "2023",
-   "genre": "Electronic",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/f8/20/67f820ae-91ca-2e90-382e-726d11899858/199800324376.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/cassette/1834041996?uo=4",
-   "lang": "English",
-   "tracks": [
-    {
-     "name": "Plexus (Cassette Mix)",
-     "ms": 290136
-    },
-    {
-     "name": "Flyback (Cassette Mix)",
-     "ms": 300983
-    },
-    {
-     "name": "Sound Machine (Cassette Mix)",
-     "ms": 201278
-    },
-    {
-     "name": "Disassociate (Cassette Mix)",
-     "ms": 270993
-    },
-    {
-     "name": "Odyssey (Cassette Mix)",
-     "ms": 358058
-    },
-    {
-     "name": "Acceleration (Cassette Mix)",
-     "ms": 192334
-    },
-    {
-     "name": "Velocity (Cassette Mix)",
-     "ms": 183806
-    },
-    {
-     "name": "Dream Engine (Cassette Mix)",
-     "ms": 190825
-    },
-    {
-     "name": "Stagnation (Cassette Mix)",
-     "ms": 139979
-    },
-    {
-     "name": "Now, Forever (Cassette Mix)",
-     "ms": 223254
-    },
-    {
-     "name": "Ignition (Cassette Mix)",
-     "ms": 85452
-    },
-    {
-     "name": "Driver (Cassette Mix)",
-     "ms": 171440
-    },
-    {
-     "name": "Auras (Cassette Mix)",
-     "ms": 196727
-    },
-    {
-     "name": "Hundred Year Stepping Stone (Cassette Mix)",
-     "ms": 215429
-    },
-    {
-     "name": "WAKEUP (Cassette Mix)",
-     "ms": 241977
-    },
-    {
-     "name": "Entropy (Cassette Mix)",
-     "ms": 185771
-    },
-    {
-     "name": "Corroded (Cassette Mix)",
-     "ms": 218024
-    },
-    {
-     "name": "Neurosis (Cassette Mix)",
-     "ms": 587024
-    },
-    {
-     "name": "Limit (Cassette Mix)",
-     "ms": 401480
-    },
-    {
-     "name": "Demo Disk (Cassette Mix)",
-     "ms": 311055
-    }
-   ]
-  },
-  {
-   "id": 1446617711,
-   "title": "The Complete Motown Singles Vol. 7: 1967",
-   "artist": "Various Artists",
-   "year": "2007",
-   "genre": "R&B/Soul",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1d/07/9c/1d079c2a-959c-0a86-30d0-b159b90376f6/08UMGIM13025.rgb.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/the-complete-motown-singles-vol-7-1967/1446617711?uo=4",
-   "lang": "English",
-   "tracks": [
-    {
-     "name": "Love's Gone Bad (Single Version)",
-     "ms": 147400
-    },
-    {
-     "name": "Mojo Hannah (Single Version)",
-     "ms": 169640
-    },
-    {
-     "name": "Love Is Here and Now You're Gone (Alternate Version)",
-     "ms": 168200
-    },
-    {
-     "name": "There's No Stopping Us Now (Mono Version)",
-     "ms": 181453
-    },
-    {
-     "name": "Pucker Up Buttercup",
-     "ms": 195440
-    },
-    {
-     "name": "Anyway You Wannta (Single Version)",
-     "ms": 158987
-    },
-    {
-     "name": "Chantilly Lace (Single Version)",
-     "ms": 148960
-    },
-    {
-     "name": "Your Love Is Amazing (Single Version)",
-     "ms": 130787
-    },
-    {
-     "name": "Till Johnny Comes (Stereo Version)",
-     "ms": 155853
-    },
-    {
-     "name": "The Love I Saw In You Was Just a Mirage (Stereo Version)",
-     "ms": 177360
-    },
-    {
-     "name": "Come Spy With Me (Single Version / Mono)",
-     "ms": 176440
-    },
-    {
-     "name": "Jimmy Mack",
-     "ms": 172800
-    },
-    {
-     "name": "Third Finger, Left Hand (Single Version / Stereo)",
-     "ms": 165320
-    },
-    {
-     "name": "Travelin' Man (Single Version / Mono)",
-     "ms": 173800
-    },
-    {
-     "name": "Hey Love (Single Version / Mono)",
-     "ms": 174253
-    },
-    {
-     "name": "Bernadette (Promo Version)",
-     "ms": 180920
-    },
-    {
-     "name": "I Got a Feeling (Single Version / Mono)",
-     "ms": 182680
-    },
-    {
-     "name": "Bernadette",
-     "ms": 180733
-    },
-    {
-     "name": "Gonna Give Her All the Love I've Got (Single Version)",
-     "ms": 160133
-    },
-    {
-     "name": "World So Wide Nowhere To Hide (From Your Heart) [Single Version]",
-     "ms": 167960
-    },
-    {
-     "name": "I Want To Go Back There Again (Single Version)",
-     "ms": 160680
-    },
-    {
-     "name": "I Love You (Single Version)",
-     "ms": 149493
-    },
-    {
-     "name": "It's So Hard Being a Loser (Single Version)",
-     "ms": 158587
-    },
-    {
-     "name": "Your Love Grows More Precious Everyday (Single Version)",
-     "ms": 182480
-    },
-    {
-     "name": "Just Look What You've Done (Single Version)",
-     "ms": 173107
-    },
-    {
-     "name": "Starting the Hurt All Over Again (Single Version)",
-     "ms": 147080
-    },
-    {
-     "name": "Here I Am Baby",
-     "ms": 179240
-    },
-    {
-     "name": "My World Is Empty Without You",
-     "ms": 190947
-    },
-    {
-     "name": "Take Me In Your Arms and Love Me (Single Version)",
-     "ms": 174853
-    },
-    {
-     "name": "Do You Love Me Just a Little, Honey",
-     "ms": 189347
-    },
-    {
-     "name": "The Happening (Single Version / Mono)",
-     "ms": 171253
-    },
-    {
-     "name": "All I Know About You (Single Version)",
-     "ms": 115813
-    },
-    {
-     "name": "Got To Have You Back",
-     "ms": 166507
-    },
-    {
-     "name": "Just Ain't Enough Love",
-     "ms": 134133
-    },
-    {
-     "name": "There's a Ghost In My House",
-     "ms": 145600
-    },
-    {
-     "name": "Don't Fool Around",
-     "ms": 151453
-    },
-    {
-     "name": "Festival Time (Single Version)",
-     "ms": 150160
-    },
-    {
-     "name": "Joy Road (Single Version)",
-     "ms": 150680
-    },
-    {
-     "name": "(I Wonder Why) Nobody Loves Me",
-     "ms": 159307
-    },
-    {
-     "name": "I've Been Blessed",
-     "ms": 169627
-    },
-    {
-     "name": "When You're Young and In Love (Single Version)",
-     "ms": 158413
-    },
-    {
-     "name": "The Day You Take One (You Have To Take the Other)",
-     "ms": 162867
-    },
-    {
-     "name": "All I Need",
-     "ms": 196147
-    },
-    {
-     "name": "Sorry Is a Sorry Word (Stereo Version)",
-     "ms": 147600
-    },
-    {
-     "name": "Ain't No Mountain High Enough (Mono Version)",
-     "ms": 147907
-    },
-    {
-     "name": "Give a Little Love",
-     "ms": 168067
-    },
-    {
-     "name": "7-Rooms of Gloom",
-     "ms": 152187
-    },
-    {
-     "name": "I'll Turn To Stone (Single Version / Mono)",
-     "ms": 152533
-    },
-    {
-     "name": "Chained (Single Version)",
-     "ms": 139587
-    },
-    {
-     "name": "Don't Let It Happen To Us (Single Version)",
-     "ms": 188373
-    }
-   ]
-  },
-  {
-   "id": 1766334065,
-   "title": "MEGAHITS DER NEUEN DEUTSCHEN WELLE (Teil 2)",
-   "artist": "Partytime Singers",
-   "year": "2009",
-   "genre": "German Pop",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/55/46/a255462d-f09f-d349-7a1c-0993753bf4c1/cover.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/megahits-der-neuen-deutschen-welle-teil-2/1766334065?uo=4",
-   "lang": "German",
-   "tracks": [
-    {
-     "name": "Katharine, Katharine",
-     "ms": 205360
-    },
-    {
-     "name": "Wo bist Du",
-     "ms": 194907
-    },
-    {
-     "name": "Sommersprossen",
-     "ms": 220227
-    },
-    {
-     "name": "Carbonara",
-     "ms": 267973
-    },
-    {
-     "name": "Bruttosozialprodukt",
-     "ms": 190760
-    },
-    {
-     "name": "Der Kommissar",
-     "ms": 227907
-    },
-    {
-     "name": "Erna kommt",
-     "ms": 194360
-    },
-    {
-     "name": "Skandal im Sperrbezirk",
-     "ms": 222000
-    },
-    {
-     "name": "Sonderrzug nach Pankow",
-     "ms": 178307
-    },
-    {
-     "name": "Kleine Taschenlampe brenn'",
-     "ms": 208293
-    }
-   ]
-  },
-  {
-   "id": 211593236,
-   "title": "Feet On Fire",
-   "artist": "Samba Mapangala & Orchestra Virunga",
+   "id": 1510604408,
+   "title": "Maclo",
+   "artist": "Shimita & Soukous Stars",
    "year": "1991",
-   "genre": "Worldwide",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/ea/e0/c5/mzi.jrtdjzkg.tif/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/feet-on-fire/211593236?uo=4",
+   "genre": "African",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/13/a8/2113a895-ea69-ab0d-7ce6-5908d8104718/5017742005069_cover.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/maclo/1510604408?uo=4",
    "lang": "East & Central African",
    "tracks": [
     {
-     "name": "Sungura",
-     "ms": 398600
+     "name": "Maclo",
+     "ms": 317062
     },
     {
-     "name": "Vidonge",
-     "ms": 389227
+     "name": "Flory",
+     "ms": 316798
     },
     {
-     "name": "Toweli Nini",
-     "ms": 353573
+     "name": "Mavi (Instrumental)",
+     "ms": 303936
     },
     {
-     "name": "Unisamehe",
-     "ms": 419493
+     "name": "Lossambo",
+     "ms": 294910
     },
     {
-     "name": "M'Safiri",
-     "ms": 418440
+     "name": "Conseil Kissi",
+     "ms": 316290
     },
     {
-     "name": "Jaffar",
-     "ms": 453467
+     "name": "Mavi",
+     "ms": 311216
     },
     {
-     "name": "Safari",
-     "ms": 459200
+     "name": "Flory (Instrumental)",
+     "ms": 318649
+    },
+    {
+     "name": "Semblo",
+     "ms": 316313
     }
    ]
   },
   {
-   "id": 1029629995,
-   "title": "Het Koningsduo Van Het Nederlandse Levenslied",
-   "artist": "Duo X",
-   "year": "1984",
-   "genre": "Worldwide",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/93/cd/64/93cd640f-2356-193f-1f21-0e15bf0c8f22/889176862519.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/het-koningsduo-van-het-nederlandse-levenslied/1029629995?uo=4",
-   "lang": "Dutch & Flemish",
-   "tracks": [
-    {
-     "name": "In Gedachten Zie Ik Het Kerkje Weer",
-     "ms": 176419
-    },
-    {
-     "name": "Een Zeemansgraf",
-     "ms": 187144
-    },
-    {
-     "name": "Te Jong Om Te Trouwen",
-     "ms": 183021
-    },
-    {
-     "name": "Dat Mooie Bruidsboeket",
-     "ms": 187171
-    },
-    {
-     "name": "Als De Koekoek Roept",
-     "ms": 164298
-    },
-    {
-     "name": "Twee Harten",
-     "ms": 198556
-    },
-    {
-     "name": "Nou Tabe",
-     "ms": 155013
-    },
-    {
-     "name": "Oude Bajesklant",
-     "ms": 162794
-    },
-    {
-     "name": "Spreken Is Zilver, Zwijgen Is Goud",
-     "ms": 191527
-    },
-    {
-     "name": "Dat Kerkje Aan De Waterkant",
-     "ms": 206630
-    }
-   ]
-  },
-  {
-   "id": 1497230135,
-   "title": "TROLLS World Tour (Original Motion Picture Soundtrack)",
-   "artist": "Various Artists",
-   "year": "2020",
-   "genre": "Soundtrack",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/16/27/bc162730-4772-2240-3cba-d62e2e471f9a/886448251521.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/trolls-world-tour-original-motion-picture-soundtrack/1497230135?uo=4",
-   "lang": "French",
-   "tracks": [
-    {
-     "name": "The Other Side",
-     "ms": 188188
-    },
-    {
-     "name": "Trolls Wanna Have Good Times",
-     "ms": 205314
-    },
-    {
-     "name": "Don't Slack",
-     "ms": 174801
-    },
-    {
-     "name": "It's All Love",
-     "ms": 215324
-    },
-    {
-     "name": "Just Sing",
-     "ms": 221486
-    },
-    {
-     "name": "One More Time",
-     "ms": 162142
-    },
-    {
-     "name": "Atomic Dog World Tour Remix",
-     "ms": 257283
-    },
-    {
-     "name": "Rainbows, Unicorns, Everything Nice",
-     "ms": 12640
-    },
-    {
-     "name": "Rock N Roll Rules",
-     "ms": 189424
-    },
-    {
-     "name": "Leaving Lonesome Flats",
-     "ms": 186850
-    },
-    {
-     "name": "Born to Die",
-     "ms": 205784
-    },
-    {
-     "name": "Trolls 2 Many Hits Mashup",
-     "ms": 61923
-    },
-    {
-     "name": "Barracuda",
-     "ms": 246078
-    },
-    {
-     "name": "Yodel Beat",
-     "ms": 170792
-    },
-    {
-     "name": "Crazy Train",
-     "ms": 194594
-    },
-    {
-     "name": "I Fall to Pieces",
-     "ms": 133300
-    },
-    {
-     "name": "Perfect for Me",
-     "ms": 227188
-    },
-    {
-     "name": "Rock You Like a Hurricane",
-     "ms": 185509
-    },
-    {
-     "name": "It's All Love (History of Funk)",
-     "ms": 130255
-    },
-    {
-     "name": "Just Sing (Trolls World Tour)",
-     "ms": 240569
-    }
-   ]
-  },
-  {
-   "id": 1213164785,
-   "title": "20 Jazz Funk Greats",
-   "artist": "Throbbing Gristle",
-   "year": "1979",
-   "genre": "Alternative",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/fb/6c/2b/fb6c2b79-b3ff-d7c4-4012-3735c645b54c/cover.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/20-jazz-funk-greats/1213164785?uo=4",
+   "id": 1440902935,
+   "title": "Pyromania",
+   "artist": "Def Leppard",
+   "year": "1983",
+   "genre": "Hard Rock",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/ef/71/99ef71ff-eaea-7bb7-c479-c079f14b0a5b/17UM1IM41551.rgb.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/pyromania/1440902935?uo=4",
    "lang": "English",
    "tracks": [
     {
-     "name": "20 Jazz Funk Greats",
-     "ms": 163999
+     "name": "Rock! Rock! (Till You Drop)",
+     "ms": 234606
     },
     {
-     "name": "Beachy Head",
-     "ms": 216860
+     "name": "Photograph",
+     "ms": 247962
     },
     {
-     "name": "Still Walking",
-     "ms": 288693
+     "name": "Stagefright",
+     "ms": 224848
     },
     {
-     "name": "Tanith",
-     "ms": 131119
+     "name": "Too Late for Love",
+     "ms": 266729
     },
     {
-     "name": "Convincing People",
-     "ms": 289126
+     "name": "Die Hard the Hunter",
+     "ms": 375867
     },
     {
-     "name": "Exotica",
-     "ms": 170768
+     "name": "Foolin'",
+     "ms": 274118
     },
     {
-     "name": "Hot on Heels of Love",
-     "ms": 260948
+     "name": "Rock of Ages",
+     "ms": 247829
     },
     {
-     "name": "Persuasion",
-     "ms": 393399
+     "name": "Comin' Under Fire",
+     "ms": 254502
     },
     {
-     "name": "Walkabout",
-     "ms": 179911
+     "name": "Action! Not Words",
+     "ms": 228592
     },
     {
-     "name": "What a Day",
-     "ms": 275420
-    },
-    {
-     "name": "Six Six Sixties",
-     "ms": 125155
+     "name": "Billy's Got a Gun",
+     "ms": 356360
     }
    ]
   },
   {
-   "id": 1440822588,
-   "title": "Live! (Bonus Track Version)",
-   "artist": "Bob Marley & The Wailers",
-   "year": "1975",
-   "genre": "Reggae",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/d2/c3/04d2c304-5a8f-a82f-eded-7d3b1d01f5c6/06UMGIM04340.rgb.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/live-bonus-track-version/1440822588?uo=4",
+   "id": 693606394,
+   "title": "Notorious (Deluxe Edition)",
+   "artist": "Duran Duran",
+   "year": "1986",
+   "genre": "Pop",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/49/26/42/492642df-7519-ce37-15bc-d029ff0af1a1/dj.wjnirksf.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/notorious-deluxe-edition/693606394?uo=4",
    "lang": "English",
    "tracks": [
     {
-     "name": "Trenchtown Rock (Live 1975)",
-     "ms": 262022
+     "name": "Notorious",
+     "ms": 258547
     },
     {
-     "name": "Burnin' and Lootin' (Live 1975)",
-     "ms": 309598
+     "name": "American Science",
+     "ms": 283000
     },
     {
-     "name": "Them Belly Full (But We Hungry) [Live 1975]",
-     "ms": 274647
+     "name": "Skin Trade",
+     "ms": 356920
     },
     {
-     "name": "Lively Up Yourself (Live 1975)",
-     "ms": 271891
+     "name": "A Matter of Feeling",
+     "ms": 357320
     },
     {
-     "name": "No Woman, No Cry (Live 1975)",
-     "ms": 425268
+     "name": "Hold Me",
+     "ms": 272573
     },
     {
-     "name": "I Shot the Sheriff (Live 1975)",
-     "ms": 316539
+     "name": "Vertigo (Do the Demolition)",
+     "ms": 283787
     },
     {
-     "name": "Get Up, Stand Up (Live 1975)",
-     "ms": 391279
+     "name": "So Misled",
+     "ms": 243800
     },
     {
-     "name": "Kinky Reggae (Live 1975)",
-     "ms": 455483
+     "name": "Meet El Presidente",
+     "ms": 260227
+    },
+    {
+     "name": "Winter Marches On",
+     "ms": 205613
+    },
+    {
+     "name": "Proposition",
+     "ms": 302040
+    },
+    {
+     "name": "We Need You",
+     "ms": 174920
+    },
+    {
+     "name": "Notorious (45 Mix)",
+     "ms": 242133
+    },
+    {
+     "name": "Skin Trade (Radio Cut)",
+     "ms": 268667
+    },
+    {
+     "name": "Meet El Presidente (7\" Remix)",
+     "ms": 225053
+    },
+    {
+     "name": "Notorious (Extended Mix)",
+     "ms": 318840
+    },
+    {
+     "name": "Meet El Presidente (Presidential Suite Mix)",
+     "ms": 435840
+    },
+    {
+     "name": "Skin Trade (Parisian Mix)",
+     "ms": 488160
+    },
+    {
+     "name": "American Science (Chemical Reaction Mix)",
+     "ms": 465947
+    },
+    {
+     "name": "Vertigo (Do the Demolition) [Mantronix Mix)",
+     "ms": 394067
+    },
+    {
+     "name": "Skin Trade (Stretch Mix)",
+     "ms": 465000
+    },
+    {
+     "name": "Notoriousaurus Rex",
+     "ms": 500107
+    },
+    {
+     "name": "Notorious (Live)",
+     "ms": 256187
+    },
+    {
+     "name": "Vertigo (Do the Demolition) [Live]",
+     "ms": 344667
+    },
+    {
+     "name": "New Religion (Live)",
+     "ms": 350147
+    },
+    {
+     "name": "American Science (Live)",
+     "ms": 300253
+    },
+    {
+     "name": "Hungry Like the Wolf (Live)",
+     "ms": 307307
     }
    ]
   },
   {
-   "id": 1754347250,
-   "title": "Mozart: Requiem",
-   "artist": "Pygmalion & Raphaël Pichon",
+   "id": 1749947697,
+   "title": "Kwakhanya",
+   "artist": "Sam Deep & Azana",
    "year": "2024",
-   "genre": "Classical",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/d5/e9/27d5e926-df7d-9c5b-1b0d-de5a64d85a95/3149020950630_cover.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/mozart-requiem/1754347250?uo=4",
-   "lang": "English",
+   "genre": "Amapiano",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/15/52/4a1552fb-cc8f-443b-12b9-94cd5bf23713/24UMGIM59712.rgb.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/kwakhanya/1749947697?uo=4",
+   "lang": "West African",
    "tracks": [
     {
-     "name": "Antienne, In paradisum",
-     "ms": 108960
+     "name": "Phumelela",
+     "ms": 377312
     },
     {
-     "name": "Ach, zu kurz ist unsers Lebenslauf, K. 228, K. 515b",
-     "ms": 83813
+     "name": "Makukhanye (feat. Da Muziqal Chef)",
+     "ms": 416377
     },
     {
-     "name": "Miserere mei, K. 90",
-     "ms": 197133
+     "name": "BoGogo",
+     "ms": 378883
     },
     {
-     "name": "Requiem in D Minor, K. 626: I. Introitus",
-     "ms": 296653
+     "name": "Themba Lam",
+     "ms": 345269
     },
     {
-     "name": "Requiem in D Minor, K. 626: II. Kyrie",
-     "ms": 136493
+     "name": "iziNkomo (feat. Yumbs & Thabza Tee)",
+     "ms": 348938
     },
     {
-     "name": "Ne pulvis et cinis, K. 122",
-     "ms": 224533
-    },
-    {
-     "name": "Requiem in D Minor, K. 626: III. Sequentia: No. 1, Dies irae",
-     "ms": 95347
-    },
-    {
-     "name": "Requiem in D Minor, K. 626: III. Sequentia: No. 2, Tuba mirum",
-     "ms": 163613
-    },
-    {
-     "name": "Requiem in D Minor, K. 626: III. Sequentia No. 3, Rex tremendae",
-     "ms": 123613
-    },
-    {
-     "name": "Solfeggio in F Major, K. 393/2 (Arr. by Vincent Manac'h)",
-     "ms": 188253
-    },
-    {
-     "name": "Requiem in D Minor, K. 626: III. Sequentia: No. 4, Recordare",
-     "ms": 251267
-    },
-    {
-     "name": "Requiem in D Minor, K. 626: III. Sequentia: No. 5, Confutatis",
-     "ms": 149413
-    },
-    {
-     "name": "Requiem in D Minor, K. 626: III. Sequentia: No. 6, Lacrimosa - Amen, appendix",
-     "ms": 238787
-    },
-    {
-     "name": "Requiem in D Minor, K. 626: IV. Offertorium: No. 1, Domine Jesu Christe",
-     "ms": 192373
-    },
-    {
-     "name": "Quis te comprehendat, K. Anh. 110",
-     "ms": 331427
-    },
-    {
-     "name": "Requiem in D Minor, K. 626: IV. Offertorium: No. 2, Hostias",
-     "ms": 256733
-    },
-    {
-     "name": "Requiem in D Minor, K. 626: V. Sanctus",
-     "ms": 91440
-    },
-    {
-     "name": "Requiem in D Minor, K. 626: VI. Benedictus",
-     "ms": 273893
-    },
-    {
-     "name": "2 Kirchenlieder, K. 343: No. 1, O Gottes Lamm (Arr. by Vincent Manac'h)",
-     "ms": 257493
-    },
-    {
-     "name": "Requiem in D Minor, K. 626: VII. Agnus Dei",
-     "ms": 197787
-    },
-    {
-     "name": "Requiem in D Minor, K. 626: VIII. Communio",
-     "ms": 319573
-    },
-    {
-     "name": "Antienne, In paradisum II",
-     "ms": 204040
+     "name": "Ngenxa Yakho (feat. De Mthuda & Da Muziqal Chef)",
+     "ms": 348413
     }
    ]
   },
   {
-   "id": 1566733021,
-   "title": "To Laiko Tragoudi: Iraklis Goniadis",
-   "artist": "Iraklis Goniádis",
-   "year": "2021",
-   "genre": "Worldwide",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/af/79/31/af79317b-96a7-24f9-1b34-6c09699bd072/cover.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/to-laiko-tragoudi-iraklis-goniadis/1566733021?uo=4",
-   "lang": "Greek & Balkan",
-   "tracks": [
-    {
-     "name": "I Thalassa Me Kiniga",
-     "ms": 206344
-    },
-    {
-     "name": "Kapio Vradi Tou Himona",
-     "ms": 207157
-    },
-    {
-     "name": "Parigoria Ston Arrosto",
-     "ms": 192319
-    },
-    {
-     "name": "Min Kles Manoula",
-     "ms": 211023
-    },
-    {
-     "name": "Gnorisa Polles Ginekes",
-     "ms": 193968
-    },
-    {
-     "name": "Pexe Bouzouki Mou",
-     "ms": 205090
-    },
-    {
-     "name": "Kiriaki Tha Gini O Gamos",
-     "ms": 177609
-    },
-    {
-     "name": "Etsi Zoun Ta Soferakia",
-     "ms": 169436
-    },
-    {
-     "name": "Ehis Polla Harismata",
-     "ms": 186758
-    },
-    {
-     "name": "O Geros Ki an Egerase",
-     "ms": 187640
-    },
-    {
-     "name": "Tin Prodosia Sou Pote Den Tin Xehno",
-     "ms": 151859
-    },
-    {
-     "name": "Imaste Moni",
-     "ms": 182996
-    },
-    {
-     "name": "An Xanarthis",
-     "ms": 190392
-    },
-    {
-     "name": "Kaimeno Amaxaki",
-     "ms": 171584
-    },
-    {
-     "name": "Den Tha Me Dite Xana Konta Sas",
-     "ms": 198020
-    }
-   ]
-  },
-  {
-   "id": 446873610,
-   "title": "JJ Nº 2",
-   "artist": "JJ",
-   "year": "2009",
-   "genre": "Electronic",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/38/f7/05/38f705f3-dc03-57ec-49b7-1ed65111fdf4/mzi.lcrtebjg.tif/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/jj-n%C2%BA-2/446873610?uo=4",
-   "lang": "English",
-   "tracks": [
-    {
-     "name": "Things Will Never Be the Same Again",
-     "ms": 216333
-    },
-    {
-     "name": "From Africa to Málaga",
-     "ms": 172240
-    },
-    {
-     "name": "Ecstasy",
-     "ms": 215133
-    },
-    {
-     "name": "Are You Still in Valida?",
-     "ms": 156347
-    },
-    {
-     "name": "My Love",
-     "ms": 193947
-    },
-    {
-     "name": "Intermezzo",
-     "ms": 169627
-    },
-    {
-     "name": "My Hopes And Dreams",
-     "ms": 165147
-    },
-    {
-     "name": "Masterplan",
-     "ms": 170307
-    },
-    {
-     "name": "Me & Dean",
-     "ms": 161787
-    }
-   ]
-  },
-  {
-   "id": 1411625594,
-   "title": "Evolve",
-   "artist": "Imagine Dragons",
-   "year": "2017",
+   "id": 1643183188,
+   "title": "Abstract",
+   "artist": "ICM",
+   "year": "2022",
    "genre": "Alternative",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/7a/b8/117ab805-6811-8929-18b9-0fad7baf0c25/17UMGIM98210.rgb.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/evolve/1411625594?uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5c/54/ef/5c54ef0f-9809-e5b5-2c3a-5ff8b52f13ef/859764501762_cover.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/abstract/1643183188?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "Short and Sweet",
+     "ms": 104691
+    },
+    {
+     "name": "This Place (feat. Kaliyah Garania)",
+     "ms": 234613
+    },
+    {
+     "name": "Waiting Game",
+     "ms": 216966
+    },
+    {
+     "name": "Abstract",
+     "ms": 236952
+    },
+    {
+     "name": "Graduation",
+     "ms": 170105
+    },
+    {
+     "name": "Invincible",
+     "ms": 174545
+    },
+    {
+     "name": "New Frontier",
+     "ms": 134737
+    },
+    {
+     "name": "Senior Year",
+     "ms": 152727
+    },
+    {
+     "name": "Reflections",
+     "ms": 207231
+    }
+   ]
+  },
+  {
+   "id": 158205860,
+   "title": "30 Toddler Songs (for ages 2+)",
+   "artist": "The Countdown Kids",
+   "year": "2002",
+   "genre": "Children’s Music",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e8/13/fa/e813fa3e-0cec-6f1a-8629-ebb109175e38/mzi.eqpomhcd.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/30-toddler-songs-for-ages-2/158205860?uo=4",
+   "lang": "Slavic",
+   "tracks": [
+    {
+     "name": "Old MacDonald Had a Farm",
+     "ms": 126573
+    },
+    {
+     "name": "I’m H-A-P-P-Y",
+     "ms": 79080
+    },
+    {
+     "name": "This Little Pig",
+     "ms": 75747
+    },
+    {
+     "name": "Jack and Jill",
+     "ms": 61293
+    },
+    {
+     "name": "Here We Go 'Round The Mulberry Bush",
+     "ms": 78627
+    },
+    {
+     "name": "Frere Jacques",
+     "ms": 78533
+    },
+    {
+     "name": "Had a Little Rooster",
+     "ms": 168333
+    },
+    {
+     "name": "The Wheels on the Bus Go Round and Round",
+     "ms": 87160
+    },
+    {
+     "name": "B-I-N-G-O",
+     "ms": 96427
+    },
+    {
+     "name": "Fuzzy Wuzzy",
+     "ms": 99493
+    },
+    {
+     "name": "Baa-Baa Black Sheep",
+     "ms": 79880
+    },
+    {
+     "name": "Six Little Ducks",
+     "ms": 66107
+    },
+    {
+     "name": "Polly Put The Kettle On",
+     "ms": 68880
+    },
+    {
+     "name": "Pat-A-Cake Pat-A-Cake",
+     "ms": 88213
+    },
+    {
+     "name": "Polly Wolly Doodle",
+     "ms": 106680
+    },
+    {
+     "name": "Little Miss Muffet",
+     "ms": 70413
+    },
+    {
+     "name": "Little Bo Peep",
+     "ms": 93413
+    },
+    {
+     "name": "Looby Loo",
+     "ms": 97573
+    },
+    {
+     "name": "Pop Goes The Weasel",
+     "ms": 97347
+    },
+    {
+     "name": "The Itsy Bitsy Spider",
+     "ms": 64640
+    },
+    {
+     "name": "Michael Finnigan",
+     "ms": 58307
+    },
+    {
+     "name": "Row, Row, Row Your Boat",
+     "ms": 61813
+    },
+    {
+     "name": "Humpty Dumpty",
+     "ms": 62173
+    },
+    {
+     "name": "Hot Cross Buns",
+     "ms": 57733
+    },
+    {
+     "name": "Mary Had A Little Lamb",
+     "ms": 87747
+    },
+    {
+     "name": "London Bridge Is Falling Down",
+     "ms": 88467
+    },
+    {
+     "name": "Twinkle, Twinkle Little Star",
+     "ms": 96933
+    },
+    {
+     "name": "Skip To My Lou",
+     "ms": 100347
+    },
+    {
+     "name": "The Farmer In The Dell",
+     "ms": 89467
+    },
+    {
+     "name": "Apples and Bananas",
+     "ms": 91707
+    }
+   ]
+  },
+  {
+   "id": 1508013413,
+   "title": "Säg Kan De' Vara Kärlek",
+   "artist": "Micke Ahlgrens",
+   "year": "2014",
+   "genre": "Pop",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/31/98/d7/3198d7b0-4641-5ca1-644b-4abd0a01f9d1/7394367500628.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/s%C3%A4g-kan-de-vara-k%C3%A4rlek/1508013413?uo=4",
    "lang": "Nordic",
    "tracks": [
     {
-     "name": "Next to Me",
-     "ms": 230289
+     "name": "Bara En Enda Gång",
+     "ms": 186693
     },
     {
-     "name": "I Don't Know Why",
-     "ms": 190131
+     "name": "Du Är Mitt Segel",
+     "ms": 198800
     },
     {
-     "name": "Whatever It Takes",
-     "ms": 201241
-    },
-    {
-     "name": "Believer",
-     "ms": 204345
-    },
-    {
-     "name": "Walking the Wire",
-     "ms": 232909
-    },
-    {
-     "name": "Rise Up",
-     "ms": 231712
-    },
-    {
-     "name": "I'll Make It Up to You",
-     "ms": 262602
-    },
-    {
-     "name": "Yesterday",
-     "ms": 205114
-    },
-    {
-     "name": "Mouth of the River",
-     "ms": 221563
-    },
-    {
-     "name": "Thunder",
-     "ms": 187145
-    },
-    {
-     "name": "Start Over",
-     "ms": 186089
-    },
-    {
-     "name": "Dancing In the Dark",
-     "ms": 233923
-    }
-   ]
-  },
-  {
-   "id": 930561264,
-   "title": "Texas Flood",
-   "artist": "Stevie Ray Vaughan & Double Trouble",
-   "year": "1983",
-   "genre": "Rock",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/27/50/02/27500228-f8e4-8c5c-bb1c-8bfbec68a5fb/886443827141.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/texas-flood/930561264?uo=4",
-   "lang": "English",
-   "tracks": [
-    {
-     "name": "Love Struck Baby",
-     "ms": 143888
-    },
-    {
-     "name": "Pride and Joy",
-     "ms": 220601
-    },
-    {
-     "name": "Texas Flood",
-     "ms": 322087
-    },
-    {
-     "name": "Tell Me",
-     "ms": 169082
-    },
-    {
-     "name": "Testify",
-     "ms": 203023
-    },
-    {
-     "name": "Rude Mood",
-     "ms": 280575
-    },
-    {
-     "name": "Mary Had a Little Lamb",
-     "ms": 167564
-    },
-    {
-     "name": "Dirty Pool",
-     "ms": 303086
-    },
-    {
-     "name": "I'm Cryin'",
-     "ms": 227564
-    },
-    {
-     "name": "Lenny",
-     "ms": 297265
-    }
-   ]
-  },
-  {
-   "id": 1844964919,
-   "title": "A NEW DAWN",
-   "artist": "Nothando Hlophe",
-   "year": "2025",
-   "genre": "Christian",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/c8/36/22c8369c-c874-44d4-8693-d0bebe162d81/artwork.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/a-new-dawn/1844964919?uo=4",
-   "lang": "English",
-   "tracks": [
-    {
-     "name": "Igazi Lika Jesu",
-     "ms": 451136
-    },
-    {
-     "name": "Babheka Kuye",
-     "ms": 497805
-    },
-    {
-     "name": "Nkosi yezul’uNgcwele",
-     "ms": 426243
-    },
-    {
-     "name": "Izwi lakho (medley) (feat. MAM FAITH KHANYILE)",
-     "ms": 607793
-    },
-    {
-     "name": "Sikunika Ludvumo (feat. Sands)",
-     "ms": 473811
-    },
-    {
-     "name": "Awuwedwa (feat. Xolly Mncwango)",
-     "ms": 759264
-    },
-    {
-     "name": "Holy One (feat. Choir)",
-     "ms": 272769
-    },
-    {
-     "name": "Uyaphendula (feat. Linda Ndaba & Musa Skosana)",
-     "ms": 417895
-    },
-    {
-     "name": "Bayede Zulu (feat. Musa Skosana)",
-     "ms": 601405
-    },
-    {
-     "name": "Methodist Medley",
-     "ms": 535311
-    },
-    {
-     "name": "Angiyi Ndawo (feat. Rofhiwa Manyaga)",
-     "ms": 553160
-    },
-    {
-     "name": "Sinikiwe Igama",
-     "ms": 343570
-    },
-    {
-     "name": "Sithumela Wena",
-     "ms": 446200
-    }
-   ]
-  },
-  {
-   "id": 1669414164,
-   "title": "Beneath the Surface",
-   "artist": "Incognito",
-   "year": "1996",
-   "genre": "Jazz",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b2/5a/81/b25a813a-5401-ac18-d9d7-365795c17858/5400863130589_cover.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/beneath-the-surface/1669414164?uo=4",
-   "lang": "English",
-   "tracks": [
-    {
-     "name": "Solar Fire (Instrumental Version)",
-     "ms": 132373
-    },
-    {
-     "name": "Labour of Love (feat. Chris Ballin)",
-     "ms": 406827
-    },
-    {
-     "name": "Beneath the Surface",
-     "ms": 343133
-    },
-    {
-     "name": "A Shade of Blue",
-     "ms": 345307
-    },
-    {
-     "name": "Without You",
-     "ms": 440000
-    },
-    {
-     "name": "Misunderstood",
-     "ms": 303773
-    },
-    {
-     "name": "Hold On To Me",
-     "ms": 321960
-    },
-    {
-     "name": "Living Against the River",
-     "ms": 261240
-    },
-    {
-     "name": "She Wears Black",
-     "ms": 525600
-    },
-    {
-     "name": "Fountain of Life (feat. Imaani)",
-     "ms": 320427
-    },
-    {
-     "name": "Out of the Storm",
-     "ms": 229907
-    },
-    {
-     "name": "Dark Side of the Cog",
-     "ms": 376067
-    }
-   ]
-  },
-  {
-   "id": 941111839,
-   "title": "February: A Rest in Beats Tribute to the Sounds of Nujabes",
-   "artist": "Funky DL",
-   "year": "2014",
-   "genre": "Tribute",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/e9/d7/86/e9d786cc-5f21-bac0-5224-dc83f2cb8330/5054227048289_1.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/february-a-rest-in-beats-tribute-to-the-sounds-of-nujabes/941111839?uo=4",
-   "lang": "English",
-   "tracks": [
-    {
-     "name": "Sky Is Falling",
-     "ms": 307067
-    },
-    {
-     "name": "Slow Down",
-     "ms": 159031
-    },
-    {
-     "name": "Lady Brown",
-     "ms": 216405
-    },
-    {
-     "name": "Luv Sic, Pt. 2",
-     "ms": 249936
-    },
-    {
-     "name": "Don't Even Try It",
-     "ms": 244243
-    },
-    {
-     "name": "Luv Sic, Pt. 3",
-     "ms": 264501
-    },
-    {
-     "name": "Kumomi",
-     "ms": 227268
-    },
-    {
-     "name": "Yes",
-     "ms": 194148
-    },
-    {
-     "name": "Eclipse",
-     "ms": 208814
-    }
-   ]
-  },
-  {
-   "id": 1443801458,
-   "title": "American Hi-Fi",
-   "artist": "American Hi-Fi",
-   "year": "2001",
-   "genre": "Alternative",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/54/c6/aa/54c6aaec-2c0e-d650-9c7d-c276182dc775/00731454828727.rgb.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/american-hi-fi/1443801458?uo=4",
-   "lang": "English",
-   "tracks": [
-    {
-     "name": "Surround",
-     "ms": 191960
-    },
-    {
-     "name": "Flavor of the Weak",
-     "ms": 188840
-    },
-    {
-     "name": "A Bigger Mood",
-     "ms": 218067
-    },
-    {
-     "name": "Safer on the Outside",
-     "ms": 241800
-    },
-    {
-     "name": "I'm a Fool",
-     "ms": 240893
-    },
-    {
-     "name": "Hi-Fi Killer",
+     "name": "Säg Kan Det Vara Kärlek",
      "ms": 185640
     },
     {
-     "name": "Blue Day",
-     "ms": 213000
+     "name": "I'm Gonna Take You Home",
+     "ms": 227160
     },
     {
-     "name": "My Only Enemy",
-     "ms": 207493
+     "name": "Jag Vill Säga Ti Amo Till Dig",
+     "ms": 204533
     },
     {
-     "name": "Don't Wait for the Sun",
-     "ms": 230333
+     "name": "Om Du Bara Vill",
+     "ms": 173133
     },
     {
-     "name": "Another Perfect Day",
-     "ms": 218268
+     "name": "Laughter in the Rain",
+     "ms": 185000
     },
     {
-     "name": "Scar",
-     "ms": 243560
+     "name": "Ge Oss Tid",
+     "ms": 209400
     },
     {
-     "name": "What About Today",
-     "ms": 214973
+     "name": "Jag Vill Ge Dig Min Kärlek",
+     "ms": 191173
     },
     {
-     "name": "Wall of Sound",
-     "ms": 348467
+     "name": "Ett Stilla Regn",
+     "ms": 184027
+    },
+    {
+     "name": "Till Stockholms Skärgård",
+     "ms": 229733
+    },
+    {
+     "name": "Rock 'n' Roll (Får Mitt Hjärta Att Slå)",
+     "ms": 181667
+    },
+    {
+     "name": "Midnight Blue",
+     "ms": 212040
+    },
+    {
+     "name": "Gå Inte Din Väg",
+     "ms": 211827
+    },
+    {
+     "name": "Följ Mej Till Sommaren",
+     "ms": 175733
+    },
+    {
+     "name": "Tusen Rosor",
+     "ms": 180733
     }
    ]
   },
   {
-   "id": 1653488251,
-   "title": "Synthwave",
-   "artist": "Roave",
+   "id": 1655948356,
+   "title": "The White Lotus: Season 2 (Soundtrack from the HBO® Original Series)",
+   "artist": "Cristobal Tapia De Veer & Kim Neundorf",
    "year": "2022",
-   "genre": "Electronic",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/35/d4/97/35d49785-e235-fc9b-5aa6-a794864232ad/198004896894.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/synthwave/1653488251?uo=4",
+   "genre": "Soundtrack",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b4/18/8f/b4188f47-69f4-8f43-b92c-b2e6f1cbdc04/794043212215.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/the-white-lotus-season-2-soundtrack-from-the-hbo/1655948356?uo=4",
    "lang": "English",
    "tracks": [
     {
-     "name": "Dark Eight",
-     "ms": 265806
+     "name": "Renaissance (Main Title Theme) [from \"The White Lotus:Season 2\"]",
+     "ms": 98440
     },
     {
-     "name": "Double",
-     "ms": 236193
+     "name": "Buon Giorno",
+     "ms": 83733
     },
     {
-     "name": "Rain",
-     "ms": 203301
+     "name": "Lacero Puttanesca 1",
+     "ms": 151053
     },
     {
-     "name": "Synthia",
-     "ms": 278406
+     "name": "Let's Fun!",
+     "ms": 161147
     },
     {
-     "name": "Tunnel",
-     "ms": 240006
+     "name": "Rinascimento Intro",
+     "ms": 79147
     },
     {
-     "name": "Half a Dozen",
-     "ms": 293059
+     "name": "Sisters",
+     "ms": 42600
     },
     {
-     "name": "Warmplay",
-     "ms": 201606
+     "name": "Arcana",
+     "ms": 97467
     },
     {
-     "name": "Timecop1983",
-     "ms": 275369
+     "name": "Lacero",
+     "ms": 116493
+    },
+    {
+     "name": "La Bella Vita",
+     "ms": 83493
+    },
+    {
+     "name": "Lotus Chant",
+     "ms": 83480
+    },
+    {
+     "name": "Lacero Puttanesca 2",
+     "ms": 137840
+    },
+    {
+     "name": "Lacero Espressivo",
+     "ms": 152867
+    },
+    {
+     "name": "Hungover",
+     "ms": 90507
+    },
+    {
+     "name": "I Feel Like Shit",
+     "ms": 33960
+    },
+    {
+     "name": "Sicily Waltz",
+     "ms": 74133
+    },
+    {
+     "name": "Piano Forte",
+     "ms": 48147
+    },
+    {
+     "name": "Lacero Puttanesca 3",
+     "ms": 42653
+    },
+    {
+     "name": "Pianissimo",
+     "ms": 57947
+    },
+    {
+     "name": "Testa di Moro",
+     "ms": 40320
+    },
+    {
+     "name": "Let's Fun More!",
+     "ms": 135280
+    },
+    {
+     "name": "Lotus Aria",
+     "ms": 109640
+    },
+    {
+     "name": "Gay",
+     "ms": 133280
+    },
+    {
+     "name": "Lacero Puttanesca 4",
+     "ms": 74053
+    },
+    {
+     "name": "Lucia & Valentina",
+     "ms": 74773
+    },
+    {
+     "name": "Piano Oscuro",
+     "ms": 110200
+    },
+    {
+     "name": "Rinascimento",
+     "ms": 146880
+    },
+    {
+     "name": "Clues",
+     "ms": 65493
+    },
+    {
+     "name": "Pianississimo",
+     "ms": 60533
+    },
+    {
+     "name": "Sicily Ocean",
+     "ms": 53493
+    },
+    {
+     "name": "Come",
+     "ms": 54133
+    },
+    {
+     "name": "God of War",
+     "ms": 96533
+    },
+    {
+     "name": "What's Gonna Happen to Us?",
+     "ms": 125787
+    },
+    {
+     "name": "Renaissance (Main Title Theme) [Extended Version] [from “The White Lotus:Season 2”]",
+     "ms": 263347
     }
    ]
   },
   {
-   "id": 761572276,
-   "title": "Fado - Special Edition World Heritage Vol. 1",
-   "artist": "Various Artists",
-   "year": "1970",
-   "genre": "Fado",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/89/38/4f/89384f9c-2435-eb0c-4d1d-0ab575107eff/888003663596.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/fado-special-edition-world-heritage-vol-1/761572276?uo=4",
-   "lang": "Portuguese",
+   "id": 1537505861,
+   "title": "Lofi Chill - On the Moon",
+   "artist": "Hip-Hop Lofi Chill, Chill Hip-Hop Beats & Lo-Fi Beats",
+   "year": "2020",
+   "genre": "Hip-Hop/Rap",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f4/2b/1a/f42b1a18-82fa-29be-372a-e9ac8ee0f738/024543105558_cover.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/lofi-chill-on-the-moon/1537505861?uo=4",
+   "lang": "English",
    "tracks": [
     {
-     "name": "Uma Casa Portuguesa",
-     "ms": 158236
+     "name": "Chill Beat - I Don't Know About You",
+     "ms": 130923
     },
     {
-     "name": "Rainha Santa",
-     "ms": 226949
+     "name": "Chill Beat - Lies and Truths",
+     "ms": 160009
     },
     {
-     "name": "Senhor Vinho",
-     "ms": 121378
+     "name": "Chill Lofi Beat - My Body is Yours",
+     "ms": 162262
     },
     {
-     "name": "Noite",
-     "ms": 193968
+     "name": "Chillhop Beat - Explain to me why you left",
+     "ms": 125120
     },
     {
-     "name": "Moreninha da Travessa",
-     "ms": 114348
+     "name": "Chillhop Beat - I Feel You With Me",
+     "ms": 149627
     },
     {
-     "name": "Quadras Soltas",
-     "ms": 129644
+     "name": "Chillhop Beat - My Heart Hurts",
+     "ms": 151587
     },
     {
-     "name": "Candeia",
-     "ms": 313598
+     "name": "ChillHop Beat - Your Eyes Lie",
+     "ms": 160009
     },
     {
-     "name": "Meu Corpo",
-     "ms": 281498
+     "name": "Chill-Hop Emotion",
+     "ms": 133347
     },
     {
-     "name": "Maria Madalena",
-     "ms": 135374
+     "name": "Lofi Beat - It's Not You, It's Me",
+     "ms": 153608
     },
     {
-     "name": "Cantarei Até Que a Voz Me Doa",
-     "ms": 213555
+     "name": "Lofi Beat - My Dark Past",
+     "ms": 135544
     },
     {
-     "name": "Água e Mel",
-     "ms": 239088
+     "name": "Lofi Beat - My Soul Cry",
+     "ms": 159565
     },
     {
-     "name": "Tudo Isto É Fado",
-     "ms": 211710
+     "name": "Lofi Beat - Sublime",
+     "ms": 162271
     },
     {
-     "name": "O Rio Que Nos Viu Nascer",
-     "ms": 175416
+     "name": "Lofi Beat - The Door of My Soul",
+     "ms": 139314
     },
     {
-     "name": "Triste Fado",
-     "ms": 208662
+     "name": "Lofi Beats - Cold Feelings",
+     "ms": 164401
     },
     {
-     "name": "Fado Alcochete",
-     "ms": 140815
-    },
-    {
-     "name": "Antigamente",
-     "ms": 262890
-    },
-    {
-     "name": "Ausente",
-     "ms": 259165
-    },
-    {
-     "name": "A Lenda das Rosas",
-     "ms": 223155
-    },
-    {
-     "name": "Viagem P'lo Fado",
-     "ms": 235700
-    },
-    {
-     "name": "Moda das Tranças Pretas",
-     "ms": 132719
-    },
-    {
-     "name": "Fados Antigos",
-     "ms": 248000
-    },
-    {
-     "name": "De New York a Lisboa",
-     "ms": 108820
-    },
-    {
-     "name": "Uma Noite Em Coimbra",
-     "ms": 183432
-    },
-    {
-     "name": "Rapsódia Portuguesa",
-     "ms": 200587
-    },
-    {
-     "name": "Guitarra Vaidosa",
-     "ms": 146469
-    },
-    {
-     "name": "Balada do Adeus",
-     "ms": 147695
-    },
-    {
-     "name": "Sonhando Com o Fado",
-     "ms": 115000
-    },
-    {
-     "name": "Meditando",
-     "ms": 114349
-    },
-    {
-     "name": "Variações Em Mi Menor",
-     "ms": 271529
-    },
-    {
-     "name": "As Minhas Variações Em Lá",
-     "ms": 222561
-    },
-    {
-     "name": "Bom Dia Ribatejano",
-     "ms": 163199
-    },
-    {
-     "name": "A Balada da Saudade",
-     "ms": 196051
-    },
-    {
-     "name": "A Portuguesa",
-     "ms": 87150
-    },
-    {
-     "name": "Luzes da Noite",
-     "ms": 176288
-    },
-    {
-     "name": "Encontros",
-     "ms": 183130
-    },
-    {
-     "name": "Águas Calmas do Tejo",
-     "ms": 196973
-    },
-    {
-     "name": "Atlânticidades",
-     "ms": 232664
-    },
-    {
-     "name": "Terra de Pó",
-     "ms": 177133
-    },
-    {
-     "name": "Homenagem a Paredes",
-     "ms": 452326
+     "name": "Lofi Chill - On the Moon",
+     "ms": 166675
     }
    ]
   },
   {
-   "id": 1757588877,
-   "title": "To Laiko Tragoudi - Ilias Kalaitzis (Mytilinios)",
-   "artist": "Ilias Kalaitzis",
-   "year": "2024",
-   "genre": "Traditional Folk",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/41/b0/6f41b0e2-4cf7-f294-fa24-98b4cf658fb5/cover.jpg/1200x1200bb.jpg",
-   "url": "https://music.apple.com/za/album/to-laiko-tragoudi-ilias-kalaitzis-mytilinios/1757588877?uo=4",
+   "id": 1565314651,
+   "title": "To Laiko Tragoudi: Marika Ninou",
+   "artist": "Marika Ninou",
+   "year": "2021",
+   "genre": "Worldwide",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8d/77/76/8d7776ed-32a6-ca42-a445-45f2618917e4/cover.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/to-laiko-tragoudi-marika-ninou/1565314651?uo=4",
    "lang": "Greek & Balkan",
    "tracks": [
     {
-     "name": "Afifi",
-     "ms": 197382
+     "name": "Ores Se Krifokitazo",
+     "ms": 198920
     },
     {
-     "name": "Amalitsa",
-     "ms": 195719
+     "name": "Nihtes Xenihto Horis Elpida",
+     "ms": 187849
     },
     {
-     "name": "Halkida Mou Pentamorfi",
-     "ms": 218448
+     "name": "To 'Fages To Pedi",
+     "ms": 188767
     },
     {
-     "name": "Pes Mou Thee ti Sou'ftaixa",
-     "ms": 206969
+     "name": "Sta Bouzoukia Na Me Pas",
+     "ms": 184750
     },
     {
-     "name": "Rizina",
-     "ms": 195391
+     "name": "I Gineka Pou Psifizi",
+     "ms": 182973
     },
     {
-     "name": "Mousoulmana",
-     "ms": 175807
+     "name": "Paraxeni Kopella",
+     "ms": 190376
     },
     {
-     "name": "Olo Nai kai Nai to Pas",
-     "ms": 187205
+     "name": "Souroupo Me Sinnefia",
+     "ms": 191983
     },
     {
-     "name": "Pote Tha'rthei Kyriaki",
-     "ms": 182910
+     "name": "Ti Sou Fteo",
+     "ms": 188372
     },
     {
-     "name": "Manavaki Mou Axizeis",
-     "ms": 196213
+     "name": "Ehasa Ta Matia Ta Orea",
+     "ms": 188935
     },
     {
-     "name": "Dikase Me Koinonia",
-     "ms": 197064
+     "name": "I Tabakera",
+     "ms": 207319
     },
     {
-     "name": "Na Mi Se Doun ta Matia Mou",
-     "ms": 185933
+     "name": "To Deka To Kalo",
+     "ms": 185318
+    },
+    {
+     "name": "Palamakia",
+     "ms": 196267
+    },
+    {
+     "name": "Den Mou Kovotane To Heri",
+     "ms": 201305
+    },
+    {
+     "name": "O Minas Ehi Ennia",
+     "ms": 207494
+    },
+    {
+     "name": "To Vouno",
+     "ms": 196708
+    },
+    {
+     "name": "Logia Antallaxame Varia",
+     "ms": 188116
+    },
+    {
+     "name": "Agapi Pou 'Gines Dikopo Maheri",
+     "ms": 208701
+    },
+    {
+     "name": "To Monopati",
+     "ms": 258984
+    }
+   ]
+  },
+  {
+   "id": 1442826890,
+   "title": "Robben Ford & the Blue Line",
+   "artist": "Robben Ford & The Blue Line",
+   "year": "1992",
+   "genre": "Blues",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5b/13/a0/5b13a026-313f-2625-06e7-4e59c40ee7d1/00011105110228.rgb.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/robben-ford-the-blue-line/1442826890?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "Brother (For Jimmie & Stevie)",
+     "ms": 281227
+    },
+    {
+     "name": "You Cut Me to the Bone",
+     "ms": 287000
+    },
+    {
+     "name": "I'm a Real Man",
+     "ms": 328973
+    },
+    {
+     "name": "My Love Will Never Die",
+     "ms": 325240
+    },
+    {
+     "name": "Step on It",
+     "ms": 355573
+    },
+    {
+     "name": "Prison of Love",
+     "ms": 263800
+    },
+    {
+     "name": "Tell Me I'm Your Man",
+     "ms": 372067
+    },
+    {
+     "name": "Start It Up",
+     "ms": 225333
+    },
+    {
+     "name": "Life Song",
+     "ms": 452667
+    }
+   ]
+  },
+  {
+   "id": 1867503092,
+   "title": "Cassette",
+   "artist": "Groovey",
+   "year": "2026",
+   "genre": "Amapiano",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/8f/77/9e8f775f-fb43-d8ad-7b01-d5294492ace5/5063904229811_cover.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/cassette/1867503092?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "Still I Rise (feat. CleoXBompart)",
+     "ms": 287988
+    },
+    {
+     "name": "Thando Lwam' (feat. Massive G Musiq, songbird & Prince Diamond)",
+     "ms": 295988
+    },
+    {
+     "name": "Angibuyi Ekhaya (feat. Mazwamahle)",
+     "ms": 289181
+    },
+    {
+     "name": "Rooted (feat. Ndumiso Ngwenya)",
+     "ms": 423000
+    },
+    {
+     "name": "Fela (feat. songbird, Ndumiso Ngwenya & Prince Diamond)",
+     "ms": 378053
+    },
+    {
+     "name": "Ungowami (feat. Vusi)",
+     "ms": 343181
+    },
+    {
+     "name": "Lobola (feat. CleoXBompart)",
+     "ms": 178000
+    },
+    {
+     "name": "I Love You (feat. Mazwamahle)",
+     "ms": 322368
+    },
+    {
+     "name": "Kusela (feat. NathiJr_ZA & Mxbena)",
+     "ms": 281538
+    },
+    {
+     "name": "Track 02 - Let the Kids Play",
+     "ms": 468000
+    },
+    {
+     "name": "Kethiwe (Bonus Track) [feat. Massive G Musiq]",
+     "ms": 420000
+    }
+   ]
+  },
+  {
+   "id": 1780992677,
+   "title": "English Delight",
+   "artist": "Adrien La Marca & Thomas Hoppe",
+   "year": "2016",
+   "genre": "Classical",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/eb/39/81eb3950-7215-9559-008d-18f31c0c00fa/3770001902869.png/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/english-delight/1780992677?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "Sonata for Viola and Piano: I. Impetuoso",
+     "ms": 485320
+    },
+    {
+     "name": "Sonata for Viola and Piano: II. Vivace",
+     "ms": 246867
+    },
+    {
+     "name": "Sonata for Viola and Piano: III. Adagio - Allegro",
+     "ms": 663987
+    },
+    {
+     "name": "The Second Book of Songes: No. 2, Flow My Tears (Arr. for Viola and Piano by Adrian La Marca and Thomas Hoppe)",
+     "ms": 168267
+    },
+    {
+     "name": "The First Book of Songes: No. 4, If My Complaints Could Passions Move (Arr. for Viola and Piano by Adrian La Marca and Thomas Hoppe)",
+     "ms": 120920
+    },
+    {
+     "name": "Lachrymae, Op. 48",
+     "ms": 869147
+    },
+    {
+     "name": "2 Pieces for Viola: No. 1, Pensiero, H. 53",
+     "ms": 230280
+    },
+    {
+     "name": "2 Pieces for Viola: No. 2, Allegro appassionato, H. 82",
+     "ms": 161467
+    },
+    {
+     "name": "Chant for Solo Viola",
+     "ms": 215613
+    },
+    {
+     "name": "6 Studies in English Folksong: No. 1, Adagio \"Lovely on the Water\"",
+     "ms": 90800
+    },
+    {
+     "name": "6 Studies in English Folksong: No. 2, Andante sostenuto \"Spurn Point\"",
+     "ms": 73520
+    },
+    {
+     "name": "6 Studies in English Folksong: No. 3, Larghetto \"Van Dieman's Land\"",
+     "ms": 71907
+    },
+    {
+     "name": "6 Studies in English Folksong: No. 4, Lento \"She Borrowed Some of Her Mother's Gold\"",
+     "ms": 94120
+    },
+    {
+     "name": "6 Studies in English Folksong: No. 5, Andante tranquillo \"The Lady and the Dragon\"",
+     "ms": 65293
+    },
+    {
+     "name": "6 Studies in English Folksong: No. 6, Allegro vivace \"As I Walked over London Bridge\"",
+     "ms": 50360
+    },
+    {
+     "name": "Oedipus, Z. 583: No. 2, Music for a While (Arr. for Viola and Piano by Michael Tippett)",
+     "ms": 186853
+    },
+    {
+     "name": "Salut d'amour, Op. 12",
+     "ms": 161589
+    }
+   ]
+  },
+  {
+   "id": 1836226635,
+   "title": "The Infinity Dub Sessions",
+   "artist": "Deadbeat & Paul St. Hilaire",
+   "year": "2014",
+   "genre": "Electronic",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/53/49/7f53494a-57c5-6bf0-9b02-b61ba1064b06/0880319619625_3000.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/the-infinity-dub-sessions/1836226635?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "Hold on Strong",
+     "ms": 390612
+    },
+    {
+     "name": "Dopa",
+     "ms": 335153
+    },
+    {
+     "name": "What the Heck Them Expect",
+     "ms": 368036
+    },
+    {
+     "name": "Working Everyday",
+     "ms": 379963
+    },
+    {
+     "name": "Rock of Creation",
+     "ms": 364774
+    },
+    {
+     "name": "Little Darling",
+     "ms": 396097
+    },
+    {
+     "name": "Under Cover",
+     "ms": 374071
+    },
+    {
+     "name": "Peace and Love",
+     "ms": 374877
+    }
+   ]
+  },
+  {
+   "id": 201571360,
+   "title": "El Amor Después del Amor",
+   "artist": "Fito Páez",
+   "year": "1992",
+   "genre": "Alternative and Latin Rock",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ca/06/19/ca061956-688a-56fc-845e-9df14c6fcf14/mzi.gpiharyr.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/el-amor-despu%C3%A9s-del-amor/201571360?uo=4",
+   "lang": "Spanish",
+   "tracks": [
+    {
+     "name": "El Amor Después del Amor",
+     "ms": 311893
+    },
+    {
+     "name": "Dos Días en la Vida",
+     "ms": 212920
+    },
+    {
+     "name": "La Verónica",
+     "ms": 355467
+    },
+    {
+     "name": "Tráfico Por Katmandú",
+     "ms": 257907
+    },
+    {
+     "name": "Pétalo de Sal",
+     "ms": 163280
+    },
+    {
+     "name": "Sacha, Sissi y el Círculo de Baba",
+     "ms": 273093
+    },
+    {
+     "name": "Un Vestido y un Amor",
+     "ms": 199000
+    },
+    {
+     "name": "Tumbas de la Gloria",
+     "ms": 273307
+    },
+    {
+     "name": "La Rueda Mágica",
+     "ms": 234133
+    },
+    {
+     "name": "Creo",
+     "ms": 284573
+    },
+    {
+     "name": "Detrás del Muro de los Lamentos",
+     "ms": 270333
+    },
+    {
+     "name": "La Balada de Donna Helena",
+     "ms": 365640
+    },
+    {
+     "name": "Brillante Sobre el Mic",
+     "ms": 248560
+    },
+    {
+     "name": "A Rodar Mi Vida",
+     "ms": 281520
+    }
+   ]
+  },
+  {
+   "id": 323415656,
+   "title": "They Came from the Shadows",
+   "artist": "Teenage Bottlerocket",
+   "year": "2009",
+   "genre": "Alternative",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/4b/e0/a04be0a4-0113-25d3-f55f-067d0062049d/mzi.uagbwusb.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/they-came-from-the-shadows/323415656?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "Skate or Die",
+     "ms": 110755
+    },
+    {
+     "name": "Don't Want to Go",
+     "ms": 111263
+    },
+    {
+     "name": "Bigger Than Kiss",
+     "ms": 122947
+    },
+    {
+     "name": "Do What?",
+     "ms": 147454
+    },
+    {
+     "name": "Not Ok",
+     "ms": 197525
+    },
+    {
+     "name": "Forbidden Planet",
+     "ms": 140902
+    },
+    {
+     "name": "Call In Sick",
+     "ms": 133104
+    },
+    {
+     "name": "Fatso Goes Nutzoid",
+     "ms": 99754
+    },
+    {
+     "name": "Without You",
+     "ms": 130973
+    },
+    {
+     "name": "Tonguebiter",
+     "ms": 125238
+    },
+    {
+     "name": "Be With You",
+     "ms": 103371
+    },
+    {
+     "name": "The Jerk",
+     "ms": 130959
+    },
+    {
+     "name": "They Came from the Shadows",
+     "ms": 137257
+    },
+    {
+     "name": "Todayo",
+     "ms": 209597
+    }
+   ]
+  },
+  {
+   "id": 1167626381,
+   "title": "Dream a Little",
+   "artist": "The Little Series",
+   "year": "2007",
+   "genre": "Lullabies",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/24/8a/e8/248ae813-6b6e-5285-2a2e-2f7bdb0b1ad5/080688729769.png/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/dream-a-little/1167626381?uo=4",
+   "lang": "Slavic",
+   "tracks": [
+    {
+     "name": "Go To Sleep",
+     "ms": 138760
+    },
+    {
+     "name": "Rock-a-Bye Baby",
+     "ms": 115933
+    },
+    {
+     "name": "Twinkle Twinkle Little Star",
+     "ms": 136120
+    },
+    {
+     "name": "Hush-a-Bye",
+     "ms": 123547
+    },
+    {
+     "name": "Little Boy Blue",
+     "ms": 127413
+    },
+    {
+     "name": "Amazing Grace",
+     "ms": 152547
+    },
+    {
+     "name": "All the Pretty Little Horses",
+     "ms": 140067
+    },
+    {
+     "name": "Frere Jacques",
+     "ms": 127600
+    },
+    {
+     "name": "Brahm's Lullaby",
+     "ms": 140813
+    },
+    {
+     "name": "Golden Slumbers",
+     "ms": 134760
+    },
+    {
+     "name": "Too-Ra-Loo-Ra-Loo-Ra",
+     "ms": 135893
+    },
+    {
+     "name": "All Through the Night",
+     "ms": 190520
+    },
+    {
+     "name": "Mozart's Lullaby",
+     "ms": 137720
+    },
+    {
+     "name": "Swedish Cradle Song",
+     "ms": 131320
+    },
+    {
+     "name": "Day Is Done",
+     "ms": 83680
+    },
+    {
+     "name": "Go To Sleep (Instrumental Version)",
+     "ms": 138760
+    },
+    {
+     "name": "Rock-A-Bye Baby (Instrumental Version)",
+     "ms": 115920
+    },
+    {
+     "name": "Twinkle Twinkle Little Star (Instrumental Version)",
+     "ms": 135280
+    },
+    {
+     "name": "Hush-a-Bye (Instrumental Version)",
+     "ms": 123547
+    },
+    {
+     "name": "Little Boy Blue (Instrumental Version)",
+     "ms": 127413
+    },
+    {
+     "name": "Amazing Grace (Instrumental Version)",
+     "ms": 152533
+    },
+    {
+     "name": "All the Pretty Little Horses (Instrumental Version)",
+     "ms": 140067
+    },
+    {
+     "name": "Frere Jacques (Instrumental Version)",
+     "ms": 127587
+    },
+    {
+     "name": "Brahm's Lullaby (Instrumental Version)",
+     "ms": 140813
+    },
+    {
+     "name": "Golden Slumbers (Instrumental Version)",
+     "ms": 134760
+    },
+    {
+     "name": "Too-Ra-Loo-Ra-Loo-Ra (Instrumental Version)",
+     "ms": 135880
+    },
+    {
+     "name": "All Through the Night (Instrumental Version)",
+     "ms": 190520
+    },
+    {
+     "name": "Mozart's Lullaby (Instrumental Version)",
+     "ms": 137707
+    },
+    {
+     "name": "Swedish Cradle Song (Instrumental Version)",
+     "ms": 131320
+    },
+    {
+     "name": "Day Is Done (Instrumental Version)",
+     "ms": 82840
+    }
+   ]
+  },
+  {
+   "id": 724453856,
+   "title": "Volume IV - The Classic Singles 88-93 : Soul II Soul",
+   "artist": "Soul II Soul",
+   "year": "1993",
+   "genre": "Pop",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/f6/b0/53/f6b0533e-1911-5888-5732-ca0d16154af2/dj.lslwdrwq.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/volume-iv-the-classic-singles-88-93-soul-ii-soul/724453856?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "Back to Life (However Do You Want Me)",
+     "ms": 230560
+    },
+    {
+     "name": "Keep On Movin'",
+     "ms": 219467
+    },
+    {
+     "name": "Get a Life",
+     "ms": 222840
+    },
+    {
+     "name": "A Dream's a Dream",
+     "ms": 252093
+    },
+    {
+     "name": "Missing You",
+     "ms": 293107
+    },
+    {
+     "name": "Just Right",
+     "ms": 233893
+    },
+    {
+     "name": "Move Me No Mountain",
+     "ms": 204307
+    },
+    {
+     "name": "People",
+     "ms": 232627
+    },
+    {
+     "name": "Fairplay",
+     "ms": 238200
+    },
+    {
+     "name": "Jazzie's Groove (New Version)",
+     "ms": 303867
+    },
+    {
+     "name": "Wish (Juni Mix)",
+     "ms": 266040
+    },
+    {
+     "name": "Joy",
+     "ms": 252667
+    },
+    {
+     "name": "Keep On Movin' (Mafia and Fluxy Mix)",
+     "ms": 303000
+    },
+    {
+     "name": "Fairplay (Ethnic Boys Mix)",
+     "ms": 334800
+    },
+    {
+     "name": "Back to Life (Bonus Beats)",
+     "ms": 206160
+    }
+   ]
+  },
+  {
+   "id": 1183830433,
+   "title": "Blues",
+   "artist": "Piedmont Four",
+   "year": "2017",
+   "genre": "Blues",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/67/c2/a0/67c2a007-759a-d5dc-cf36-ed231fd18436/191061128007.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/blues/1183830433?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "Shake Your Boogie",
+     "ms": 167733
+    },
+    {
+     "name": "Little Bit",
+     "ms": 182133
+    },
+    {
+     "name": "Boppin' the Blues",
+     "ms": 152200
+    },
+    {
+     "name": "I Had Fun",
+     "ms": 197240
+    },
+    {
+     "name": "Whiskey Drinkin' Woman",
+     "ms": 312960
+    },
+    {
+     "name": "Keep Our Business to Yourself",
+     "ms": 186373
+    },
+    {
+     "name": "Boogie Thing",
+     "ms": 251387
+    },
+    {
+     "name": "Scratch My Back",
+     "ms": 155400
+    },
+    {
+     "name": "Chicken Shack",
+     "ms": 190080
+    },
+    {
+     "name": "Matchbox",
+     "ms": 123133
+    },
+    {
+     "name": "Time for Love",
+     "ms": 384080
+    }
+   ]
+  },
+  {
+   "id": 634138999,
+   "title": "King of the Delta Blues",
+   "artist": "Robert Johnson",
+   "year": "2013",
+   "genre": "Blues",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7f/71/a3/7f71a373-eda9-a39e-cdfd-4d3a979963f4/886443959255.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/king-of-the-delta-blues/634138999?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "Cross Road Blues",
+     "ms": 157800
+    },
+    {
+     "name": "Traveling Riverside Blues",
+     "ms": 163973
+    },
+    {
+     "name": "Walkin' Blues",
+     "ms": 147827
+    },
+    {
+     "name": "I Believe I'll Dust My Broom",
+     "ms": 177200
+    },
+    {
+     "name": "Hellhound On My Trail",
+     "ms": 154467
+    },
+    {
+     "name": "Kind Hearted Woman Blues",
+     "ms": 169240
+    },
+    {
+     "name": "Ramblin' On My Mind",
+     "ms": 172373
+    },
+    {
+     "name": "Stop Breakin' Down Blues",
+     "ms": 135467
+    },
+    {
+     "name": "Come On In My Kitchen",
+     "ms": 169160
+    },
+    {
+     "name": "32-20 Blues",
+     "ms": 167533
+    },
+    {
+     "name": "From Four Until Late",
+     "ms": 142507
+    },
+    {
+     "name": "I'm a Steady Rollin' Man",
+     "ms": 154733
+    },
+    {
+     "name": "Love In Vain",
+     "ms": 143200
+    },
+    {
+     "name": "Terraplane Blues",
+     "ms": 178640
+    },
+    {
+     "name": "When You Got a Good Friend",
+     "ms": 156133
+    },
+    {
+     "name": "Sweet Home Chicago",
+     "ms": 176627
+    }
+   ]
+  },
+  {
+   "id": 1452392619,
+   "title": "Juan Diego Flórez - The Ultimate Collection",
+   "artist": "Juan Diego Flórez",
+   "year": "2016",
+   "genre": "Classical",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a2/5c/a8/a25ca809-46ba-928e-404e-49e91c194769/00028948308163.rgb.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/juan-diego-fl%C3%B3rez-the-ultimate-collection/1452392619?uo=4",
+   "lang": "German",
+   "tracks": [
+    {
+     "name": "La fille du régiment: Ah! Mes amis, quel jour de fête!",
+     "ms": 423587
+    },
+    {
+     "name": "La Cenerentola: Sì di ritrovarla io giuro",
+     "ms": 361293
+    },
+    {
+     "name": "L'elisir d'amore: Una furtiva lagrima",
+     "ms": 282827
+    },
+    {
+     "name": "La belle Hélène: Au Mont Ida, trois déesses",
+     "ms": 236800
+    },
+    {
+     "name": "Rigoletto: La donna è mobile",
+     "ms": 144613
+    },
+    {
+     "name": "I puritani: A te, o cara",
+     "ms": 414347
+    },
+    {
+     "name": "Gianni Schicchi: \"vete torto!.Firenze è come un albero fiorito",
+     "ms": 198320
+    },
+    {
+     "name": "Werther: Toute mon âme est là! Pourquoi me réveiller, ô souffle de printemps?",
+     "ms": 188213
+    },
+    {
+     "name": "Le Roi d'Ys: Puisqu'on ne peut flêchir ces jalouses gardiennes - vainement ma bien aimée",
+     "ms": 209813
+    },
+    {
+     "name": "Orfeo ed Euridice, Wq. 30: J'ai perdu mon Euridice",
+     "ms": 274747
+    },
+    {
+     "name": "Ave Maria, CG 89a",
+     "ms": 179053
+    },
+    {
+     "name": "Panis Angelicus, FWV 61/v",
+     "ms": 212373
+    },
+    {
+     "name": "Cantique de Noël",
+     "ms": 277533
+    },
+    {
+     "name": "Arrivederci Roma",
+     "ms": 231213
+    },
+    {
+     "name": "Amapola",
+     "ms": 267547
+    }
+   ]
+  },
+  {
+   "id": 1589229082,
+   "title": "Queens of the Stone Age",
+   "artist": "Queens of the Stone Age",
+   "year": "1998",
+   "genre": "Rock",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/85/72/ed/8572ed39-4646-98de-4657-a49526a07590/191401176859.png/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/queens-of-the-stone-age/1589229082?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "Regular John",
+     "ms": 277808
+    },
+    {
+     "name": "Avon",
+     "ms": 205320
+    },
+    {
+     "name": "If Only",
+     "ms": 202680
+    },
+    {
+     "name": "Walkin on the Sidewalks",
+     "ms": 301885
+    },
+    {
+     "name": "You Would Know",
+     "ms": 258488
+    },
+    {
+     "name": "The Bronze (Bonus Track)",
+     "ms": 225227
+    },
+    {
+     "name": "How to Handle a Rope (A Lesson in the Lariat)",
+     "ms": 211387
+    },
+    {
+     "name": "Mexicola",
+     "ms": 295632
+    },
+    {
+     "name": "Hispanic Impressions",
+     "ms": 166621
+    },
+    {
+     "name": "You Can't Quit Me Baby",
+     "ms": 396747
+    },
+    {
+     "name": "These Aren't the Droids You're Looking For",
+     "ms": 187093
+    },
+    {
+     "name": "Give the Mule What He Wants",
+     "ms": 189387
+    },
+    {
+     "name": "Spiders and Vinegaroons",
+     "ms": 386733
+    },
+    {
+     "name": "I Was a Teenage Hand Model",
+     "ms": 302293
+    }
+   ]
+  },
+  {
+   "id": 78931047,
+   "title": "Éthiopiques, Vol. 6: Mahmoud Ahmed (1973)",
+   "artist": "Mahmoud Ahmed",
+   "year": "1999",
+   "genre": "Worldwide",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/e9/8b/13/mzi.flpjqxvm.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/%C3%A9thiopiques-vol-6-mahmoud-ahmed-1973/78931047?uo=4",
+   "lang": "East & Central African",
+   "tracks": [
+    {
+     "name": "Almaz Men Eda New",
+     "ms": 245587
+    },
+    {
+     "name": "Asha Gedawo",
+     "ms": 325227
+    },
+    {
+     "name": "Tchebo Aymolam",
+     "ms": 183467
+    },
+    {
+     "name": "Feqer Endegena",
+     "ms": 376973
+    },
+    {
+     "name": "Ambassel",
+     "ms": 471280
+    },
+    {
+     "name": "Zemedie",
+     "ms": 223120
+    },
+    {
+     "name": "Kulun Mankwalesh",
+     "ms": 361733
+    },
+    {
+     "name": "Mela Mela",
+     "ms": 330133
+    },
+    {
+     "name": "Antchiye",
+     "ms": 354467
+    },
+    {
+     "name": "Nafqot New Yegodagn",
+     "ms": 201160
+    },
+    {
+     "name": "Yasdestal",
+     "ms": 187453
+    }
+   ]
+  },
+  {
+   "id": 1852868610,
+   "title": "Chamber Pop",
+   "artist": "Steinmays",
+   "year": "2025",
+   "genre": "Singer/Songwriter",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/9b/48/5d9b4861-d967-800b-bdc8-5ee5b8d48769/4064946653764_3000.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/chamber-pop/1852868610?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "Dreaming",
+     "ms": 438013
+    },
+    {
+     "name": "Loss & Gain",
+     "ms": 331933
+    },
+    {
+     "name": "Who Am I?",
+     "ms": 250120
+    },
+    {
+     "name": "Tripping",
+     "ms": 282507
+    },
+    {
+     "name": "My Hair",
+     "ms": 190240
+    },
+    {
+     "name": "Dark & Light",
+     "ms": 377880
+    },
+    {
+     "name": "Tim",
+     "ms": 317587
+    },
+    {
+     "name": "Hey House",
+     "ms": 260533
+    },
+    {
+     "name": "Anola",
+     "ms": 242933
+    },
+    {
+     "name": "Divided",
+     "ms": 305920
+    }
+   ]
+  },
+  {
+   "id": 1890707010,
+   "title": "Silent Reaction",
+   "artist": "Melodic Web",
+   "year": "2026",
+   "genre": "Punk",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/8c/12/fb8c12a1-9be1-7286-f48e-763eafc9439c/artwork.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/silent-reaction/1890707010?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "Challenger",
+     "ms": 227367
+    },
+    {
+     "name": "My love",
+     "ms": 233400
+    },
+    {
+     "name": "In the moment",
+     "ms": 213992
+    },
+    {
+     "name": "Flashback",
+     "ms": 253400
+    },
+    {
+     "name": "Rush",
+     "ms": 219960
+    },
+    {
+     "name": "Silent Memory",
+     "ms": 192600
+    },
+    {
+     "name": "Another Day",
+     "ms": 193187
+    },
+    {
+     "name": "Near you",
+     "ms": 209534
+    },
+    {
+     "name": "Stand off",
+     "ms": 218450
+    },
+    {
+     "name": "End of time",
+     "ms": 157400
+    }
+   ]
+  },
+  {
+   "id": 1440836360,
+   "title": "Chaos and the Calm",
+   "artist": "James Bay",
+   "year": "2015",
+   "genre": "Singer/Songwriter",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/de/d8/71ded8e1-f369-5664-aad7-1ac265f38157/14UMGIM63212.rgb.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/chaos-and-the-calm/1440836360?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "Craving",
+     "ms": 227960
+    },
+    {
+     "name": "Hold Back the River",
+     "ms": 239626
+    },
+    {
+     "name": "Let It Go",
+     "ms": 262987
+    },
+    {
+     "name": "If You Ever Want to Be in Love",
+     "ms": 240866
+    },
+    {
+     "name": "Best Fake Smile",
+     "ms": 206573
+    },
+    {
+     "name": "When We Were on Fire",
+     "ms": 239200
+    },
+    {
+     "name": "Move Together",
+     "ms": 277307
+    },
+    {
+     "name": "Scars",
+     "ms": 274173
+    },
+    {
+     "name": "Collide",
+     "ms": 204983
+    },
+    {
+     "name": "Get Out While You Can",
+     "ms": 281655
+    },
+    {
+     "name": "Need the Sun to Break",
+     "ms": 226173
+    },
+    {
+     "name": "Incomplete",
+     "ms": 221939
+    }
+   ]
+  },
+  {
+   "id": 1443927812,
+   "title": "Time",
+   "artist": "Lionel Richie",
+   "year": "1998",
+   "genre": "R&B/Soul",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/83/1c/fa831c4c-b17d-d7e5-55ac-327ad7683918/00731455851823.rgb.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/time/1443927812?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "Zoomin'",
+     "ms": 263400
+    },
+    {
+     "name": "I Hear Your Voice",
+     "ms": 240093
+    },
+    {
+     "name": "Touch",
+     "ms": 307893
+    },
+    {
+     "name": "Forever",
+     "ms": 373000
+    },
+    {
+     "name": "Everytime",
+     "ms": 255693
+    },
+    {
+     "name": "Time",
+     "ms": 371000
+    },
+    {
+     "name": "To the Rhythm",
+     "ms": 314067
+    },
+    {
+     "name": "Stay",
+     "ms": 249227
+    },
+    {
+     "name": "That's the Way I Feel",
+     "ms": 186840
+    },
+    {
+     "name": "The Closest Thing to Heaven",
+     "ms": 239973
+    },
+    {
+     "name": "Someday",
+     "ms": 262440
+    },
+    {
+     "name": "Lady",
+     "ms": 266533
+    }
+   ]
+  },
+  {
+   "id": 1428684976,
+   "title": "Mezzanine (Deluxe)",
+   "artist": "Massive Attack",
+   "year": "1998",
+   "genre": "Electronic",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/c1/04/8ac104fb-d37e-1433-5d2e-805710d7a7c4/00602567930983.rgb.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/mezzanine-deluxe/1428684976?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "Angel (Remastered 2018)",
+     "ms": 382667
+    },
+    {
+     "name": "Risingson (Remastered 2018)",
+     "ms": 298787
+    },
+    {
+     "name": "Teardrop (Remastered 2018)",
+     "ms": 330453
+    },
+    {
+     "name": "Inertia Creeps (Remastered 2018)",
+     "ms": 357227
+    },
+    {
+     "name": "Exchange (Remastered 2018)",
+     "ms": 252333
+    },
+    {
+     "name": "Dissolved Girl (Remastered 2018)",
+     "ms": 365853
+    },
+    {
+     "name": "Man Next Door (Remastered 2018)",
+     "ms": 356320
+    },
+    {
+     "name": "Black Milk (Remastered 2018)",
+     "ms": 381667
+    },
+    {
+     "name": "Mezzanine (Remastered 2018)",
+     "ms": 356760
+    },
+    {
+     "name": "Group Four (Remastered 2018)",
+     "ms": 492427
+    },
+    {
+     "name": "(Exchange) [Remastered 2018]",
+     "ms": 250093
+    },
+    {
+     "name": "Metal Banshee (Mad Prof Mix)",
+     "ms": 348972
+    },
+    {
+     "name": "Angel (Angel Dust)",
+     "ms": 363824
+    },
+    {
+     "name": "Teardrop (Mazaruni Dub One)",
+     "ms": 364898
+    },
+    {
+     "name": "Inertia Creeps (Floating On Dubwise)",
+     "ms": 365044
+    },
+    {
+     "name": "Risingson (Setting Sun Dub Two)",
+     "ms": 293402
+    },
+    {
+     "name": "Exchange (Mountain Steppers Dub)",
+     "ms": 343571
+    },
+    {
+     "name": "Wire (Leaping Dub)",
+     "ms": 320852
+    },
+    {
+     "name": "Group Four (Security Forces Dub)",
+     "ms": 493509
+    }
+   ]
+  },
+  {
+   "id": 1438214608,
+   "title": "Fairouz World, Pt. 2",
+   "artist": "Fairouz",
+   "year": "2018",
+   "genre": "Arabic",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/6c/b0/5b/6cb05b57-0b74-ffca-fee2-2c5696d323ad/cover.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/fairouz-world-pt-2/1438214608?uo=4",
+   "lang": "Arabic",
+   "tracks": [
+    {
+     "name": "Dabket Lebnan",
+     "ms": 269714
+    },
+    {
+     "name": "Fayek Ya Hawa",
+     "ms": 216895
+    },
+    {
+     "name": "Nassam Alayna El Hawa",
+     "ms": 237192
+    },
+    {
+     "name": "Kan Endena Tahoun Sahar El Laialy",
+     "ms": 169927
+    },
+    {
+     "name": "Ya Mersal El Marasseel",
+     "ms": 226638
+    },
+    {
+     "name": "Ya Ana Ya Ana",
+     "ms": 152294
+    },
+    {
+     "name": "Habbaitak Tanseet El Noum",
+     "ms": 337371
+    },
+    {
+     "name": "El Bent El Shalabeya",
+     "ms": 188944
+    },
+    {
+     "name": "El Bosta",
+     "ms": 537365
+    },
+    {
+     "name": "Ya Tair",
+     "ms": 268669
+    },
+    {
+     "name": "Akher Ayam El Saifeye",
+     "ms": 174864
+    },
+    {
+     "name": "Ya Tair El Werwar",
+     "ms": 184451
+    },
+    {
+     "name": "Bektoub Ismak Ya Habibi",
+     "ms": 278883
+    }
+   ]
+  },
+  {
+   "id": 6770628584,
+   "title": "In My Head",
+   "artist": "Blue Wednesday",
+   "year": "2021",
+   "genre": "Classical Crossover",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/28/0e/79280e8c-4ba2-9ad8-3ce2-4dac90b3e7aa/5054286258612.jpg/1200x1200bb.jpg",
+   "url": "https://music.apple.com/za/album/in-my-head/6770628584?uo=4",
+   "lang": "English",
+   "tracks": [
+    {
+     "name": "The Descent",
+     "ms": 213039
+    },
+    {
+     "name": "Birds Eye View",
+     "ms": 167906
+    },
+    {
+     "name": "Warm Winds",
+     "ms": 163099
+    },
+    {
+     "name": "Things In Between",
+     "ms": 165926
+    },
+    {
+     "name": "Rainshadow",
+     "ms": 161667
+    },
+    {
+     "name": "Road Back Home",
+     "ms": 156407
+    },
+    {
+     "name": "Light Leaks",
+     "ms": 161374
+    },
+    {
+     "name": "While It Lasts",
+     "ms": 131786
     }
    ]
   }
