@@ -65,12 +65,26 @@ function drawSpec() {
 // Still never drawn: children's, holiday and spoken word, plus country & Americana (removed on request).
 const BLOCK_GENRES = ["Children's Music","Kids","Holiday","Christmas","Spoken Word","Comedy","Fitness & Workout","Karaoke","Audiobooks",
   "Country","Contemporary Country","Traditional Country","Honky Tonk","Outlaw Country","Americana","Alternative Country","Bluegrass","Contemporary Bluegrass","Urban Cowboy"];
-const BLOCK_TITLES = /christmas|holiday|children|kids|lullab|karaoke|greatest hits|best of|essential|spoken word|workout|- single|- ep\b/i;
+const BLOCK_TITLES = /christmas|holiday|children|kids|lullab|karaoke|greatest hits|best of|\bbest\b|megahits|\bhits\b|essential|spoken word|workout|sleep|relaxing|tribute|anthology|complete .*singles|motion picture soundtrack|- single|- ep\b/i;
+const BLOCK_ARTISTS = /^various artists$|partytime|karaoke|tribute/i;
 
-// Search results that are full albums, minus blocked genres/titles and albums in `exclude`.
-function candidates(results, exclude) {
+// Mainstream genres where a non-English search word often turns up an English album by accident.
+const ANGLO_GENRES = ["Rock","Alternative","Pop","Hip-Hop/Rap","R&B/Soul","Electronic","Dance","Metal","Hard Rock","Punk","Indie Rock","Indie Pop","Singer/Songwriter","Soundtrack"];
+
+// For a non-English draw, keep a result only if it plausibly is in that language: the search
+// word is in its artist or title, or its genre isn't one of the mainstream English-market ones.
+function fitsLanguage(r, spec) {
+  if (!spec || spec.lang === "English") return true;
+  const text = `${r.artistName} ${r.collectionName} ${r.primaryGenreName}`.toLowerCase();
+  return text.includes(spec.term.toLowerCase()) || !ANGLO_GENRES.includes(r.primaryGenreName);
+}
+
+// Search results that are full albums by one artist, minus blocked genres/titles/artists,
+// albums in `exclude`, and (for non-English draws) albums that don't fit the language.
+function candidates(results, exclude, spec) {
   return (results || []).filter(r =>
     r.collectionType === "Album" && r.trackCount >= 5 && !BLOCK_GENRES.includes(r.primaryGenreName) &&
+    !BLOCK_ARTISTS.test(r.artistName || "") && fitsLanguage(r, spec) &&
     !BLOCK_TITLES.test(r.collectionName) && !exclude.has(r.collectionId));
 }
 

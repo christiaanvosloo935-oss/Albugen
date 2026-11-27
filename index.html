@@ -396,7 +396,7 @@ async function drawLive() {
   for (let attempt = 0; attempt < 6; attempt++) {
     const { term, lang, from } = drawSpec();   // language first (mostly English), then genre or scene
     const res = await getJSON(`https://itunes.apple.com/search?media=music&entity=album&limit=200&country=${COUNTRY}&term=${encodeURIComponent(term)}`);
-    const ok = candidates(res.results, seen());
+    const ok = candidates(res.results, seen(), { term, lang });
     if (!ok.length) continue;
     const r = pickDeep(ok);
     const look = await getJSON(`https://itunes.apple.com/lookup?id=${r.collectionId}&entity=song&country=${COUNTRY}`);

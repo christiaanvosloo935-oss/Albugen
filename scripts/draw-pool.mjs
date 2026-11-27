@@ -33,7 +33,7 @@ for (let tries = 0; albums.length < SIZE && tries < SIZE * 4; tries++) {
   const { term, lang, from } = drawSpec();   // language first (mostly English), then genre or scene
   try {
     const res = await getJSON(`https://itunes.apple.com/search?media=music&entity=album&limit=200&country=${STOREFRONT}&term=${encodeURIComponent(term)}`);
-    const ok = candidates(res.results, exclude);
+    const ok = candidates(res.results, exclude, { term, lang });
     if (!ok.length) { console.log(`- ${from} / "${term}": no albums`); continue; }
     const r = pickDeep(ok);
     const look = await getJSON(`https://itunes.apple.com/lookup?id=${r.collectionId}&entity=song&country=${STOREFRONT}`);
