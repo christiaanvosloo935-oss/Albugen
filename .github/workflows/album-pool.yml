@@ -17,6 +17,7 @@ concurrency: album-pool
 jobs:
   draw:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -26,7 +27,7 @@ jobs:
         run: node scripts/draw-pool.mjs
         env:
           STOREFRONT: za
-          POOL_SIZE: 30
+          POOL_SIZE: 100
       - name: Commit the new list
         run: |
           git config user.name "github-actions[bot]"
