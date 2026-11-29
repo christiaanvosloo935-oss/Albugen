@@ -60,14 +60,14 @@ function drawSpec() {
 }
 
 // Still never drawn: children's, holiday and spoken word, plus country & Americana (removed on request).
-const BLOCK_GENRE_WORDS = /child|kids|lullab|holiday|christmas|spoken word|comedy|fitness|workout|karaoke|audiobook|meditation|sleep|nature sounds/i;
+const BLOCK_GENRE_WORDS = /child|kids|lullab|holiday|christmas|spoken word|comedy|fitness|workout|karaoke|audiobook|meditation|sleep|nature sounds|relaxation|new age|healing|wellness/i;
 const BLOCK_GENRES = ["Country","Contemporary Country","Traditional Country","Honky Tonk","Outlaw Country","Americana","Alternative Country","Bluegrass","Contemporary Bluegrass","Urban Cowboy"];
 // Left out on request: classical, dance, electronic and soundtracks, including their Apple sub-genres.
 const BLOCK_STYLE_WORDS = /classical|opera|baroque|romantic era|classical era|modern era|contemporary era|medieval|renaissance|impressionist|chamber music|choral|orchestral|minimalism|solo instrumental|art song|electronic|electronica|dance|house|techno|trance|ambient|idm|downtempo|drum ?(&|and|n) ?bass|dubstep|breakbeat|disco|hardstyle|jungle|edm|soundtrack|score|musicals|video game|anime|tv soundtrack/i;
 const BLOCK_STYLES_EXACT = ["Garage","Club","Exercise"];
 const blockedGenre = g => BLOCK_GENRES.includes(g) || BLOCK_STYLES_EXACT.includes(g) || BLOCK_GENRE_WORDS.test(g || "") || BLOCK_STYLE_WORDS.test(g || "");
-const BLOCK_TITLES = /christmas|holiday|children|kids|lullab|karaoke|greatest hits|best of|\bbest\b|megahits|\bhits\b|\bsingles\b|collection|ultimate|essential|spoken word|workout|sleep|relaxing|tribute|anthology|complete .*singles|soundtrack|original score|music from|cast recording|- single|- ep\b/i;
-const BLOCK_ARTISTS = /^various artists$|partytime|karaoke|tribute|lofi|lo-fi beats|chill|sleep|relax|study|countdown kids|the little series/i;
+const BLOCK_TITLES = /christmas|holiday|children|kids|lullab|karaoke|greatest hits|best of|\bbest\b|megahits|\bhits\b|\bsingles\b|collection|ultimate|essential|spoken word|workout|sleep|relaxing|tribute|anthology|complete .*singles|soundtrack|original score|music from|cast recording|\bgold\b|\bclassics\b|performs|rain sounds|white noise|meditation|focus|coffee shop|study|cafe music|\bcovers\b|- single|- ep\b/i;
+const BLOCK_ARTISTS = /^various artists$|partytime|karaoke|tribute|lofi|lo-fi beats|chill|sleep|relax|study|countdown kids|the little series|white noise|rain sound|sound experience|guitar club|jazz club|piano club|vitamin string quartet|orchestra performs|tibetan/i;
 
 // Mainstream genres where a non-English search word often turns up an English album by accident.
 const ANGLO_GENRES = ["Classical","Classical Crossover","Opera","Jazz","Blues","Rock","Alternative","Pop","Hip-Hop/Rap","R&B/Soul","Electronic","Dance","Metal","Hard Rock","Punk","Indie Rock","Indie Pop","Singer/Songwriter","Soundtrack"];
