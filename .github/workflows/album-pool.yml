@@ -12,7 +12,9 @@ permissions:
   contents: write
   pages: write
 
-concurrency: album-pool
+concurrency:
+  group: album-pool
+  cancel-in-progress: true
 
 jobs:
   draw:

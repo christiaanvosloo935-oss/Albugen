@@ -3,7 +3,7 @@
 // How a draw works: first pick a language (English about 65% of the time, otherwise any
 // language below, equally likely), then a search word. English draws pick a genre first,
 // every genre equally likely. Searches always use the South African store, so albums play.
-const ENGLISH_SHARE = 0.65;
+const ENGLISH_SHARE = 1;   // English only for now (was 0.65); set below 1 to bring other languages back
 
 const GENRES = [
   { name: "Rock & Alternative", seeds: ["indie rock","shoegaze","post-punk","slowcore","garage rock","psychedelic rock","math rock","post-rock","noise rock","jangle pop","college rock","grunge","prog rock","southern rock","art rock","new wave","goth rock","britpop","emo","surf rock","space rock"] },
