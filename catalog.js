@@ -17,7 +17,6 @@ const GENRES = [
   { name: "Jazz", seeds: ["bebop","spiritual jazz","hard bop","cool jazz","modal jazz","jazz fusion","vocal jazz","piano trio","free jazz","soul jazz","big band"] },
   { name: "Blues", seeds: ["delta blues","chicago blues","piedmont blues","electric blues","soul blues","texas blues"] },
   { name: "Folk & Singer/Songwriter", seeds: ["chamber folk","british folk","psych folk","freak folk","singer songwriter","folk revival","acoustic"] },
-  { name: "Film Score", seeds: ["original score","film score","motion picture score","library music"] },
   { name: "Experimental", seeds: ["experimental","avant-garde","drone","musique concrete","tape music","sound collage","field recordings"] },
   { name: "Easy Listening", seeds: ["easy listening","exotica","lounge","space age pop","bachelor pad"] },
   { name: "Lo-Fi", seeds: ["lo-fi","bedroom pop","lofi beats","home recording","cassette"] },
@@ -63,11 +62,11 @@ function drawSpec() {
 // Still never drawn: children's, holiday and spoken word, plus country & Americana (removed on request).
 const BLOCK_GENRE_WORDS = /child|kids|lullab|holiday|christmas|spoken word|comedy|fitness|workout|karaoke|audiobook|meditation|sleep|nature sounds/i;
 const BLOCK_GENRES = ["Country","Contemporary Country","Traditional Country","Honky Tonk","Outlaw Country","Americana","Alternative Country","Bluegrass","Contemporary Bluegrass","Urban Cowboy"];
-// Left out on request: classical, dance and electronic, including their Apple sub-genres.
-const BLOCK_STYLE_WORDS = /classical|opera|baroque|romantic era|classical era|modern era|contemporary era|medieval|renaissance|impressionist|chamber music|choral|orchestral|minimalism|solo instrumental|art song|electronic|electronica|dance|house|techno|trance|ambient|idm|downtempo|drum ?(&|and|n) ?bass|dubstep|breakbeat|disco|hardstyle|jungle|edm/i;
+// Left out on request: classical, dance, electronic and soundtracks, including their Apple sub-genres.
+const BLOCK_STYLE_WORDS = /classical|opera|baroque|romantic era|classical era|modern era|contemporary era|medieval|renaissance|impressionist|chamber music|choral|orchestral|minimalism|solo instrumental|art song|electronic|electronica|dance|house|techno|trance|ambient|idm|downtempo|drum ?(&|and|n) ?bass|dubstep|breakbeat|disco|hardstyle|jungle|edm|soundtrack|score|musicals|video game|anime|tv soundtrack/i;
 const BLOCK_STYLES_EXACT = ["Garage","Club","Exercise"];
 const blockedGenre = g => BLOCK_GENRES.includes(g) || BLOCK_STYLES_EXACT.includes(g) || BLOCK_GENRE_WORDS.test(g || "") || BLOCK_STYLE_WORDS.test(g || "");
-const BLOCK_TITLES = /christmas|holiday|children|kids|lullab|karaoke|greatest hits|best of|\bbest\b|megahits|\bhits\b|\bsingles\b|collection|ultimate|essential|spoken word|workout|sleep|relaxing|tribute|anthology|complete .*singles|motion picture soundtrack|- single|- ep\b/i;
+const BLOCK_TITLES = /christmas|holiday|children|kids|lullab|karaoke|greatest hits|best of|\bbest\b|megahits|\bhits\b|\bsingles\b|collection|ultimate|essential|spoken word|workout|sleep|relaxing|tribute|anthology|complete .*singles|soundtrack|original score|music from|cast recording|- single|- ep\b/i;
 const BLOCK_ARTISTS = /^various artists$|partytime|karaoke|tribute|lofi|lo-fi beats|chill|sleep|relax|study|countdown kids|the little series/i;
 
 // Mainstream genres where a non-English search word often turns up an English album by accident.
