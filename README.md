@@ -1,6 +1,6 @@
 # Alburad
 
-One album a week, drawn from Apple Music. Tap the cover to listen, rate it out of 10 and star your favourite tracks.
+One album a week, drawn from Apple Music. A GitHub Action builds a list of about 100 English albums every Monday (no classical, dance, electronic or soundtracks). Tap the cover to listen, rate it out of 10 and star your favourite tracks.
 
 ## Install on your phone
 
