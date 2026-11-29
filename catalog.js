@@ -9,16 +9,14 @@ const GENRES = [
   { name: "Rock & Alternative", seeds: ["indie rock","shoegaze","post-punk","slowcore","garage rock","psychedelic rock","math rock","post-rock","noise rock","jangle pop","college rock","grunge","prog rock","southern rock","art rock","new wave","goth rock","britpop","emo","surf rock","space rock"] },
   { name: "Punk", seeds: ["pop punk","skate punk","melodic punk","hardcore punk","punk rock"] },
   { name: "Metal", seeds: ["heavy metal","NWOBHM","doom metal","stoner rock","thrash metal","sludge"] },
-  { name: "Pop", seeds: ["chamber pop","sophisti-pop","soft rock","art pop","baroque pop","sunshine pop","yacht rock","synth-pop","dream pop","power pop","indie pop"] },
+  { name: "Pop", seeds: ["chamber pop","sophisti-pop","soft rock","art pop","baroque pop","sunshine pop","yacht rock","dream pop","power pop","indie pop"] },
   { name: "Hip-Hop", seeds: ["boom bap","jazz rap","conscious hip hop","underground hip hop","abstract hip hop","trip hop","mixtape"] },
   { name: "R&B & Soul", seeds: ["neo soul","northern soul","deep soul","quiet storm","motown","southern soul","psychedelic soul"] },
-  { name: "Funk & Disco", seeds: ["funk","p-funk","disco","boogie","jazz funk","rare groove"] },
-  { name: "Electronic", seeds: ["ambient","idm","downtempo","deep house","techno","synthwave","electronica","drum and bass","dub techno","kosmische"] },
+  { name: "Funk", seeds: ["funk","p-funk","jazz funk","rare groove","funk soul"] },
   { name: "Reggae & Dub", seeds: ["roots reggae","dub","lovers rock","rocksteady","ska"] },
   { name: "Jazz", seeds: ["bebop","spiritual jazz","hard bop","cool jazz","modal jazz","jazz fusion","vocal jazz","piano trio","free jazz","soul jazz","big band"] },
   { name: "Blues", seeds: ["delta blues","chicago blues","piedmont blues","electric blues","soul blues","texas blues"] },
   { name: "Folk & Singer/Songwriter", seeds: ["chamber folk","british folk","psych folk","freak folk","singer songwriter","folk revival","acoustic"] },
-  { name: "Classical", seeds: ["baroque","string quartet","minimalism","piano sonatas","chamber music","choral","cello suites","harpsichord","symphony","art song"] },
   { name: "Film Score", seeds: ["original score","film score","motion picture score","library music"] },
   { name: "Experimental", seeds: ["experimental","avant-garde","drone","musique concrete","tape music","sound collage","field recordings"] },
   { name: "Easy Listening", seeds: ["easy listening","exotica","lounge","space age pop","bachelor pad"] },
@@ -65,7 +63,10 @@ function drawSpec() {
 // Still never drawn: children's, holiday and spoken word, plus country & Americana (removed on request).
 const BLOCK_GENRE_WORDS = /child|kids|lullab|holiday|christmas|spoken word|comedy|fitness|workout|karaoke|audiobook|meditation|sleep|nature sounds/i;
 const BLOCK_GENRES = ["Country","Contemporary Country","Traditional Country","Honky Tonk","Outlaw Country","Americana","Alternative Country","Bluegrass","Contemporary Bluegrass","Urban Cowboy"];
-const blockedGenre = g => BLOCK_GENRES.includes(g) || BLOCK_GENRE_WORDS.test(g || "");
+// Left out on request: classical, dance and electronic, including their Apple sub-genres.
+const BLOCK_STYLE_WORDS = /classical|opera|baroque|romantic era|classical era|modern era|contemporary era|medieval|renaissance|impressionist|chamber music|choral|orchestral|minimalism|solo instrumental|art song|electronic|electronica|dance|house|techno|trance|ambient|idm|downtempo|drum ?(&|and|n) ?bass|dubstep|breakbeat|disco|hardstyle|jungle|edm/i;
+const BLOCK_STYLES_EXACT = ["Garage","Club","Exercise"];
+const blockedGenre = g => BLOCK_GENRES.includes(g) || BLOCK_STYLES_EXACT.includes(g) || BLOCK_GENRE_WORDS.test(g || "") || BLOCK_STYLE_WORDS.test(g || "");
 const BLOCK_TITLES = /christmas|holiday|children|kids|lullab|karaoke|greatest hits|best of|\bbest\b|megahits|\bhits\b|\bsingles\b|collection|ultimate|essential|spoken word|workout|sleep|relaxing|tribute|anthology|complete .*singles|motion picture soundtrack|- single|- ep\b/i;
 const BLOCK_ARTISTS = /^various artists$|partytime|karaoke|tribute|lofi|lo-fi beats|chill|sleep|relax|study|countdown kids|the little series/i;
 
