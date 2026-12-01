@@ -394,9 +394,9 @@ async function drawFromPool() {
 // Fallback: search Apple Music directly from the browser.
 async function drawLive() {
   for (let attempt = 0; attempt < 6; attempt++) {
-    const { term, lang, from } = drawSpec();   // language first (mostly English), then genre or scene
+    const spec = drawSpec(); const { term, lang, from } = spec;   // language first (mostly English), then genre or scene
     const res = await getJSON(`https://itunes.apple.com/search?media=music&entity=album&limit=200&country=${COUNTRY}&term=${encodeURIComponent(term)}`);
-    const ok = candidates(res.results, seen(), { term, lang });
+    const ok = candidates(res.results, seen(), spec);
     if (!ok.length) continue;
     const r = pickDeep(ok);
     const look = await getJSON(`https://itunes.apple.com/lookup?id=${r.collectionId}&entity=song&country=${COUNTRY}`);

@@ -5,23 +5,33 @@
 // every genre equally likely. Searches always use the South African store, so albums play.
 const ENGLISH_SHARE = 1;   // English only for now (was 0.65); set below 1 to bring other languages back
 
+// Only albums Apple files under one of a group's `accept` genres are kept, so the draw
+// sticks to the genres chosen: rock, alternative & indie, punk, folk & singer-songwriter,
+// soul/R&B/funk, Christian & gospel, and easy listening & lounge.
 const GENRES = [
-  { name: "Rock & Alternative", seeds: ["indie rock","shoegaze","post-punk","slowcore","garage rock","psychedelic rock","math rock","post-rock","noise rock","jangle pop","college rock","grunge","prog rock","southern rock","art rock","new wave","goth rock","britpop","emo","surf rock","space rock"] },
-  { name: "Punk", seeds: ["pop punk","skate punk","melodic punk","hardcore punk","punk rock"] },
-  { name: "Metal", seeds: ["heavy metal","NWOBHM","doom metal","stoner rock","thrash metal","sludge"] },
-  { name: "Pop", seeds: ["chamber pop","sophisti-pop","soft rock","art pop","baroque pop","sunshine pop","yacht rock","dream pop","power pop","indie pop"] },
-  { name: "Hip-Hop", seeds: ["boom bap","jazz rap","conscious hip hop","underground hip hop","abstract hip hop","trip hop","mixtape"] },
-  { name: "R&B & Soul", seeds: ["neo soul","northern soul","deep soul","quiet storm","motown","southern soul","psychedelic soul"] },
-  { name: "Funk", seeds: ["funk","p-funk","jazz funk","rare groove","funk soul"] },
-  { name: "Reggae & Dub", seeds: ["roots reggae","dub","lovers rock","rocksteady","ska"] },
-  { name: "Jazz", seeds: ["bebop","spiritual jazz","hard bop","cool jazz","modal jazz","jazz fusion","vocal jazz","piano trio","free jazz","soul jazz","big band"] },
-  { name: "Blues", seeds: ["delta blues","chicago blues","piedmont blues","electric blues","soul blues","texas blues"] },
-  { name: "Folk & Singer/Songwriter", seeds: ["chamber folk","british folk","psych folk","freak folk","singer songwriter","folk revival","acoustic"] },
-  { name: "Experimental", seeds: ["experimental","avant-garde","drone","musique concrete","tape music","sound collage","field recordings"] },
-  { name: "Easy Listening", seeds: ["easy listening","exotica","lounge","space age pop","bachelor pad"] },
-  { name: "Lo-Fi", seeds: ["lo-fi","bedroom pop","lofi beats","home recording","cassette"] },
-  { name: "Christian & Gospel", seeds: ["christian rock","christian folk","worship","gospel","jesus music","spirituals"] },
+  { name: "Rock & Classic Rock",
+    seeds: ["classic rock","hard rock","prog rock","psychedelic rock","southern rock","blues rock","arena rock","roots rock","glam rock","rock and roll","heartland rock","art rock"],
+    accept: ["Rock","Hard Rock","Prog-Rock/Art Rock","Psychedelic","Rock & Roll","American Trad Rock","Arena Rock","Blues-Rock","Southern Rock","Glam Rock","Roots Rock","Jam Bands","Pop/Rock","Surf"] },
+  { name: "Alternative & Indie",
+    seeds: ["indie rock","shoegaze","post-punk","slowcore","jangle pop","college rock","grunge","britpop","dream pop","new wave","goth rock","garage rock","math rock","post-rock","noise rock","emo","lo-fi indie","power pop"],
+    accept: ["Alternative","Indie Rock","Indie Pop","Adult Alternative","College Rock","Britpop","Grunge","New Wave","Goth Rock","Shoegaze","Alternative Rock"] },
+  { name: "Punk & Pop Punk",
+    seeds: ["pop punk","skate punk","melodic punk","punk rock","hardcore punk","street punk"],
+    accept: ["Punk","Pop Punk","Alternative","Rock"] },
+  { name: "Folk & Singer/Songwriter",
+    seeds: ["chamber folk","british folk","psych folk","freak folk","singer songwriter","folk revival","acoustic","indie folk","folk rock","troubadour"],
+    accept: ["Folk","Singer/Songwriter","Contemporary Folk","Traditional Folk","Alternative Folk","Contemporary Singer/Songwriter","Folk-Rock","Indie Folk"] },
+  { name: "Soul, R&B & Funk",
+    seeds: ["northern soul","deep soul","southern soul","neo soul","motown","psychedelic soul","quiet storm","funk","p-funk","rare groove","philly soul","memphis soul"],
+    accept: ["R&B/Soul","Soul","Neo-Soul","Contemporary R&B","Funk","Motown","Quiet Storm"] },
+  { name: "Christian & Gospel",
+    seeds: ["christian rock","christian folk","worship","gospel","jesus music","christian indie","hymns"],
+    accept: ["Christian","Christian & Gospel","Christian Rock","CCM","Gospel","Praise & Worship","Christian Pop","Classic Christian","Contemporary Gospel","Southern Gospel","Traditional Gospel","Christian Alternative"] },
+  { name: "Easy Listening & Lounge",
+    seeds: ["easy listening","exotica","lounge","space age pop","bachelor pad","crooner","vocal standards"],
+    accept: ["Easy Listening","Lounge","Vocal","Swing","Vocal Pop"] },
 ];
+
 
 const LANGUAGES = [
   { name: "Afrikaans", seeds: ["afrikaans","liefde","afrikaanse liedjies","voëlvry","boeremusiek","my hart"] },
@@ -53,7 +63,7 @@ const pickOne = a => a[Math.floor(Math.random() * a.length)];
 function drawSpec() {
   if (Math.random() < ENGLISH_SHARE) {
     const g = pickOne(GENRES);
-    return { term: pickOne(g.seeds), lang: "English", from: g.name };
+    return { term: pickOne(g.seeds), lang: "English", from: g.name, accept: g.accept };
   }
   const l = pickOne(LANGUAGES);
   return { term: pickOne(l.seeds), lang: l.name, from: l.name };
@@ -87,6 +97,7 @@ function candidates(results, exclude, spec) {
   return (results || []).filter(r =>
     r.collectionType === "Album" && r.trackCount >= 5 && !blockedGenre(r.primaryGenreName) &&
     !BLOCK_ARTISTS.test(r.artistName || "") && fitsLanguage(r, spec) &&
+    (!spec || !spec.accept || spec.accept.includes(r.primaryGenreName)) &&
     !BLOCK_TITLES.test(r.collectionName) && !exclude.has(r.collectionId));
 }
 

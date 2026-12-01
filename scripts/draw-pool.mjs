@@ -29,11 +29,11 @@ async function getJSON(url) {
 const exclude = new Set(existsSync(OUT) ? (JSON.parse(readFileSync(OUT, "utf8")).albums || []).map(a => a.id) : []);
 const albums = [];
 
-for (let tries = 0; albums.length < SIZE && tries < SIZE * 4; tries++) {
-  const { term, lang, from } = drawSpec();   // language first (mostly English), then genre or scene
+for (let tries = 0; albums.length < SIZE && tries < SIZE * 6; tries++) {
+  const spec = drawSpec(); const { term, lang, from } = spec;   // language first (mostly English), then genre or scene
   try {
     const res = await getJSON(`https://itunes.apple.com/search?media=music&entity=album&limit=200&country=${STOREFRONT}&term=${encodeURIComponent(term)}`);
-    const ok = candidates(res.results, exclude, { term, lang });
+    const ok = candidates(res.results, exclude, spec);
     if (!ok.length) { console.log(`- ${from} / "${term}": no albums`); continue; }
     const r = pickDeep(ok);
     const look = await getJSON(`https://itunes.apple.com/lookup?id=${r.collectionId}&entity=song&country=${STOREFRONT}`);
